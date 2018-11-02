@@ -8,7 +8,6 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame Sprache (Ubiquit
 * Ort
 * Anlaufstelle
 * Route
-* Position
 * Location-Historie 
 * Location
 * Zeitpunkt
