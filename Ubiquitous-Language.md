@@ -4,11 +4,9 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverst
 * Demenziell veränderte Person
 * Bezugsperson
 * Geofence
-* Kontaktdaten
 * Ort
-* Anlaufstelle
 * Route
-* Location-Historie 
+* Historische Location 
 * Location
 * Zeitpunkt
 
