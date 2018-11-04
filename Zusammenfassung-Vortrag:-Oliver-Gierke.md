@@ -10,7 +10,17 @@
 * Entwicklung von REST geht aus dem HTTP-Protokoll heraus (REST findet oft Anwendung im Internet)
 * Roy Thomas Fielding: hat am HTTP-Protokoll mitgearbeitet (Deswegen gibt es sehr viele Parallelen und Überschneidungen mit dem HTTP-Protokoll) 
 ---
+* In einer Domäne gibt es eine Beziehung zwischen zwei Aggregaten 
+* Beziehung zwischen zwei Aggregaten kann nur bzw. sollte nur eine ID-Beziehung sein (Dies ist wichtig für Property-Änderung) 
+* Über Bounded Context Grenzen hinweg referenziert man keine Aggregate
 
+* Ressource = sämtliche Informationen. Ressourcen selbst werden niemals übertragen. Es wird immer eine Repräsentation der Ressource übertragen, entweder im JSON Format, XML-Format, HTML, etc. 
+* Als Server bekommen wir nie die Ressource selbst, sondern eine Repräsentation bzw. Beschreibung des Kunden 
+* Eine Ressource ist immer durch eine URI zu erreichen bzw. zu idenzifizieren, jede Ressource hat seine eigene URI (Uniform Resource Identifier)
+* Bei REST sind URI die IDs 
+* URIs sind komplette Blackboxen für den Client 
+* Repräsentationsdesign ist ganz entscheidend: Design der Repräsentation an die Grenzen setzen 
+* Je mehr Domänenwissen man durch Protokollwissen ersetzen kann, desto weniger hat man mit Änderungen zu tun
 
 * Architektonische Einschränkungen führen positive Eigenschaften herbei:
 1. Weiterentwicklungsfähigkeit der Software
@@ -48,6 +58,5 @@
 * Man sollte versuchen implizite Konzepte explizit abzubilden (z.B.: im Bezug auf Datenvalidierung).
 
 * REST ist nicht die Abbildung von CRUD-Operationen über HTTP!
-
 
 
