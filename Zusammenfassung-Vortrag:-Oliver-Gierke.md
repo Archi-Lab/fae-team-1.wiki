@@ -24,4 +24,17 @@
                 --> Diese APIs sind wiederverwendbar, aber auch unspezifisch. 
 4) Data         --> Hier handelt es sich meistens um CRUD-Operationen über HTTP bzw. JDBC.
 
-* Je generischer eine API ist, desto größer ist Kopplung.         
+* Je generischer eine API ist, desto größer ist Kopplung.  
+
+* Dadurch, dass Geschäftslogik in die Clients verschoben wird, wird zugleich auch die Kopplung erhöht.  
+
+* Hypermedia bedeutet Daten und Navigationsinformationen zugleich zur Verfügung zu stellen.
+
+* Im Bezug auf Hypermedia sollte die Komplexität von Entscheidungen in den Clients darauf reduziert werden, ob ein Link vorhanden ist oder nicht.
+
+* Bei Hypermedia wird das Domänenwissen im Client gegen komplexere Protokolle getauscht.
+
+* Hypermedia basierende Systeme vs nicht Hypermedia basierende Systeme
+1) Bei Hypermedia ist das Domänenwissen im Client geringer. 
+2) Bei Hypermedia ist das Wissen über komplexe Protokolle im Client größer.
+3) Bei Hypermedia ist die Kopplung zwischen Client uns Server geringer.        
