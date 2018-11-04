@@ -17,7 +17,7 @@
 
 * Bei der Entwicklung von Microservices ist die Weiterentwicklungsfähigkeit der APIs der Schlüssel zum Erfolg.
 
-* Es gibt vier verschiedene API-Abstraktionsebenen
+* Es gibt vier verschiedene API-Abstraktionsebenen:
 1) Presentation
 2) Process Flow --> Auf dieser Ebene sind APIs nützlich und spezifisch.
 3) Domain Logic --> Auf dieser Ebene können APIs einfach durch Spring Data REST bereitgestellt werden. 
@@ -34,7 +34,14 @@
 
 * Bei Hypermedia wird das Domänenwissen im Client gegen komplexere Protokolle getauscht.
 
-* Hypermedia basierende Systeme vs nicht Hypermedia basierende Systeme
+* Hypermedia basierende Systeme vs nicht Hypermedia basierende Systeme:
 1) Bei Hypermedia ist das Domänenwissen im Client geringer. 
 2) Bei Hypermedia ist das Wissen über komplexe Protokolle im Client größer.
 3) Bei Hypermedia ist die Kopplung zwischen Client uns Server geringer.        
+
+* Man sollte versuchen implizite Konzepte explizit abzubilden (z.B.: im Bezug auf Datenvalidierung).
+
+* REST ist nicht die Abbildung von CRUD-Operationen über HTTP!
+
+
+
