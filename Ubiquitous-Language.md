@@ -7,13 +7,13 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverst
 * **Angehörige:** Personen die einem demenziell Veränderten nahestehen. In den meisten Fällen nahe Verwandte. 
 * **Pflegekraft:** Person, die mit der Pflege von pflegebedürftigen Personen vertraut ist 
 * **Ort:** legt fest, wo sich die DVP i.d.R. befindet bzw. wo diese sich i.d.R. nicht befindet (z.B. Park, Bäckerei). Dabei werden die jeweiligen Orte in einer Black- und Whitelist erfasst
-* **Blacklist:** Es werden Orte, Routen und Locations als gefährlich definiert 
-* **Whitelist:** Es werden Orte, Routen und Locations als ungefährlich definiert
-* **Geofence:** Definiert die Grenzen bzw. den Umkreis eines Ortes (z.B. Park) durch mehrere Locations
-* **Route:** Bei einer Route handelt es sich um eine Aneinanderreihung von Wegpunkten, die aus einer Mehrzahl von Locations besteht
-* **Location:** Die Location kann als GPS Koordinate aufgefasst werden, die sich aus Längen- und Breitengrad zusammensetzt 
-* **Zeitpunkt:** legt fest, wann eine DVP an einer Location war
-* **Historische Location:** Hierdurch kann bestimmt werden, an welchen Orten, Routen und Locations sich eine DVP häufig aufhält. Hierbei soll es möglich sein, Filterungen mit Hilfe statischer Operationen vornehmen zu können. Beispielsweise soll ermittelbar sein, wie oft die DVP in den letzten drei Wochen bei unterschiedlichen Orten war und die Summe der Ergebnisse soll absteigend sortiert werden 
+* **Blacklist:** Es werden Orte, Routen und Lokationen als gefährlich definiert 
+* **Whitelist:** Es werden Orte, Routen und Lokationen als ungefährlich definiert
+* **Geofence:** Definiert die Grenzen bzw. den Umkreis eines Ortes (z.B. Park) durch mehrere Lokationen
+* **Route:** Bei einer Route handelt es sich um eine Aneinanderreihung von Wegpunkten, die aus einer Mehrzahl von Lokationen besteht
+* **Lokation:** Die Lokation kann als GPS Koordinate aufgefasst werden, die sich aus Längen- und Breitengrad zusammensetzt 
+* **Zeitpunkt:** legt fest, wann eine DVP an einer Lokation war
+* **Historische Lokation:** Hierdurch kann bestimmt werden, an welchen Orten, Routen und Lokationen sich eine DVP häufig aufhält. Hierbei soll es möglich sein, Filterungen mit Hilfe statischer Operationen vornehmen zu können. Beispielsweise soll ermittelbar sein, wie oft die DVP in den letzten drei Wochen bei unterschiedlichen Orten war und die Summe der Ergebnisse soll absteigend sortiert werden 
 
 
 
