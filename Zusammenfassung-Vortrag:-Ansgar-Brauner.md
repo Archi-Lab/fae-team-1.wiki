@@ -1,3 +1,7 @@
+<img width="801" alt="bildschirmfoto 2018-12-02 um 13 27 23" src="https://user-images.githubusercontent.com/44506121/49339744-90095e00-f636-11e8-9b4d-20f562981a04.png">
+
+---
+
 # T-Shape Skill
 * Jede benötigte Fachkompetenz soll in einem Team durch ein experten Mitglied vertreten sein.
 * Trotzdem soll jedes experten Teammitglied in den anderen Bereichen ebenfalls grundlegende Kompetenzen besitzen.
