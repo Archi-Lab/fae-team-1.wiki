@@ -10,9 +10,9 @@ https://martinfowler.com/bliki/BoundedContext.html
 
 Die zu verwendenden fachlichen Notationselemente sind im Abschnitt Building Blocks aufgeführt.
 
-**Abbildung: Übersicht Subdomänen**
-
 <img width="459" alt="ubersicht subdomanen" src="https://user-images.githubusercontent.com/44501091/47956099-b1c3e680-df9f-11e8-9f0a-74a787d38b75.png">
+
+**Abbildung: Übersicht Subdomänen**
 
 ### Building Blocks
 * Entity
@@ -88,9 +88,9 @@ Service
 * Notification/Alert
 * Ortung 
 
-**Abbildung: Context Map v1**
-
 ![fae contextmap final](https://user-images.githubusercontent.com/44501091/47955856-5cd3a080-df9e-11e8-93be-c2fd70daf532.png)
+
+**Abbildung: Context Map v1**
 
 ### Überschneidungen bzw. Überlappungen mit anderen Subdomäne
 
@@ -176,9 +176,9 @@ Entity
 * DVP
 * Bezugsperson 
 
-**Abbildung: Context Map v2**
-
 <img width="747" alt="newcontextmap" src="https://user-images.githubusercontent.com/44501091/47955925-0dda3b00-df9f-11e8-97a9-72ed038080b8.png">
+
+**Abbildung: Context Map v2**
 
 ### Feedback:
 Prof. Bente hat angemerkt, dass die Verwaltung von **Anlaufstellen** eigentlich nicht in der Subdomäne **Ungewöhnliche Route draußen** liegt. Hierbei handelt es sich um einen Fehler bzw. eine unklar definierte Stelle im Anforderungsdokument.
@@ -191,9 +191,9 @@ Folglich wird das Value Objekt **Kontaktdaten** aus dem Context Map der Subdomä
 
 Zudem hat sich die Gruppe dazu entschieden, den Microservice Route mit dem Microservice Orte zu verbinden. Da, sonst niemals eine Entscheidung getroffen werden kann, ob eine DVP an einem Ort ist bzw. sich auf einer Route befindet, wo diese nicht sein darf. Anhand einer Liste, ob White oder Black  soll definiert werden, wo sich die DVP befinden darf oder nicht. Dadurch würde hier eine Trennung nicht sinnvoll sein. Dabei bleibt der Microservice zur Historischen Location bestehen, da es hierbei lediglich um eine Auflistung von den Orten/Routen handelt. 
 
-**Abbildung: Context Map v3**
-
 ![contextmap_zwei_ms](https://user-images.githubusercontent.com/44506121/49283232-872b5780-f491-11e8-8b42-6e973c3cd0a0.jpg)
+
+**Abbildung: Context Map v3**
 
 ----
 ### Weblink 
