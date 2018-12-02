@@ -7,5 +7,5 @@
 4. [Subdomänenspezifische Entscheidungen](https://github.com/Archi-Lab/fae-team-1/wiki/Decision-Log)
     1. [Context Map](link)
     2. [Spezifikation von REST APIs](https://github.com/Archi-Lab/fae-team-1/wiki/Spezifikation-von-REST-APIs)
-    3. [Analyse des fachlichen Szenarios](https://github.com/Archi-Lab/fae-team-1/wiki/4.-Aufgabe)
+    3. [Analyse des fachlichen Szenarios](https://github.com/Archi-Lab/fae-team-1/wiki/Analyse-des-fachlichen-Szenarios)
     3. [API Design]()
