@@ -6,6 +6,6 @@
     3. [Axel Burghof](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Axel-Burghof) 
 4. [Subdomänenspezifische Entscheidungen](https://github.com/Archi-Lab/fae-team-1/wiki/Decision-Log)
     1. [Context Map](link)
-    2. [Spezifikation von REST APIs](https://github.com/Archi-Lab/fae-team-1/wiki/3.2-Spezifikation-von-REST-APIs-für-mindestens-einen-fachlichen-Vorgang)
+    2. [Spezifikation von REST APIs](https://github.com/Archi-Lab/fae-team-1/wiki/Spezifikation-von-REST-APIs-für-mindestens-einen-fachlichen-Vorgang)
     3. [Analyse des fachlichen Szenarios](https://github.com/Archi-Lab/fae-team-1/wiki/4.-Aufgabe)
     3. [API Design]()
