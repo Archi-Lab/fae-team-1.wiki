@@ -40,9 +40,6 @@ konstruieren (als BP)
   * sich außerhalb der Whitelist von erlaubten Orten befindet, wenn diese definiert ist, 
   * sich auf einem Ort einer Blacklist befindet, wenn dieser definiert ist,
 * Wenn eine dieser Bedingungen erfüllt ist, löst das System ein Ereignis „Ungewöhnlicher Ort“ aus. 
----
-
-Mehr dazu bald...
 
 ---
 ### Weblink
