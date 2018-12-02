@@ -123,7 +123,6 @@ Wenn es um Kommunikation zwischen BCs geht, heißt dies nicht unbedingt, dass ei
 
 ### Version 2 - Aufgabe 
 Auf Grund der methodischen Kritik im ersten Anlauf, wurde das Vorgehen für den zweiten Anlauf angepasst.
-[1. Anlauf](https://github.com/Archi-Lab/fae-team-1/wiki/1.-Version-Context-Map)
 
 So soll sich die neue Context Map auf die folgenden Building Blocks beschenken und die Beziehung zwischen diesen soll unidirektional dargestellt werden: 
 * Entity
