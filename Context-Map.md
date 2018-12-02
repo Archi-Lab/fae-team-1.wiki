@@ -191,7 +191,7 @@ Folglich wird das Value Objekt **Kontaktdaten** aus dem Context Map der Subdomä
 
 Zudem hat sich die Gruppe dazu entschieden, den Microservice Route mit dem Microservice Orte zu verbinden. Da, sonst niemals eine Entscheidung getroffen werden kann, ob eine DVP an einem Ort ist bzw. sich auf einer Route befindet, wo diese nicht sein darf. Anhand einer Liste, ob White oder Black  soll definiert werden, wo sich die DVP befinden darf oder nicht. Dadurch würde hier eine Trennung nicht sinnvoll sein. Dabei bleibt der Microservice zur Historischen Location bestehen, da es hierbei lediglich um eine Auflistung von den Orten/Routen handelt. 
 
-![contextmap_zwei_ms](https://user-images.githubusercontent.com/44506121/49283232-872b5780-f491-11e8-8b42-6e973c3cd0a0.jpg)
+<img width="453" alt="bildschirmfoto 2018-12-02 um 13 12 09" src="https://user-images.githubusercontent.com/44506121/49339553-0d7f9f00-f634-11e8-90e7-175f84ea947a.png">
 
 **Abbildung: Context Map v3**
 
