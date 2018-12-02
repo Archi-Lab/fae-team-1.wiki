@@ -1,3 +1,126 @@
+Hier wird aufgezeigt, wie wir an die Aufgabe herangegangen sind und zu welchem Ergebnis wir nach unserer Diskussion gekommen sind. 
+
+### Aufgabe 
+Es soll eine Context Map für die Subdomäne ,,Ungewöhnliche Route draußen“ erstellt werden. 
+Dazu sollen die wichtigsten Geschäftsobjekte und deren Beziehungen zusammengestellt werden und Überlappungen mit anderen Subdomäne ausgearbeitet werden.   
+ 
+* Als Vorlage diente uns hierbei die Darstellung von Martin Fowler. An dieser galt es sich zu orientieren: 
+
+https://martinfowler.com/bliki/BoundedContext.html
+
+Die zu verwendenden fachlichen Notationselemente sind im Abschnitt Building Blocks aufgeführt.
+
+**Abbildung: Übersicht Subdomänen**
+
+<img width="459" alt="ubersicht subdomanen" src="https://user-images.githubusercontent.com/44501091/47956099-b1c3e680-df9f-11e8-9f0a-74a787d38b75.png">
+
+### Building Blocks
+* Entity
+* Value Object (VO)
+* Aggregate
+* Aggregate Root
+* Repository
+* Service
+
+### Version 1 - Vorgehensweise
+1. Zuerst wurde ein gemeinsames Verständnis über die Aufgabenstellung geschaffen. Im Zuge dessen wurden unklare Begriffe gemeinsam definiert.
+
+2. Anschließend hat jedes Gruppenmitglied seine Context Map vorgestellt und erläutert, welche er im Laufe der Woche erstellt hat.  
+3. Zuletzt wurden die einzelnen Context Maps miteinander verglichen und auf Grundlage dessen wurde eine gemeinsame Context Map erstellt, die sich aus den schlüssigsten Aspekten der individuellen Ausarbeitungen zusammensetzt. Die Auswahl erfolgte dabei demokratisch.
+
+### Diskussion
+In diesem Abschnitt sind die relevantesten Fragen und Entscheidungen zusammengefasst, die gemeinsam diskutiert wurden.
+
+Welche Entitys bzw. Value Objects benötigen wir im Bezug auf **Orte** und **Routen** und wie sollen diese abgebildet werden?
+* Im Kern verwenden wir eine Value Object **Location**. Hierbei könnte es sich technisch um **GPS Koordinaten** handeln. Eine Solche **GPS Koordinate** würde sich dann aus **Längengrad** und **Breitengrad** zusammensetzen.
+* Aus dem Anforderungsdokument geht hervor, dass neben der Entity **Ort**, eine weitere Entity **Route** benötigt wird. Da es sich bei **Routen** um eine **Aneinanderreihung von Wegpunkten** handelt, haben wir uns dazu entschieden, dass **Routen** aus einer Mehrzahl von **Locations** bestehen müssen, die untereinander in einer Reihenfolgebeziehung stehen. 
+* Die Entity **Ort** lässt sich grundlegend auch auf das Value Object **Location** zurückführen. Im Vergleich sind **Orte** jedoch sowohl fachlich als auch räumlich weiter gefasst. So setzt sich beispielsweise der **Ort Stadtpark** aus mehreren **Locations** zusammen. Da es im Kontext der räumlichen Überwachung notwendig ist, die Grenzen von **Orten** definieren zu können, haben wir uns darauf verständigt, dass es sinnvoll ist, mit **Geofences** zu arbeiten. 
+* Ein Value Object **Geofence** definiert dabei die Grenzen eines **Ortes** durch mehrere **Locations**.
+* Zusammenfassend lässt sich die Beziehung folgendermaßen beschreiben:
+
+**Ort** -is composed of-> **Geofence** -is composed of many-> **Location** 
+
+Für welche Entity sollen **Orte**, **Routen** und **Locations** angelegt, verwaltet und später überwacht werden?
+* Für die Entity **Demenziell veränderte Person (DVP)**
+
+Was beschreibt ein **Ort** fachlich?
+* Ein **Ort** legt fest, wo sich die **DVP** i.d.R. befindet, bzw. wo diese sich nicht befindet.  (z.B.: Bäckerei, Park)
+
+Soll für die Verwaltung der **Whitelist** und **Blacklist** jeweils ein Repository angelegt werden?
+* Nein, die Gruppe hat sich mehrheitlich gegen Repositorys für die **Blacklist** und **Whitelist** ausgesprochen. 
+* Stattdessen wird für **Ort**, **Route** und **Location** jeweils ein Repository eingeführt. Ob es sich bei bestimmten **Orten**, **Routen** oder **Locations** um **Blacklist-Einträge** handelt, soll direkt an einem Attribut der späteren Entitäten bestimmbar sein.  
+* **Blacklist-Einträge** definieren dabei **Orte**, **Routen** und **Locations** fachlich als gefährlich.
+
+Wie wird bestimmt, an welchen **Orten**, **Routen** und **Locations** sich eine **DVP** häufig aufhält?
+* Diese Frage soll sich mit Hilfe des Repository **Location Historie** beantworten lassen. Da es sich bei einem Repository theoretisch um eine filterbare Liste aller Entitäten bzw. Vale Objects eines Typen handelt, soll es möglich sein, diese mit Hilfe von statistischen Operationen abzufragen (z.B.: Ermittle die Summe, wie oft die **DVP** in den letzten drei Monaten die unterschiedlichen **Locations** besucht hat und sortiere diese Summen absteigend).
+* Hierfür ist es jedoch erforderlich, dass an dem Value Object **Location** gespeichert wird, ob und wann die **DVP** diese besucht hat.
+
+Wie modellieren wir die **Anlaufstellen**? Ist hierfür ggf. auch Repository notwendig?
+* Bei einer **Anlaufstelle** handelt es sich um einen **Ort**, zu dem **Kontaktdaten** zu einer dritten Person hinterlegt wurden, die ggf. in einer Notlage, die sich an diesem **Ort** ereignet hat, helfen könnte. Dies kann beispielsweise die Freundin der **DVP** sein, die in der Nähe des Stadtparks wohnt.
+* Folglich handelt es sich bei einem **Ort** um eine **Anlaufstellen**, wenn die Entity **Ort** mit einem Value Object **Kontaktdaten** verknüpft ist.
+* Da sich die **Anlaufstelle** aus zwei Building Blocks zusammensetzt, ist für diese kein Repository notwendig.
+
+Gehört neben der **Überwachung**, die **Benachrichtigung** bzw. **Warnung**, beispielsweise wenn etwas nicht in Ordnung ist, ebenfalls in unseren Bounded Context? 
+* Die **Benachrichtigung** bzw. **Warnung** selbst gehört primär in die Subdomäne **Behebung einer Notlage**.
+* Es wäre jedoch denkbar, dass diese Funktionen durch einen Service, der sich in unserem Bounded Context befindet, ausgelöst werden. Dies ist sinnvoll, da die **Überwachung** bzw. **Ortung** der **DVP** durch Services aus unserem Bounded Context bewerkstelligt werden.
+
+### Ergebnis 
+Die Gruppe konnte sich auf die einzelnen Fachobjekte und deren grobe Beziehung untereinander einigen. Darüber hinaus wurde festgelegt, um welche Building Blocks es sich bei den einzelnen Fachobjekten handelt. 
+Die Zuordnung erfolgte folgendermaßen:
+  
+Entity
+* DVP
+* Ort
+* Route
+
+Value Object
+* Geofence
+* Kontaktdaten
+* Location 
+
+Repository
+* Orte
+* Routen
+* Location Historie 
+
+Service
+* Überwachung
+* Notification/Alert
+* Ortung 
+
+**Abbildung: Context Map v1**
+
+![fae contextmap final](https://user-images.githubusercontent.com/44501091/47955856-5cd3a080-df9e-11e8-93be-c2fd70daf532.png)
+
+### Überschneidungen bzw. Überlappungen mit anderen Subdomäne
+
+Ungewöhnliches Verhalten 
+* DVP (Mittelpunkt, Hauptfugur – für jede Subdomäne von Bedeutung)
+* Orte (Wo kann das ungewöhnliche Verhalten aufgetreten?)
+* Ort (zu dem Repository Orte, der Ort)
+
+Demenziell veränderte Person
+* DVP (Mittelpunkt, Hauptfugur – für jede Subdomäne von Bedeutung)
+
+Behebung einer Notlage 
+* DVP (Mittelpunkt, Hauptfugur – für jede Subdomäne von Bedeutung)
+* Notification/Altert (Welche BP muss benachrichtig werden, bei einer ungewöhnlichen Situation?)
+
+Draußen-Ortung
+* Location (GPS-Koordinate, wichtig für Positionsbestimmung bzw. Standortbestimmung)
+* Ortung (Hier Ortung der DVP durchführen)
+
+### Probleme 
+* Gemeinsame Sprache:
+Jeder hatte ein anderes Verständnis von den Begriffen (z.B.: Wo liegt der Unterschied zwischen einem Ort und einer Anlaufstelle?)
+
+### Methodische Kritik
+Ist es zu diesem Zeitpunkt bereits sinnvoll Services zu definieren? 
+* Antwort: In diesem frühen Stadium ist es noch nicht sonderlich sinnvoll. Es soll sich zunächst auf Entitys, Value Objekts und Aggregates konzentriert werden. Zu viel Differenzierung macht das ganze unklarer.
+* Antwort: Wir Sprechen noch nicht von Services, sondern einfach nur von Überlappungen mit den anderen BCs. 
+Wenn es um Kommunikation zwischen BCs geht, heißt dies nicht unbedingt, dass eine Überlappung vorliegen muss.
+
+
 ### Version 2 - Aufgabe 
 Auf Grund der methodischen Kritik im ersten Anlauf, wurde das Vorgehen für den zweiten Anlauf angepasst.
 [1. Anlauf](https://github.com/Archi-Lab/fae-team-1/wiki/1.-Version-Context-Map)
@@ -72,3 +195,7 @@ Zudem hat sich die Gruppe dazu entschieden, den Microservice Route mit dem Micro
 **Abbildung: Context Map v3**
 
 ![contextmap_zwei_ms](https://user-images.githubusercontent.com/44506121/49283232-872b5780-f491-11e8-8b42-6e973c3cd0a0.jpg)
+
+----
+### Weblink 
+https://martinfowler.com/bliki/BoundedContext.html (aufgerufen am: 31.10.2018). 
