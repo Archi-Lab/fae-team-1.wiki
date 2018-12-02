@@ -1,4 +1,5 @@
-<img width="801" alt="bildschirmfoto 2018-12-02 um 13 27 23" src="https://user-images.githubusercontent.com/44506121/49339744-90095e00-f636-11e8-9b4d-20f562981a04.png">
+<img width="795" alt="bildschirmfoto 2018-12-02 um 13 27 23" src="https://user-images.githubusercontent.com/44506121/49339774-f0000480-f636-11e8-9570-e92a7791d160.png">
+
 
 ---
 
