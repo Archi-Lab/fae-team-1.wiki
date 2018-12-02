@@ -63,7 +63,7 @@ Prof. Bente hat angemerkt, dass die Verwaltung von **Anlaufstellen** eigentlich 
 
 ### Version 3 
 
-Bisher hat sich die Gruppe drauf verständigt, dass **Orte** die mit **Kontaktdaten** verknüpft sind, als **Anlaufstellen** betrachtet werden. Dieser Aspekt entfällt in Zukunft aus dem genannten Grund von Herrn Bente.
+Bisher hat sich die Gruppe drauf verständigt, dass **Orte** die mit **Kontaktdaten** verknüpft sind, als **Anlaufstellen** betrachtet werden. Dieser Aspekt entfällt in Zukunft aus dem oben genannten Grund von Herrn Bente.
 
 Folglich wird das Value Objekt **Kontaktdaten** aus dem Context Map der Subdomäne **Ungewöhnliche Route draußen** entfernt.
 
