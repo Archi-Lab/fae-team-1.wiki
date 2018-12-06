@@ -1,6 +1,5 @@
 # Aufgabe
-Jedes der vier Teams hat ein fachliches Szenario erhalten, welches es zu analysieren gilt. Der Fokus liegt hierbei auf der Modellierung möglicher REST APIs.
-
+Jedes der vier Teams hat ein [fachliches Szenario](https://github.com/Archi-Lab/fae-team-1/wiki#szenario) erhalten, welches es zu analysieren gilt. Der Fokus liegt hierbei auf der Modellierung möglicher REST APIs.
 ### Szenario für Team 1 - Ungewöhnliche Orte draußen 
 * Ein Orts-Ereignis für die DVP mit einer bestimmten ID trifft ein. 
 * Das System prüft, ob die entsprechende DVP 
