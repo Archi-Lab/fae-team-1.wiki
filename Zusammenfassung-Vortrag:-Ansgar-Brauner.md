@@ -17,6 +17,23 @@
   * Must: z.B. Immer mindestens 2 Instanzen von jedem Micro Service starten
   * Should
   * Could
+
+# Autonomy
+* Teams sind autonom unterwegs 
+* Sollen Dinge tun ohne beeinflusst zu werden 
+* Software sollte unabhängig deployed werden 
+* Services widerstandsfähig bauen 
+
+Es gibt keine gemeinsame Datenbank, jedes Service hat seine eigene DB mit einer eigenen Datenbankstruktur. 
+Jeder Service ist dementsprechend auch nur dafür verantwortlich. 
+
+# Autonomie – Vorteile 
+* Jedes Team kann entscheiden welche Programmiersprache man verwendet
+* Team A arbeitet z.B. in Scala und Team B in Java oder spring 
+  * Trotz unterschiedlicher Programmiersprachen, kann am Ende ein gemeinsames Produkt entstehen
+Kommunikation 
+Technik soll wenig/nicht miteinander sprechen 
+
 # Apache Kafka für Events
 * Events sind nur für die interne Kommunikation zwischen Microservices gedacht
 * Die Kommunikation per Events ist Asynchron
