@@ -18,7 +18,7 @@
   * Should
   * Could
 
-# Autonomy
+# Autonomie
 * Teams sind autonom unterwegs 
 * Sollen Dinge tun ohne beeinflusst zu werden 
 * Software sollte unabhängig deployed werden 
