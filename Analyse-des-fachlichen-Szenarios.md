@@ -1,13 +1,5 @@
 # Aufgabe
-Jedes der vier Teams hat ein [fachliches Szenario](https://github.com/Archi-Lab/fae-team-1/wiki#szenario) erhalten, welches es zu analysieren gilt. Der Fokus liegt hierbei auf der Modellierung möglicher REST APIs.
-### Szenario für Team 1 - Ungewöhnliche Orte draußen 
-* Ein Orts-Ereignis für die DVP mit einer bestimmten ID trifft ein. 
-* Das System prüft, ob die entsprechende DVP 
-  * nicht innerhalb ihres Geo-Fence-Bereichs ist, wenn dieser definiert ist, 
-  * sich nicht auf einer erlaubten Route befindet, wenn dieser definiert ist, 
-  * sich außerhalb der Whitelist von erlaubten Orten befindet, wenn diese definiert ist, 
-  * sich auf einem Ort einer Blacklist befindet, wenn dieser definiert ist,
-* Wenn eine dieser Bedingungen erfüllt ist, löst das System ein Ereignis „Ungewöhnlicher Ort“ aus. 
+Das [fachliches Szenario](https://github.com/Archi-Lab/fae-team-1/wiki#szenario) zur "ungewöhnlichen Route draußen" soll analysiert werden. Dabei soll der Fokus auf der Modellierung möglicher REST APIs liegen.
 
 # Vorgehensweise
 * Aufgabenstellung wird zunächst von jedem einzelnen durchlesen 
