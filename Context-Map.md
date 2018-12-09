@@ -1,6 +1,7 @@
 Hier wird aufgezeigt, wie wir an die Aufgabe herangegangen sind und zu welchem Ergebnis wir nach unserer Diskussion gekommen sind. 
 
 # Context Map: Version 1
+**Aufgabe für Fr, 26.10.18**
 
 ### Aufgabe 
 Es soll eine Context Map für die Subdomäne ,,Ungewöhnliche Route draußen“ erstellt werden. 
@@ -122,6 +123,8 @@ Ist es zu diesem Zeitpunkt bereits sinnvoll Services zu definieren?
 * Antwort: Wir Sprechen noch nicht von Services, sondern einfach nur von Überlappungen mit den anderen BCs. 
 Wenn es um Kommunikation zwischen BCs geht, heißt dies nicht unbedingt, dass eine Überlappung vorliegen muss.
 
+# Context Map: Version 2
+**Aufgabe für Fr, 02.11.18**
 
 ### Version 2 - Aufgabe 
 Auf Grund der methodischen Kritik im ersten Anlauf, wurde das Vorgehen für den zweiten Anlauf angepasst.
