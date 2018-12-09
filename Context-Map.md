@@ -1,5 +1,7 @@
 Hier wird aufgezeigt, wie wir an die Aufgabe herangegangen sind und zu welchem Ergebnis wir nach unserer Diskussion gekommen sind. 
 
+# Context Map: Version 1
+
 ### Aufgabe 
 Es soll eine Context Map für die Subdomäne ,,Ungewöhnliche Route draußen“ erstellt werden. 
 Dazu sollen die wichtigsten Geschäftsobjekte und deren Beziehungen zusammengestellt werden und Überlappungen mit anderen Subdomäne ausgearbeitet werden.   
