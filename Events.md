@@ -11,7 +11,7 @@ Innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** werden primär zwei 
 * Wie der fachlichen Vorgabe vom PO zu entnehmen ist, werden mit Hilfe des **Orts Event** die aktuellen Standortdaten der DVP übermittelt.
 * Das **Orts Event** wird von beiden Microservices innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** abonniert. 
 * Innerhalb des Microservice **Standortverlauf** werden die - durch das **Orts Event** übermittelten - aktuellen Standortdaten der DVP historisiert.  
-* Innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort**
+* Innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** werden die Standortdaten der DVP durch den den Service **Ungewöhnliche Aufenthaltsorte erkennen** überprüft (siehe: Ungewöhnlicher Aufenthaltsort erkannt).
 
 <img width="645" alt="orts event" src="https://user-images.githubusercontent.com/44501091/49699453-a2087500-fbd1-11e8-91fb-a9a3ac42b276.png">
 
