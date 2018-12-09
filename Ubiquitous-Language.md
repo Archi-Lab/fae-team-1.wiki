@@ -14,6 +14,9 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverst
 * **Lokation:** Die Lokation kann als GPS Koordinate aufgefasst werden, die sich aus Längen- und Breitengrad zusammensetzt 
 * **Zeitpunkt:** legt fest, wann eine DVP an einer Lokation war
 * **Historische Lokation:** Hierdurch kann bestimmt werden, an welchen Orten, Routen und Lokationen sich eine DVP häufig aufhält. Hierbei soll es möglich sein, Filterungen mit Hilfe statischer Operationen vornehmen zu können. Beispielsweise soll ermittelbar sein, wie oft die DVP in den letzten drei Wochen bei unterschiedlichen Orten war und die Summe der Ergebnisse soll absteigend sortiert werden 
+* Domäne
+* Subdomäne
+* Bounded Context
 
 
 
