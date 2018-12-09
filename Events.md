@@ -24,6 +24,8 @@ Innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** werden primär zwei 
 
 **Abbildung: Ungewöhnlicher Aufenthaltsort erkannt**
 
+### Gewöhnlicher Aufenthaltsort erkannt
+
 
 ## Events die unsere Microservices von anderen benötigen:
 ...
