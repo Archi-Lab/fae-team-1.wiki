@@ -1,3 +1,5 @@
+**Aufgabe für Fr, 09.11.18**
+
 ### Aufgabe
 * Spezifikation von REST-APIs für mindestens einen fachlichen Vorgang 
 * Im Team überlegen, welche fachlichen Vorgänge (Geschäftsprozesse) unsere Subdomäne abbildet 
