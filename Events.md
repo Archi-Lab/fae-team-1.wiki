@@ -13,7 +13,7 @@ Events sammeln, die in unserer Subdomäne auftreten können bzw. welche wir von 
 * Innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** werden die Standortdaten der DVP durch den den Service **Ungewöhnliche Aufenthaltsorte erkennen** überprüft (siehe: Ungewöhnlicher Aufenthaltsort erkannt).
 
 ![image](https://user-images.githubusercontent.com/44501091/49876569-f145e400-fe23-11e8-87b7-472366db5f45.png)
-**Abbildung: Übersicht Subdomänen**
+**Abbildung: Event - Orts Event**
 
 ### Weitere benötigt Events
 Da die gesamte subdomänen übergreifende Kommunikation mit Hilfe von Events abgebildet werden soll, werden eine Vielzahl von weiteren Events aus der Sphäre von anderen Subdomänen benötigt.   
@@ -32,7 +32,7 @@ Da die gesamte subdomänen übergreifende Kommunikation mit Hilfe von Events abg
 * Das Event **Ungewöhnlicher Aufenthaltsort erkannt** muss dann innerhalb der Subdomäne **Behebung einer Notlage** behandelt werden. Dieser Subdomäne obliegt es letztendlich zu entscheiden, ob es sich um eine Notlage handelt.    
 
 ![image](https://user-images.githubusercontent.com/44501091/49876486-ccea0780-fe23-11e8-941f-2c35dbaded5a.png)
-**Abbildung: Übersicht Subdomänen**
+**Abbildung: Event - Ungewöhnlicher Aufenthaltsort erkannt**
 
 ### Event: Gewöhnlicher Aufenthaltsort erkannt
 * Das Event **Gewöhnlicher Aufenthaltsort erkannt** wird von dem Service **Gewöhnliche Aufenthaltsorte erkennen** innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** erzeugt.
@@ -41,7 +41,7 @@ Da die gesamte subdomänen übergreifende Kommunikation mit Hilfe von Events abg
 * Das Event **Gewöhnlicher Aufenthaltsort erkannt** muss dann innerhalb der Subdomäne **Behebung einer Notlage** behandelt werden.
 
 ![image](https://user-images.githubusercontent.com/44501091/49876384-8eece380-fe23-11e8-89cd-0199d3b356f2.png)
-**Abbildung: Übersicht Subdomänen**
+**Abbildung: Event - Gewöhnlicher Aufenthaltsort erkannt**
 
 ### Weitere erstellte Events
 * Event: Lokation (Route) oder Lokation + Geofence (Ort) angelegt
