@@ -5,8 +5,8 @@ Events sammeln, die in unserer Subdomäne auftreten können bzw. welche wir von 
 
 ## Events die von Microservices anderer Subdomänen benötigt werden:
 
-### Orts Event
-* Das **Orts Event** wird von dem Service **Ortung** innerhalb des gemockten Microservices **Draußen-Ortung** erzeugt. Streng genommen, handelt es sich bei diesem Event also nicht um eins, welches von unserem Microservice veröffentlicht wird.
+### Event: Orts Event
+* Das **Orts Event** wird von dem Service **Ortung** innerhalb des gemockten Microservices **Draußen-Ortung** erzeugt. Es handelt sich bei diesem Event also nicht um eins, welches von unseren Microservices veröffentlicht wird.
 * Wie der fachlichen Vorgabe vom PO zu entnehmen ist, werden mit Hilfe des **Orts Event** die aktuellen Standortdaten der DVP übermittelt.
 * Das **Orts Event** wird von beiden Microservices innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** abonniert. 
 * Innerhalb des Microservice **Standortverlauf** werden die - durch das **Orts Event** übermittelten - aktuellen Standortdaten der DVP historisiert.  
@@ -14,15 +14,11 @@ Events sammeln, die in unserer Subdomäne auftreten können bzw. welche wir von 
 
 ## Events die von Microservices unserer Subdomänen erstellt werden:
 
-### Ungewöhnlicher Aufenthaltsort erkannt
+### Event: Ungewöhnlicher Aufenthaltsort erkannt
 * Das **Ungewöhnlicher Aufenthaltsort erkannt Event** wird von dem Service **Ungewöhnliche Aufenthaltsorte erkennen** innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** erzeugt.
+* Der Service **Ungewöhnliche Aufenthaltsorte erkennen** überprüft die Standortdaten der DVP. Wenn erkannt wird, dass sich die DVP außerhalb des erlaubten Bereiches aufhält, so persistiert der Service, die Standortdaten aus dem entsprechenden **Orts Event**. Kommende **Orts Events (Standortdaten)** werden ebenfalls überprüft und, wenn sie sich im nicht erlaubten Bereich befinden, persistiert.
+* Befindet sich die DVP für einen definierten Zeitraum außerhalb des erlaubten Bereiches, so wird das Event **Ungewöhnlicher Aufenthaltsort erkannt** veröffentlicht.
+* Das Event **Ungewöhnlicher Aufenthaltsort erkannt** muss dann innerhalb der Subdomäne **Behebung einer Notlage** behandelt werden. Dieser Subdomäne obliegt es letztendlich zu entscheiden, ob es sich um eine Notlage handelt.    
 
-### Gewöhnlicher Aufenthaltsort erkannt
-
-
-
-
-
-
-
-Innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** werden primär zwei Events erzeugt und veröffentlicht. Die beiden Events sind von den fachlichen Szenarios abgegleitet, die in dem [verlinkten Kapitel](https://github.com/Archi-Lab/fae-team-1/wiki/Analyse-des-fachlichen-Szenarios) erläutert sind.
+### Event: Gewöhnlicher Aufenthaltsort erkannt
+* Das **Gewöhnlicher Aufenthaltsort erkannt Event** wird von dem Service **Gewöhnliche Aufenthaltsorte erkennen** innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** erzeugt.
