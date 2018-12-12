@@ -188,7 +188,7 @@ Entity
 ### Feedback:
 Prof. Bente hat angemerkt, dass die Verwaltung von **Anlaufstellen** eigentlich nicht in der Subdomäne **Ungewöhnliche Route draußen** liegt. Hierbei handelt es sich um einen Fehler bzw. eine unklar definierte Stelle im Anforderungsdokument.
 
-# Context Map: Version 2
+# Context Map: Version 3
 Aufgabe für Fr, 09.11.18
 
 Bisher hat sich die Gruppe drauf verständigt, dass **Orte** die mit **Kontaktdaten** verknüpft sind, als **Anlaufstellen** betrachtet werden. Dieser Aspekt entfällt in Zukunft aus dem oben genannten Grund von Herrn Bente.
