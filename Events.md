@@ -12,6 +12,10 @@ Events sammeln, die in unserer Subdomäne auftreten können bzw. welche wir von 
 * Innerhalb des Microservice **Standortverlauf** werden die - durch das **Orts Event** übermittelten - aktuellen Standortdaten der DVP historisiert.  
 * Innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** werden die Standortdaten der DVP durch den den Service **Ungewöhnliche Aufenthaltsorte erkennen** überprüft (siehe: Ungewöhnlicher Aufenthaltsort erkannt).
 
+### Weitere benötigt Events
+Da die gesamte subdomänen übergreifende Kommunikation mit Hilfe von Events abgebildet werden soll, werden eine Vielzahl von weiteren Events aus der Sphäre von anderen Subdomänen benötigt.   
+# 
+
 ## Events die von Microservices unserer Subdomänen erstellt werden:
 
 ### Event: Ungewöhnlicher Aufenthaltsort erkannt
