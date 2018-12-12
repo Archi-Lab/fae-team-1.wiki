@@ -34,6 +34,8 @@ Da die gesamte subdomänen übergreifende Kommunikation mit Hilfe von Events abg
 * Hierbei ist auch wieder die Implementierung einer Logik denkbar, die sicherstellt, dass sich die DVP für einen bestimmbaren Zeitraum im erlaubten Bereich aufhält, bevor das Event veröffentlicht wird.
 * Das Event **Gewöhnlicher Aufenthaltsort erkannt** muss dann innerhalb der Subdomäne **Behebung einer Notlage** behandelt werden.
 
+![image](https://user-images.githubusercontent.com/44501091/49876384-8eece380-fe23-11e8-89cd-0199d3b356f2.png)
+
 ### Weitere erstellte Events
 * Event: Lokation (Route) oder Lokation + Geofence (Ort) angelegt
 * Event: Lokation (Route) oder Lokation + Geofence (Ort) bearbeitet
