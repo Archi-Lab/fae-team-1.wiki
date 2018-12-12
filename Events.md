@@ -21,7 +21,7 @@ Events sammeln, die in unserer Subdomäne auftreten können bzw. welche wir von 
 * Das Event **Ungewöhnlicher Aufenthaltsort erkannt** muss dann innerhalb der Subdomäne **Behebung einer Notlage** behandelt werden. Dieser Subdomäne obliegt es letztendlich zu entscheiden, ob es sich um eine Notlage handelt.    
 
 ### Event: Gewöhnlicher Aufenthaltsort erkannt
-* Das Event **Gewöhnlicher Aufenthaltsort erkannt ** wird von dem Service **Gewöhnliche Aufenthaltsorte erkennen** innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** erzeugt.
+* Das Event **Gewöhnlicher Aufenthaltsort erkannt** wird von dem Service **Gewöhnliche Aufenthaltsorte erkennen** innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** erzeugt.
 * Der Service **Gewöhnliche Aufenthaltsorte erkennen** überprüft die Standortdaten der DVP, vergleichbar mit dem Service **Ungewöhnliche Aufenthaltsorte erkennen**. Wenn erkannt wird, dass sich die DVP wieder innerhalb des erlaubten Bereiches aufhält, so wird das Event **Gewöhnlicher Aufenthaltsort erkannt** veröffentlicht.
 * Hierbei ist auch wieder die Implementierung einer Logik denkbar, die sicherstellt, dass sich die DVP für einen bestimmbaren Zeitraum im erlaubten Bereich aufhält, bevor das Event veröffentlicht wird.
 * Das Event **Gewöhnlicher Aufenthaltsort erkannt** muss dann innerhalb der Subdomäne **Behebung einer Notlage** behandelt werden.
