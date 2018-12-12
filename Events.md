@@ -14,15 +14,15 @@ Events sammeln, die in unserer Subdomäne auftreten können bzw. welche wir von 
 
 ### Weitere benötigt Events
 Da die gesamte subdomänen übergreifende Kommunikation mit Hilfe von Events abgebildet werden soll, werden eine Vielzahl von weiteren Events aus der Sphäre von anderen Subdomänen benötigt.   
-# Event: DVP angelegt
-# Event: DVP bearbeitet
-# Event: 
-# Event:
-# Event:
-# Event:
-# Event:
-# Event:
-# Event:
+* Event: DVP angelegt
+* Event: DVP bearbeitet
+* Event: 
+* Event:
+* Event:
+* Event:
+* Event:
+* Event:
+* Event:
 
 ## Events die von Microservices unserer Subdomänen erstellt werden:
 
