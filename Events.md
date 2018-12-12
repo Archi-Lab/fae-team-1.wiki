@@ -42,7 +42,3 @@ Da die gesamte subdomänen übergreifende Kommunikation mit Hilfe von Events abg
 
 ![image](https://user-images.githubusercontent.com/44501091/49876384-8eece380-fe23-11e8-89cd-0199d3b356f2.png)
 **Abbildung: Event - Gewöhnlicher Aufenthaltsort erkannt**
-
-### Weitere erstellte Events
-* Event: Lokation (Route) oder Lokation + Geofence (Ort) angelegt
-* Event: Lokation (Route) oder Lokation + Geofence (Ort) bearbeitet
