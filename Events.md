@@ -18,7 +18,7 @@ Innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** werden primär zwei 
 **Abbildung: Orts Event**
 
 ### Ungewöhnlicher Aufenthaltsort erkannt
-...
+* Das **Ungewöhnlicher Aufenthaltsort erkannt Event** wird von dem Service **Ungewöhnliche Aufenthaltsorte erkennen** innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** erzeugt.
 
 <img width="643" alt="ungewohnlicher aufenthaltsort erkannt" src="https://user-images.githubusercontent.com/44501091/49699462-d5e39a80-fbd1-11e8-8280-8a01271f7f67.png">
 
