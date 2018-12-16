@@ -4,7 +4,7 @@
 
 ### Frage: Was ist daran schlecht eine MS-Architektur zu haben, die nur aus synchronen aufrufen besteht?
 ### Problem 1: Widerstandsfähigkeit ist nicht so hoch 
---> es herrscht eine mangelnde Widerstandsfähigkeit
+
 * Ein Request kommt über das Gateway rein und irgendein Service ist primär dafür verantwortlich und hat nicht alle Daten und das Know-how diesen Request zu beantworten 
 * Dadurch wird das Request an weitere Services weitergegeben (die einen Subrequest machen können)
 * Je verzweigter man es macht, desto wahrscheinlicher ist es, dass irgendein Service mal nicht antworten kann, weil:
@@ -30,7 +30,7 @@
 Wichtig: Das sind alles keine Ansätze, mit denen die einzelnen Probleme gelöst werden können
 
 ### Was kann man gegen die Probleme tun?
---> Beste Lösung wäre: “having data before needing data”
+Beste Lösung wäre: “having data before needing data”
 * Man hat die Daten schon da und muss nicht „rumlaufen“ und die Daten einsammeln bei anderen Services 
 * Nun ist es aber nicht so, Jeder hat seine eigenen Daten mit seiner eigenen Domäne und wenn man die Daten haben möchte, dann muss man nachfragen 
 * Funktioniert so nicht 
@@ -67,7 +67,7 @@ Wichtig: Das sind alles keine Ansätze, mit denen die einzelnen Probleme gelöst
 * Dadurch herrscht eine Unabhängigkeit zum System  
 
 ### Events sind als Teil einer API anzusehen 
---> Verschiedene Regeln beim Eventing 
+### Verschiedene Regeln beim Eventing 
 * Events müssen in sich geschlossen („self contained“) sein 
 * Bei Events werden nur Fakten publiziert (beim Publikationsservice)
 * Erst nachdem ein Miroservice den Datensatz des Events persistiert hat, sollte committed werden
@@ -129,11 +129,11 @@ Folgende Aspekte sind zu beachten:
 * Consumer muss in der Lage sein, nochmal alles neu zu konsumieren 
 * Es kann ein Error-Repository gebaut werden 
 --> Da, beim Konsumieren können zwei Sorten von Fehler passieren 
-* 1. Temporärer Fehler
+1. Temporärer Fehler
   * Man kann in die DB gerade nicht reinschreiben 
   * Hierbei hat man etwas Konsumiert aber kann es nicht persistieren 
   * Bei diesem Problem wird der Consumer gestoppt und es wird eine gewisse Zeit abgewartet (z.B. 1 Minute) ob die Infrastruktur wieder in Ordnung ist 
-* 2. Unerwarteter Fehler
+2. Unerwarteter Fehler
   * Es kann sein, dass man das Topic nicht lesen kann (z.B. aufgrund der Semantik oder Syntax)
   * Die Events, die nicht bearbeitet werden können, werden in das Error-Repository gelegt und die Fehler werden in dieser DB behoben und wieder herausgenommen. Hierbei gehen die Daten nicht verloren  
 * Es gibt drei Datenbanken: 
