@@ -1,1 +1,1 @@
-..
+![sebastian_gauder](https://user-images.githubusercontent.com/44506121/50055732-0e93ee80-0153-11e9-8bcb-366324a42a63.png)
