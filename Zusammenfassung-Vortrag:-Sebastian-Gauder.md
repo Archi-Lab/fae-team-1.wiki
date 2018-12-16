@@ -21,7 +21,7 @@
 
 ### Problem 2:  Kettenbildung 
 * Es ist in performant Ketten zu bilden
-* durch die Kettenbildung können die Laufzeiten der einzelnen Aufrufe zusammenaddiert werden
+* Durch die Kettenbildung können die Laufzeiten der einzelnen Aufrufe zusammenaddiert werden
 
 ### Dinge die dagegen helfen können: 
 * Parallelisierung
