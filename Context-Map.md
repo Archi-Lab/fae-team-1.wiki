@@ -14,7 +14,7 @@ Die zu verwendenden fachlichen Notationselemente sind im Abschnitt Building Bloc
 
 **Abbildung: Übersicht Subdomänen**
 
-# Context Map: Version 3
+# Version 3
 Aufgabe für Fr, 09.11.18
 
 Bisher hat sich die Gruppe drauf verständigt, dass **Orte** die mit **Kontaktdaten** verknüpft sind, als **Anlaufstellen** betrachtet werden. Dieser Aspekt entfällt in Zukunft aus dem oben genannten Grund von Herrn Bente.
@@ -27,7 +27,7 @@ Zudem hat sich die Gruppe dazu entschieden, den Microservice Route mit dem Micro
 
 **Abbildung: Context Map v3**
 
-# Context Map: Version 2
+# Version 2
 **Aufgabe für Fr, 02.11.18**
 
 ### Version 2 - Aufgabe 
@@ -91,7 +91,7 @@ Prof. Bente hat angemerkt, dass die Verwaltung von **Anlaufstellen** eigentlich 
 
 **Abbildung: Context Map v2**
 
-# Context Map: Version 1
+# Version 1
 **Aufgabe für Fr, 26.10.18** 
 
 ### Version 1 - Vorgehensweise
