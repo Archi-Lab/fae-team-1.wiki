@@ -17,7 +17,7 @@ Die zu verwendenden fachlichen Notationselemente sind im Abschnitt Building Bloc
 # Version 4
 Fr, 30.11.2018
 
-Änderung der Bezeichnungen, der Mircoservices _Route/Orte_ und _Historische-Location_ sowie des Services _Notlagenerkennung_. Dabei wird hier die _Notlagenerkennung_ aus anschaulichkeitsgründen nicht in einer Modellierten-Version dargestellt. 
+Änderung der Bezeichnungen, der Mircoservices _Route/Orte_ und _Historische-Location_ sowie des Services _Notlagenerkennung_. Dabei wird hier die der Service _ungewöhnliche Aufenthaltsorte erkennen_ (frühere Bezeichnung:  _Notlagenerkennung_) aus anschaulichkeitsgründen nicht in einer Modellierten-Version dargestellt. 
 
 <img width="596" alt="bildschirmfoto 2018-12-21 um 15 03 08" src="https://user-images.githubusercontent.com/44506121/50346120-a9b10d80-0531-11e9-973a-e15bd1fa7465.png">
 
@@ -32,6 +32,7 @@ Bisher hat sich die Gruppe drauf verständigt, dass **Orte** die mit **Kontaktda
 Folglich wird das Value Objekt **Kontaktdaten** aus dem Context Map der Subdomäne **Ungewöhnliche Route draußen** entfernt.
 
 Zudem hat sich die Gruppe dazu entschieden, den Microservice Route mit dem Microservice Orte zu verbinden. Da, sonst niemals eine Entscheidung getroffen werden kann, ob eine DVP an einem Ort ist bzw. sich auf einer Route befindet, wo diese nicht sein darf. Anhand einer Liste, ob White oder Black  soll definiert werden, wo sich die DVP befinden darf oder nicht. Dadurch würde hier eine Trennung nicht sinnvoll sein. Dabei bleibt der Microservice zur Historischen Location bestehen, da es hierbei lediglich um eine Auflistung von den Orten/Routen handelt. 
+Außerdem hat sich das Team dazu entschieden, den Service _Überwachung_ umzubennen in _Notlagenerkennung,_ da dieser Begriff für uns schlüssiger für den Service ist. 
 
 <img width="453" alt="bildschirmfoto 2018-12-02 um 13 12 09" src="https://user-images.githubusercontent.com/44506121/49339553-0d7f9f00-f634-11e8-90e7-175f84ea947a.png">
 
