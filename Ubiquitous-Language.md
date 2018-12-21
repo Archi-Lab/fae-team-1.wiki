@@ -17,7 +17,7 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverst
 * **Domäne:**
 * **Subdomäne:**
 * **Bounded Context:**
-* **Sercice:**
+* **Service:**
 * **Microservice:**
 * **Notlagenerkennung:**
 * **Event:**
