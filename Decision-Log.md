@@ -19,13 +19,16 @@ Hier werden alle getroffenen Architekurentscheidungen festgehalten:
 
 ### Fr, 16.11.2018:
 
+### Nutzung: Monorepository oder Multirepository? 
+* Monorepository: Für jeden einzelnen Microservice gibt es ein Repository (z.B. Facebook, Google)
+* Multireposotiory: Für alle Mircoservices gibt es ein Repository (z.B. Netflix)
+
 ### Fr, 09.11.2018:
 
 ### Fr, 02.11.2018:
 
 ### Fr, 26.10.2018:
 * ...
-
 
 
 
