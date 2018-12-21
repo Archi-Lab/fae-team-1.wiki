@@ -23,9 +23,6 @@ Nach einem Austausch mit Herrn Bente, hat sich das Team dazu entschieden, bei ei
 
 ### Fr, 09.11.2018:
 ### 2.Iteration: Context Map ([Version 3](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-3))
-
-Wir haben uns dazu entschieden, den Service _Überwachung_ in _Notlagenerkennung_ umzubenennen, da wir den Begriff der Überwachung nicht geeignet für den Service fanden
-
 ...
 
 ### Fr, 02.11.2018:
