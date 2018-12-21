@@ -3,6 +3,8 @@ Hier werden alle getroffenen Architekurentscheidungen festgehalten.
 ### Fr, 21.12.2018: 
 
 ### Fr, 07.12.2018:
+Wir haben uns dazu entschieden, Änderungen bei einzelnen Bezeichnungen vorzunehmen, da wir die einzelnen Bezeichnungen nicht klar genug bzw. zu unpassend fanden. 
+
 * Umbenennung des Microservices **Lokation Historie** in **Standortverlauf**
 * Umbenennung des Microservices **Route / Ort** in **Ungewöhnlicher Aufenthaltsort**
 * Umbenennung des Services **Notlagenerkennung** in **Ungewöhnliche Aufenthaltsorte erkennen**
