@@ -1,8 +1,5 @@
 Hier wird aufgezeigt, wie wir an die Aufgabe herangegangen sind und zu welchem Ergebnis wir nach unserer Diskussion gekommen sind. 
 
-# Context Map: Version 1
-**Aufgabe für Fr, 26.10.18**
-
 ### Aufgabe 
 Es soll eine Context Map für die Subdomäne ,,Ungewöhnliche Route draußen“ erstellt werden. 
 Dazu sollen die wichtigsten Geschäftsobjekte und deren Beziehungen zusammengestellt werden und Überlappungen mit anderen Subdomäne ausgearbeitet werden.   
@@ -17,13 +14,85 @@ Die zu verwendenden fachlichen Notationselemente sind im Abschnitt Building Bloc
 
 **Abbildung: Übersicht Subdomänen**
 
-### Building Blocks
+# Context Map: Version 3
+Aufgabe für Fr, 09.11.18
+
+Bisher hat sich die Gruppe drauf verständigt, dass **Orte** die mit **Kontaktdaten** verknüpft sind, als **Anlaufstellen** betrachtet werden. Dieser Aspekt entfällt in Zukunft aus dem oben genannten Grund von Herrn Bente.
+
+Folglich wird das Value Objekt **Kontaktdaten** aus dem Context Map der Subdomäne **Ungewöhnliche Route draußen** entfernt.
+
+Zudem hat sich die Gruppe dazu entschieden, den Microservice Route mit dem Microservice Orte zu verbinden. Da, sonst niemals eine Entscheidung getroffen werden kann, ob eine DVP an einem Ort ist bzw. sich auf einer Route befindet, wo diese nicht sein darf. Anhand einer Liste, ob White oder Black  soll definiert werden, wo sich die DVP befinden darf oder nicht. Dadurch würde hier eine Trennung nicht sinnvoll sein. Dabei bleibt der Microservice zur Historischen Location bestehen, da es hierbei lediglich um eine Auflistung von den Orten/Routen handelt. 
+
+<img width="453" alt="bildschirmfoto 2018-12-02 um 13 12 09" src="https://user-images.githubusercontent.com/44506121/49339553-0d7f9f00-f634-11e8-90e7-175f84ea947a.png">
+
+**Abbildung: Context Map v3**
+
+# Context Map: Version 2
+**Aufgabe für Fr, 02.11.18**
+
+### Version 2 - Aufgabe 
+Auf Grund der methodischen Kritik im ersten Anlauf, wurde das Vorgehen für den zweiten Anlauf angepasst.
+
+So soll sich die neue Context Map auf die folgenden Building Blocks beschenken und die Beziehung zwischen diesen soll unidirektional dargestellt werden: 
 * Entity
-* Value Object (VO)
+* Value Object
 * Aggregate
 * Aggregate Root
-* Repository
-* Service
+
+### Version 2 - Vorgehensweise
+Die im ersten Anlauf erstellte Context Map wird als Grundlage verwendet und in ihrer Komplexität reduziert. Hierfür wird auf die Verwendung von Repositories und Services verzichtet.
+
+Stattdessen soll der Fokus jetzt auf die Aggregates bzw. Aggregate Roots gelegt werden, die im Kern aus den im ersten Anlauf definierten Entitys und Value Objects bestehen. 
+
+Im Zuge dessen wurden die Repositorys **Orte**, **Routen** und **Location Historie** zu den Aggregate Roots **Ort**, **Route** und **Historische Location**.     
+
+### Diskussion
+Was genau ist ein Aggregate?
+* Bei einem Aggregate handelt es sich um eine Zusammenfassung von Objekten (Entitys und Value Objects), die einer starken Bindung unterliegen und somit zusammengehören.  
+* So kann man nicht ein Element eines Aggregates ändern, ohne die anderen Elemente zu betrachten. Hierbei handelt es sich in der Regel um Fachobjekte, die eng miteinander verbunden sind (z.B.: **Ort** und **Geofence**).
+* Jedes Aggregate hat ein Aggregate Root, welches den Zugriff auf die Elemente des Aggregates durch andere Elemente außerhalb des Aggregates ermöglicht. Das Aggregate Root definiert hierfür Konsistenzregeln, die eingehalten werden müssen.
+* Bei der späteren Implementierung des Modells soll jedes Aggregate als eigenständiges Java-Projekt umgesetzt werden.     
+
+Soll auch die Entity **Bezugsperson** in unsere Context Map aufgenommen werden?
+* Primär gehört die **Bezugsperson** in die Subdomäne **Dementiell veränderte Person**. 
+* In der Subdomäne **Ungewöhnliche Route draußen** wird von der **Bezugsperson** eigentlich nur der Identifier, also eine ID benötigt.
+* Da dies jedoch für die Implementierung einer Zugriffsberechtigung notwendig ist, hat sich die Gruppe dazu entschlossen, die **Bezugsperson** in die Context Map aufzunehmen. Fachlich betrachtet, darf nur eine der **DVP** zugeordnete **Bezugsperson** **Orte**, **Routen** und **Locations** anlegen, löschen und bearbeiten.  
+Muss die **DVP** und die **Bezugsperson** innerhalb der Aggregates aufgeführt werden oder sollen diese außerhalb der Aggregates, vielleicht auch außerhalb des Bounded Contexts, auf das Aggregate Root zugreifen?    
+* Vorteil: Wenn die beiden Elemente in das Aggregate aufgenommen werden, dann müssen später die anderen Microservices nicht wegen den Daten der **Bezugsperson** angesprochen werden.
+* Nachteil: Es entstehen redundante Datensätze, die dann in den einzelnen Microservices redundant oder ggf. inkonsistent vorliegen. Dies ließe sich durch eine zentrale Datenhaltung innerhalb eines Microservices verhindern. 
+* Entscheidung: 
+Da eine zentralisierte Datenhaltung im Kontext einer Microservice Architektur nicht zwangsläufig erforderlich ist und es der Gruppe wichtig ist, möglichst unabhängig von den anderen Subdomänen agieren zu können, wurde die Entscheidung getroffenn, die **DVP** und die **Bezugsperson** in die Aggregates mit aufzunehmen.  
+
+Muss in das Aggregate **Historische Location** der **Zeitpunkt** als Value Object mit aufgenommen werden?
+* Für die bereits in Version eins erläuterten statistischen Operationen, ist der **Zeitpunkt** wann eine **DVP** eine **Location** besucht hat von großer Bedeutung. Folglich konnte sich die Gruppe darauf einigen, den **Zeitpunkt** als eigenes Value Object mit in den Aggregate **historische Location** aufzunehmen. Der **Zeitpunkt** ist somit nicht mehr nur ein Attribut des Value Object **Location**.
+
+### Ergebnis
+Die Gruppe konnte sich auf die einzelnen Fachobjekte und deren grobe Beziehung untereinander einigen. Darüber hinaus wurde festgelegt, um welche Building Blocks es sich bei den einzelnen Fachobjekten handelt. Die Zuordnung erfolgte folgendermaßen:
+
+Aggregate Root 
+* Ort
+* Route
+* Historische Location
+
+Value Object 
+* Kontaktdaten
+* Geofence
+* Location
+* Zeitpunkt
+
+Entity
+* DVP
+* Bezugsperson 
+
+### Feedback:
+Prof. Bente hat angemerkt, dass die Verwaltung von **Anlaufstellen** eigentlich nicht in der Subdomäne **Ungewöhnliche Route draußen** liegt. Hierbei handelt es sich um einen Fehler bzw. eine unklar definierte Stelle im Anforderungsdokument.
+
+<img width="747" alt="newcontextmap" src="https://user-images.githubusercontent.com/44501091/47955925-0dda3b00-df9f-11e8-97a9-72ed038080b8.png">
+
+**Abbildung: Context Map v2**
+
+# Context Map: Version 1
+**Aufgabe für Fr, 26.10.18** 
 
 ### Version 1 - Vorgehensweise
 1. Zuerst wurde ein gemeinsames Verständnis über die Aufgabenstellung geschaffen. Im Zuge dessen wurden unklare Begriffe gemeinsam definiert.
@@ -123,83 +192,13 @@ Ist es zu diesem Zeitpunkt bereits sinnvoll Services zu definieren?
 * Antwort: Wir Sprechen noch nicht von Services, sondern einfach nur von Überlappungen mit den anderen BCs. 
 Wenn es um Kommunikation zwischen BCs geht, heißt dies nicht unbedingt, dass eine Überlappung vorliegen muss.
 
-# Context Map: Version 2
-**Aufgabe für Fr, 02.11.18**
 
-### Version 2 - Aufgabe 
-Auf Grund der methodischen Kritik im ersten Anlauf, wurde das Vorgehen für den zweiten Anlauf angepasst.
 
-So soll sich die neue Context Map auf die folgenden Building Blocks beschenken und die Beziehung zwischen diesen soll unidirektional dargestellt werden: 
-* Entity
-* Value Object
-* Aggregate
-* Aggregate Root
 
-### Version 2 - Vorgehensweise
-Die im ersten Anlauf erstellte Context Map wird als Grundlage verwendet und in ihrer Komplexität reduziert. Hierfür wird auf die Verwendung von Repositories und Services verzichtet.
 
-Stattdessen soll der Fokus jetzt auf die Aggregates bzw. Aggregate Roots gelegt werden, die im Kern aus den im ersten Anlauf definierten Entitys und Value Objects bestehen. 
 
-Im Zuge dessen wurden die Repositorys **Orte**, **Routen** und **Location Historie** zu den Aggregate Roots **Ort**, **Route** und **Historische Location**.     
 
-### Diskussion
-Was genau ist ein Aggregate?
-* Bei einem Aggregate handelt es sich um eine Zusammenfassung von Objekten (Entitys und Value Objects), die einer starken Bindung unterliegen und somit zusammengehören.  
-* So kann man nicht ein Element eines Aggregates ändern, ohne die anderen Elemente zu betrachten. Hierbei handelt es sich in der Regel um Fachobjekte, die eng miteinander verbunden sind (z.B.: **Ort** und **Geofence**).
-* Jedes Aggregate hat ein Aggregate Root, welches den Zugriff auf die Elemente des Aggregates durch andere Elemente außerhalb des Aggregates ermöglicht. Das Aggregate Root definiert hierfür Konsistenzregeln, die eingehalten werden müssen.
-* Bei der späteren Implementierung des Modells soll jedes Aggregate als eigenständiges Java-Projekt umgesetzt werden.     
 
-Soll auch die Entity **Bezugsperson** in unsere Context Map aufgenommen werden?
-* Primär gehört die **Bezugsperson** in die Subdomäne **Dementiell veränderte Person**. 
-* In der Subdomäne **Ungewöhnliche Route draußen** wird von der **Bezugsperson** eigentlich nur der Identifier, also eine ID benötigt.
-* Da dies jedoch für die Implementierung einer Zugriffsberechtigung notwendig ist, hat sich die Gruppe dazu entschlossen, die **Bezugsperson** in die Context Map aufzunehmen. Fachlich betrachtet, darf nur eine der **DVP** zugeordnete **Bezugsperson** **Orte**, **Routen** und **Locations** anlegen, löschen und bearbeiten.  
-
-Muss die **DVP** und die **Bezugsperson** innerhalb der Aggregates aufgeführt werden oder sollen diese außerhalb der Aggregates, vielleicht auch außerhalb des Bounded Contexts, auf das Aggregate Root zugreifen?    
-* Vorteil: Wenn die beiden Elemente in das Aggregate aufgenommen werden, dann müssen später die anderen Microservices nicht wegen den Daten der **Bezugsperson** angesprochen werden.
-* Nachteil: Es entstehen redundante Datensätze, die dann in den einzelnen Microservices redundant oder ggf. inkonsistent vorliegen. Dies ließe sich durch eine zentrale Datenhaltung innerhalb eines Microservices verhindern. 
-* Entscheidung: 
-Da eine zentralisierte Datenhaltung im Kontext einer Microservice Architektur nicht zwangsläufig erforderlich ist und es der Gruppe wichtig ist, möglichst unabhängig von den anderen Subdomänen agieren zu können, wurde die Entscheidung getroffenn, die **DVP** und die **Bezugsperson** in die Aggregates mit aufzunehmen.  
-
-Muss in das Aggregate **Historische Location** der **Zeitpunkt** als Value Object mit aufgenommen werden?
-* Für die bereits in Version eins erläuterten statistischen Operationen, ist der **Zeitpunkt** wann eine **DVP** eine **Location** besucht hat von großer Bedeutung. Folglich konnte sich die Gruppe darauf einigen, den **Zeitpunkt** als eigenes Value Object mit in den Aggregate **historische Location** aufzunehmen. Der **Zeitpunkt** ist somit nicht mehr nur ein Attribut des Value Object **Location**. 
-
-### Ergebnis
-Die Gruppe konnte sich auf die einzelnen Fachobjekte und deren grobe Beziehung untereinander einigen. Darüber hinaus wurde festgelegt, um welche Building Blocks es sich bei den einzelnen Fachobjekten handelt. Die Zuordnung erfolgte folgendermaßen:
-
-Aggregate Root 
-* Ort
-* Route
-* Historische Location
-
-Value Object 
-* Kontaktdaten
-* Geofence
-* Location
-* Zeitpunkt
-
-Entity
-* DVP
-* Bezugsperson 
-
-<img width="747" alt="newcontextmap" src="https://user-images.githubusercontent.com/44501091/47955925-0dda3b00-df9f-11e8-97a9-72ed038080b8.png">
-
-**Abbildung: Context Map v2**
-
-### Feedback:
-Prof. Bente hat angemerkt, dass die Verwaltung von **Anlaufstellen** eigentlich nicht in der Subdomäne **Ungewöhnliche Route draußen** liegt. Hierbei handelt es sich um einen Fehler bzw. eine unklar definierte Stelle im Anforderungsdokument.
-
-# Context Map: Version 3
-Aufgabe für Fr, 09.11.18
-
-Bisher hat sich die Gruppe drauf verständigt, dass **Orte** die mit **Kontaktdaten** verknüpft sind, als **Anlaufstellen** betrachtet werden. Dieser Aspekt entfällt in Zukunft aus dem oben genannten Grund von Herrn Bente.
-
-Folglich wird das Value Objekt **Kontaktdaten** aus dem Context Map der Subdomäne **Ungewöhnliche Route draußen** entfernt.
-
-Zudem hat sich die Gruppe dazu entschieden, den Microservice Route mit dem Microservice Orte zu verbinden. Da, sonst niemals eine Entscheidung getroffen werden kann, ob eine DVP an einem Ort ist bzw. sich auf einer Route befindet, wo diese nicht sein darf. Anhand einer Liste, ob White oder Black  soll definiert werden, wo sich die DVP befinden darf oder nicht. Dadurch würde hier eine Trennung nicht sinnvoll sein. Dabei bleibt der Microservice zur Historischen Location bestehen, da es hierbei lediglich um eine Auflistung von den Orten/Routen handelt. 
-
-<img width="453" alt="bildschirmfoto 2018-12-02 um 13 12 09" src="https://user-images.githubusercontent.com/44506121/49339553-0d7f9f00-f634-11e8-90e7-175f84ea947a.png">
-
-**Abbildung: Context Map v3**
 
 ----
 ### Weblink 
