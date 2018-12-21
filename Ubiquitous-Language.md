@@ -19,7 +19,7 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverst
 * **Bounded Context:**
 * **Service:**
 * **Microservice:**
-* **Notlagenerkennung:**
+* **Ungewöhnliche Aufenthaltsorte:**
 * **Event:**
 * **Event Bus:**
 * **Container:**
