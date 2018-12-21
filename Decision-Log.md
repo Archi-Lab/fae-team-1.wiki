@@ -30,5 +30,5 @@ Wir haben uns dazu entschieden, Änderungen bei einzelnen Bezeichnungen vorzuneh
 
 ### Fr, 26.10.2018:
 ### 0.Iteration: Context Map ([Version 1](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-1))
-...
+
 
