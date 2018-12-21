@@ -19,6 +19,9 @@ Fr, 7.12.2018
 
 Änderung der Bezeichnungen, der Mircoservices Route/Orte und Historische-Location sowie des Services Überwachung (die Überwachung wird hier aus anschaulichkeitsgründen nicht in einer Modellierten-Version dargestellt). 
 
+<img width="596" alt="bildschirmfoto 2018-12-21 um 15 03 08" src="https://user-images.githubusercontent.com/44506121/50346120-a9b10d80-0531-11e9-973a-e15bd1fa7465.png">
+
+**Abbildung: Context Map v4**
 
 
 # Version 3
