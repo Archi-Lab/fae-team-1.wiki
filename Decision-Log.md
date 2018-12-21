@@ -18,6 +18,8 @@ Wir haben uns dazu entschieden, Änderungen bei einzelnen Bezeichnungen vorzuneh
 * Monorepository: Für jeden einzelnen Microservice gibt es ein Repository (z.B. Verwendung von Facebook, Google)
 * Multireposotiory: Für alle Mircoservices gibt es ein Repository (z.B. Verwendung von Netflix)
 
+### Getroffene Entscheidung + Begründung ergänzen!
+
 ### Fr, 09.11.2018:
 
 ### Fr, 02.11.2018:
