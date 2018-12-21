@@ -14,6 +14,13 @@ Die zu verwendenden fachlichen Notationselemente sind im Abschnitt Building Bloc
 
 **Abbildung: Übersicht Subdomänen**
 
+# Version 4
+Fr, 7.12.2018
+
+Änderung der Bezeichnungen, der Mircoservices Route/Orte und Historische-Location sowie des Services Überwachung (die Überwachung wird hier aus anschaulichkeitsgründen nicht in einer Modellierten-Version dargestellt). 
+
+
+
 # Version 3
 Aufgabe für Fr, 09.11.18
 
