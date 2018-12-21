@@ -19,6 +19,14 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverst
 * **Bounded Context:**
 * **Sercice:**
 * **Microservice:**
+* **Notlagenerkennung:**
+* **Event:**
+* **Event Bus:**
+* **Container:**
+* **Docker:**
+* **Docker Hub:**
+* **Message Broker:**
+
 
 
 
