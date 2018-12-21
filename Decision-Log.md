@@ -1,12 +1,4 @@
-Hier werden alle getroffenen Architekurentscheidungen festgehalten:
-
-
-
-
-
-
-
-
+Hier werden alle getroffenen Architekurentscheidungen festgehalten.
 
 ### Fr, 21.12.2018: 
 
