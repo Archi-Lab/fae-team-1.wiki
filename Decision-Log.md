@@ -21,13 +21,16 @@ Wir haben uns dazu entschieden, Änderungen bei einzelnen Bezeichnungen vorzuneh
 ### Getroffene Entscheidung + Begründung ergänzen!
 
 ### Fr, 09.11.2018:
+### 3.Iteration: Context Map
+...
 
 ### Fr, 02.11.2018:
+### 2.Iteration: Context Map
+...
 
 ### Fr, 26.10.2018:
-* ...
-
-
+### 1.Iteration: Context Map
+...
 
 
 
