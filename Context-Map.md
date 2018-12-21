@@ -17,7 +17,7 @@ Die zu verwendenden fachlichen Notationselemente sind im Abschnitt Building Bloc
 # Version 4
 Fr, 7.12.2018
 
-Änderung der Bezeichnungen, der Mircoservices Route/Orte und Historische-Location sowie des Services Überwachung (die Überwachung wird hier aus anschaulichkeitsgründen nicht in einer Modellierten-Version dargestellt). 
+Änderung der Bezeichnungen, der Mircoservices _Route/Orte_ und _Historische-Location_ sowie des Services _Notfallerkennung_. Dabei wird die _Notfallerkennung_ wird hier aus anschaulichkeitsgründen nicht in einer Modellierten-Version dargestellt (eine frühere Bezeichnung der _Notfallerkennung_ war die _Überwachung_). 
 
 <img width="596" alt="bildschirmfoto 2018-12-21 um 15 03 08" src="https://user-images.githubusercontent.com/44506121/50346120-a9b10d80-0531-11e9-973a-e15bd1fa7465.png">
 
