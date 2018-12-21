@@ -24,10 +24,6 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverst
 * **Ungewöhnliche Aufenthaltsorte:**
 * **Event:**
 * **Event Bus:**
-* **Container:**
-* **Docker:**
-* **Docker Hub:**
-* **Message Broker:**
 
 
 
