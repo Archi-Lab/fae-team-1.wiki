@@ -11,4 +11,5 @@
     3. [Analyse des fachlichen Szenarios](https://github.com/Archi-Lab/fae-team-1/wiki/Analyse-des-fachlichen-Szenarios)
     4. [API Design](https://github.com/Archi-Lab/fae-team-1/wiki/API-Design)
     5. [Events](https://github.com/Archi-Lab/fae-team-1/wiki/Events)
-    6. [Containerisierung](https://github.com/Archi-Lab/fae-team-1/wiki/Containerisierung)    
+    6. [Containerisierung](https://github.com/Archi-Lab/fae-team-1/wiki/Containerisierung)
+    7. [UI](https://github.com/Archi-Lab/fae-team-1/wiki/UI)
