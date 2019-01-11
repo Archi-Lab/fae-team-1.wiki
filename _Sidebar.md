@@ -12,4 +12,4 @@
     4. [API Design](https://github.com/Archi-Lab/fae-team-1/wiki/API-Design)
     5. [Events](https://github.com/Archi-Lab/fae-team-1/wiki/Events)
     6. [Containerisierung](https://github.com/Archi-Lab/fae-team-1/wiki/Containerisierung)
-    7. [UI Konzept](https://github.com/Archi-Lab/fae-team-1/wiki/UI)
+    7. [UI Konzept](https://github.com/Archi-Lab/fae-team-1/wiki/UI-Konzept)
