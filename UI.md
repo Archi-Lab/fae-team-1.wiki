@@ -1,7 +1,7 @@
 Grundsätzlich müsste zunächst die Frage der Herangehensweise geklärt werden, SPA, Orchestrierung etc.
-Aus dieser Entscheidung geht hervor ob andere Domänenübergreifenden Absprachen wie verwendete  die eingesetzte Technologie 
+Aus dieser Entscheidung geht hervor ob andere Domänenübergreifenden Absprachen wie verwendete Frameworks (Angular, React, Vue, etc.).
 
-Wir benötigen eine Lösung für den Umgang mit Kartenmaterial, da eine Eigenentwicklung wenig Sinnvoll erscheint, sollte eine bestehende Technologie ausgewält werden. Zwei identifizierte Möglichkeiten wären:
+In unserer Domäne ist vor allem eine Lösung für den Umgang mit Kartenmaterial im Kontext des UI besonders relevant. Da eine Eigenentwicklung wenig Sinnvoll erscheint, sollte eine bestehende Technologie ausgewält werden. Zwei identifizierte Möglichkeiten wären zunächst:
 * Google Maps ([https://wiki.openstreetmap.org/wiki/Develop](https://wiki.openstreetmap.org/wiki/Develop))
 * OpenStreetMap([https://cloud.google.com/maps-platform/](https://cloud.google.com/maps-platform/))
 
