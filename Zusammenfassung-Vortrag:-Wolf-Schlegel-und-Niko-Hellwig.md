@@ -45,7 +45,7 @@
 
 <img width="384" alt="headfull shared ui" src="https://user-images.githubusercontent.com/44506121/51123107-a8ff5480-181b-11e9-8816-529aa168ad0e.png">
 
-### Unterschiede der beiden Varianten hHadless und Headfull
+### Unterschiede der beiden Varianten Headless und Headfull
 * 2 Unterschiede:
   * Wie viele Teams mitspielen
   * Technologien, die benutz werden 
