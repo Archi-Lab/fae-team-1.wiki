@@ -22,8 +22,6 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverst
 * **Microservice:**
 * **Ungewöhnlicher Aufenthalsort:**
 * **Ungewöhnliche Aufenthaltsorte:**
-* **Event:**
-* **Event Bus:**
 
 
 
