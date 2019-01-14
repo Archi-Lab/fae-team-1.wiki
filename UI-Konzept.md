@@ -1,3 +1,10 @@
+**Aufgabe für Fr, 30.11.18**
+
+### Aufgabe 
+
+Einen groben Entwurfs des UIs (oder der UI-Bestandteile) für unsere Subdomäne erarbeiten.
+
+---
 Grundsätzlich müsste zunächst die Frage der Herangehensweise geklärt werden, SPA, Orchestrierung etc.
 Aus dieser Entscheidung geht hervor ob andere Domänenübergreifenden Absprachen wie verwendete Frameworks (Angular, React, Vue, etc.).
 
