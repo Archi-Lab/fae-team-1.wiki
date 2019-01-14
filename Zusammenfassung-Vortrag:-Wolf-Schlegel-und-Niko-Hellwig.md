@@ -65,7 +65,6 @@ Es gibt bei beiden Abhängigkeiten, die man nicht lösen kann
 --> Man kann zwischen zwei unterschiedlichen Abhängigkeiten wählen 
 * Beim Frontend Monolithen gibt es Abhängigkeiten zwischen Teams 
   * Teams müssen ggf. aufeinander warten, um Dinge an den Markt zu bringen
-
 * Bei den Micro Frontends gibt es Abhängigkeiten im Hinblick auf die Technolgieauswahl 
 
 Man muss sich die Frage bei der Auswahl der Abhängigkeiten stellen, ob man eine bessere User Experience haben möchte oder schneller am Markt sein möchte?  
