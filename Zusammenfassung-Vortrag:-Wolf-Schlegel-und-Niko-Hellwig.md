@@ -48,7 +48,7 @@
 ### Unterschiede der beiden Varianten Headless und Headfull
 * 2 Unterschiede:
   * Wie viele Teams mitspielen
-  * Technologien, die benutz werden 
+  * Technologien, die benutzt werden 
 
 ### Headless Microservice 
 * Gibt es vier Teams (Team A, B, C und UI)
