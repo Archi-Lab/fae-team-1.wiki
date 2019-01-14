@@ -1,5 +1,7 @@
 Hier werden alle getroffenen Architekurentscheidungen festgehalten.
 
+### Fr, 11.01.2019:
+
 ### Fr, 21.12.2018: 
 
 ### Fr, 07.12.2018:
