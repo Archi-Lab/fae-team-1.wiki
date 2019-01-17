@@ -1,3 +1,5 @@
+### Aufgabe für Fr. 18.01.2019
+
 Da es sich um einen Leitfaden zur Brownfield-Migration handelt, ist der Ansatz für Ihr Projekt nicht unmittelbar anwendbar. Daher reduzieren wir die Aufgabe „Extrahieren, was für Ihre Anwendung von Belang ist“ auf die Beantwortung der folgenden Fragen:
 
 1. Herr Nockemann hat ein Zielbild eines „gut strukturierten Monolithen“ beschrieben. Wenn wir Ihnen den MS-Architekturstil nicht vorgegeben hätten, was wäre dann Ihre Wahl für Ihre Subdomäne gewesen? Gut strukturierter Monolith oder Zusammenspiel mehrerer Microservices?
