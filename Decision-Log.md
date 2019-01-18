@@ -4,6 +4,22 @@ Hier werden alle getroffenen Architekurentscheidungen festgehalten.
 
 ### Fr, 21.12.2018: 
 
+### Fr, 14.12.2018:
+
+Wahl der Datenbank
+Harte Anforderung ist die Verwendung, für die Teilnehmer der Veranstaltung, einer kostenlosen Datenbank.
+Die Datenbank muss containerisierbar sein.
+Die Datenbank darf kein Exot sein, damit sich jeder schnell einarbeiten kann und gute Dokumentation sowie Beispiele vorhanden sind.
+Die Datenbank sollte (gute) Unterstützung für geographische Daten bieten.
+Die Datenbank sollte graphische Entwicklungstools anbieten.
+Zur Auswahl stehen:
+MariaDB
+PostgresSQL
+MS SQL Server
+Alle genannten Datenbanken erfüllen die harten Kriterien. Es bestehen bei keiner Datenbank Bedenken hinsichtlich der Leistungsfähigkeit.
+PostgresSQL bietet mit PostGIS die umfangreichsten Funktionen im Bereich der Geodaten.
+Aus diesem Grund ist die Wahl auf PostgresSQL gefallen.
+
 ### Fr, 07.12.2018:
 
 
