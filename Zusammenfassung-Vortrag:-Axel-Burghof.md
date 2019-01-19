@@ -82,5 +82,10 @@ Trade off: Container sind sehr effizient, VMs sind dafür deutlich flexibler
 * Keine Kreditsperre 
 * Auswahl kann getroffen werden zwischen On-Premise und einem Privaten Rechenzentrum 
 
+### Empfehlung zur Containerisierung
+Einen Container pro Mircroservice anlegen, um die Microservices gut skalieren zu können und für jeden Microservice eine eigene Datenbank anlegen, um Unabhängigkeit gewährleisten zu können. 
+
+
+
 
 
