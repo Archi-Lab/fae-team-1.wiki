@@ -37,7 +37,7 @@ Nach dem Drücken des Plus-Buttons, kann man folgendes Hinzufügen:
 Hierbei wird zuerst das Gebiet angezeigt, weil wir der Meinung sind, dass man eher ein Gebiet  als eine Route anlegt. Deswegen wird der Button "Route" an zweiter "Position" angezeigt. 
 
 ### Definierter Bereich und definierte Route 
-Nachdem man Gebiete und Routen hinzugefügt hat, werden diese auf der Karte angezeigt. Das grün dargestellte Gebiete, sowie die gepunktete Route sind Bereiche, wo drin sich die DVP aufhalten bzw. befinden darf, ohne dass ein Event vom Typ "ungewöhnlicher Aufenthaltsort erkannt" veröffentlicht wird.   
+Nachdem man Gebiete und Routen hinzugefügt hat, werden diese auf der Karte angezeigt. Das grün dargestellte Gebiet, sowie die gepunktete Route sind Bereiche, wo drin sich die DVP aufhalten bzw. befinden darf, ohne dass ein Event vom Typ "ungewöhnlicher Aufenthaltsort erkannt" veröffentlicht wird.   
 
 ### Bearbeiten und löschen von Gebieten/Routen 
 
