@@ -60,7 +60,7 @@ Dokumentation muss man vorher anlegen
 
 Aufteilung in API und IMPL (Haben häufig das Problem von zirkulären Abhängigkeiten und lassen sich nicht so leicht lösen) – Abhängigkeiten entwirren 
 
-### 2.Etapenziel: Neue Laufzeitumgebungen und getrennte Domänen
+### 2. Etapenziel: Neue Laufzeitumgebungen und getrennte Domänen
 * Neuen Technologiestack aussuchen (z.B. um eine neue moderne Technologie nutzen zu können)
 
 ### Eine Domäne im Überblick - das Endergebnis 
