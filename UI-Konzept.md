@@ -36,6 +36,6 @@ Hierbei wird zuerst das Gebiet angezeigt, weil wir der Meinung sind, dass man eh
 ### Definierter Bereich und definierte Route 
 Nachdem man Gebiete und Routen hinzugefügt hat, werden diese auf der Karte angezeigt. Das grün dargestellte Gebiete, sowie die gepunktete Route sind Bereiche, wo drin sich die DVP aufhalten bzw. befinden darf, ohne dass ein Event vom Typ "ungewöhnlicher Aufenthaltsort erkannt" veröffentlicht wird.   
 
-#### Bearbeiten und löschen von Gebieten/Routen 
+### Bearbeiten und löschen von Gebieten/Routen 
 
 Wenn man eine der umkreisten Flächen oder eine Route für eine längere Zeit gedrückt hält, dann erscheinen an der gedrückten Position die Button zur Bearbeitung und Löschung des gedrückten Elementes. 
