@@ -20,3 +20,14 @@ Wir würden den Microfrontend-Ansatz, da wir UI-Elemente bereitstellen, die ande
 ![aktuelle position](https://user-images.githubusercontent.com/44505674/51603475-3290df80-1f0a-11e9-9d52-fad90132ec2a.PNG)
 
 ### Gebietsverwaltung
+
+Der Bereich, der definiert wurde, in diesem Bereich darf sich die DVP befinden und außerhalb des definierten Bereiches darf sich die DVP nicht befinden. 
+
+Bei dem Button unten rechts, kann folgende Aktion durchgeführt werden: 
+* Gebiet/Route hinzufügen 
+Hierbei wird zuerst das Gebiet angezeigt, weil wir der Meinung sind, dass man eher ein Gebiet anlegt als eine Route. Deswegen der Button zur Route an zweiter „Position“. 
+
+Wenn man in der Fläche, die umkreist ist diese kurz drückt oder wenn man auf die Route kurz drückt bzw. diese kurz gedrückt hält, dann kann folgendes durchgeführt werden: 
+* Gebiet/Route bearbeiten oder
+* Gebiet/Route löschen 
+--> diese Button erscheinen danach, wenn man auf Fläche/Route zur drauf klickt 
