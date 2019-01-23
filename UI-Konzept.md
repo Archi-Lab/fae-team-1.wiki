@@ -21,13 +21,21 @@ Wir würden den Microfrontend-Ansatz, da wir UI-Elemente bereitstellen, die ande
 
 ### Gebietsverwaltung
 
-Der Bereich, der definiert wurde, in diesem Bereich darf sich die DVP befinden und außerhalb des definierten Bereiches darf sich die DVP nicht befinden. 
+### Kein definierter Bereich 
 
-Bei dem Button unten rechts, kann folgende Aktion durchgeführt werden: 
-* Gebiet/Route hinzufügen 
-Hierbei wird zuerst das Gebiet angezeigt, weil wir der Meinung sind, dass man eher ein Gebiet anlegt als eine Route. Deswegen der Button zur Route an zweiter „Position“. 
+Über den Plus-Button unten rechts, kann der Benutzer neue Routen und Gebiete definieren/anlegen.
 
-Wenn man in der Fläche, die umkreist ist diese kurz drückt oder wenn man auf die Route kurz drückt bzw. diese kurz gedrückt hält, dann kann folgendes durchgeführt werden: 
-* Gebiet/Route bearbeiten oder
-* Gebiet/Route löschen 
---> diese Button erscheinen danach, wenn man auf Fläche/Route zur drauf klickt 
+---
+
+### Routen und Gebiete hinzufügen 
+
+Nach dem Drücken des Plus-Buttons, kann man folgendes Hinzufügen: 
+* Gebiet/Route 
+Hierbei wird zuerst das Gebiet angezeigt, weil wir der Meinung sind, dass man eher ein Gebiet  als eine Route anlegt. Deswegen wird der Button "Route" an zweiter "Position" angezeigt. 
+
+### Definierter Bereich und definierte Route 
+Nachdem man Gebiete und Routen hinzugefügt hat, werden diese auf der Karte angezeigt. Das grün dargestellte Gebiete, sowie die gepunktete Route sind Bereiche, wo drin sich die DVP aufhalten bzw. befinden darf, ohne dass ein Event vom Typ "ungewöhnlicher Aufenthaltsort erkannt" veröffentlicht wird.   
+
+#### Bearbeiten und löschen von Gebieten/Routen 
+
+Wenn man eine der umkreisten Flächen oder eine Route für eine längere Zeit gedrückt hält, dann erscheinen an der gedrückten Position die Button zur Bearbeitung und Löschung des gedrückten Elementes. 
