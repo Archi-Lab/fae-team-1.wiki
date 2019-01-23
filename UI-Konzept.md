@@ -31,7 +31,9 @@ Wir würden den Microfrontend-Ansatz, da wir UI-Elemente bereitstellen, die ande
 ### Routen und Gebiete hinzufügen 
 
 Nach dem Drücken des Plus-Buttons, kann man folgendes Hinzufügen: 
-* Gebiet/Route 
+* Gebiet
+* Route 
+
 Hierbei wird zuerst das Gebiet angezeigt, weil wir der Meinung sind, dass man eher ein Gebiet  als eine Route anlegt. Deswegen wird der Button "Route" an zweiter "Position" angezeigt. 
 
 ### Definierter Bereich und definierte Route 
