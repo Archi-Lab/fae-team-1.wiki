@@ -13,3 +13,10 @@ In unserer Domäne ist vor allem eine Lösung für den Umgang mit Kartenmaterial
 * Google Maps ([https://cloud.google.com/maps-platform/](https://cloud.google.com/maps-platform/))
 
 Die Technologien sollten einer genaueren Betrachtung unterzogen werden um zu einer fundierten Entscheidung kommen zu können. Auch sollte die Konversation mit anderen Sub-Teams gesucht werden, falls Karten auch in anderen Domänen benötigt werden.
+---
+Wir würden den Microfrontend-Ansatz, da wir UI-Elemente bereitstellen, die andere Subdomänen in Ihrem jeweiligen Kontext nutzen können. Ein Beispiel hierfür wäre die Aktuelle Position der DVP, diese Funktionalität könnte in der Notlage eingebunden werden. Das Anzeigen der aktuellen Position ist auch nur Verfügbar, falls eine DVP nicht im definierten Bereich sich aufhält.
+
+### Aktuelle Position
+![aktuelle position](https://user-images.githubusercontent.com/44505674/51603475-3290df80-1f0a-11e9-9d52-fad90132ec2a.PNG)
+
+### Gebietsverwaltung
