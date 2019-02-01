@@ -15,3 +15,11 @@ DUC ist eine Möglichkeit um HTML-Seiten dynamisch zur Laufzeit zusammen zu baue
 ### Asset handling
 * CSS und JS müssen mit einem Scope/Präfix versehen werden, um ungewünschte Vermischung bei den Assets zu vermeiden
 * In HTTP2 ist es ohne dieses Extra möglich
+### Performance
+* TTFB (Time to first Byte) ist wichtigste Metric
+
+## Vorteile
+* 100% Entkoppelte Teams im Sinne der Frontends, dadurch können mehr Mitarbeiter an der UI parallel arbeiten
+* Einmalig Zentrale Entwicklung von Logging, Session, Security
+* Testen von UI für eine kleine Testgruppen, um Ergebnisse zu vergleichen
+* Schnelles Deployment
