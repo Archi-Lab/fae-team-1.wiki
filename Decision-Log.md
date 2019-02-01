@@ -1,4 +1,4 @@
-Hier werden alle getroffenen Architekurentscheidungen festgehalten.
+Hier werden alle getroffenen Architekurentscheidungen festgehalten. Als zeitliche Anhaltspunkte sind die getroffenen Entscheidungen jeweils in die Zeiträume zwischen zwei Veranstaltungen von FAE eingeteilt. Die Auflistung ist zudem chronologisch rückwärts von neu zu alt sortiert.
 
 ### Fr, 11.01.2019:
 
