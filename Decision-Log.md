@@ -3,23 +3,23 @@ Hier werden alle getroffenen Architekurentscheidungen festgehalten.
 ### Fr, 11.01.2019:
 
 ### Fr, 21.12.2018: 
-Microservice Standortverlauf wurde wegdefiniert:
-- Verletzt Persönlichkeitsrechte
+Microservice Standortverlauf wurde wegdefiniert, da er die Persönlichkeitsrechte der DVPs verletzt ohne dabei einen Mehrwert zu bieten. Als Basis zu dieser Entscheidung diente der Austausch mit den Sozialarbeitern.
 
-Routen & Orte sollen nicht mehr Black- & Whitelistbar sein. Angelegte Routen und Orte sind automatisch als unbedenklich/normal (Whitelisted) zu verstehen. Jeder nicht gekennzeichnete Aufenthaltsort ist demnach automatisch als Ungewöhnlich (Blacklist) definiert. Ist keine Route oder ein Ort für eine DVP angelegt, existieren keine Einschränkungen, jeder Aufenthaltsort ist unbedenklich/normal (Whitelisted).
+Um eine eindeutige Entscheidung treffen zu können, sollen Routen & Orte nicht mehr Black- & Whitelistbar sein. Angelegte Routen und Orte sind somit automatisch als unbedenklich/normal (Whitelisted) zu verstehen. Jeder nicht gekennzeichnete Aufenthaltsort ist im Umkehrschluss als ungewöhnlich (Blacklist) definiert. Ist für eine DVP keine Route oder ein Ort angelegt, so findet auch keine Prüfung nach einem ungewöhnlichen Aufenthaltsort statt, jeder Aufenthaltsort ist somit unbedenklich/normal (Whitelisted).
 
 ### Fr, 14.12.2018:
 
-Wahl der Datenbank
+**Wahl der Datenbank**
 Harte Anforderung ist die Verwendung, für die Teilnehmer der Veranstaltung, einer kostenlosen Datenbank.
 Die Datenbank muss containerisierbar sein.
 Die Datenbank darf kein Exot sein, damit sich jeder schnell einarbeiten kann und gute Dokumentation sowie Beispiele vorhanden sind.
 Die Datenbank sollte (gute) Unterstützung für geographische Daten bieten.
 Die Datenbank sollte graphische Entwicklungstools anbieten.
 Zur Auswahl stehen:
-MariaDB
-PostgresSQL
-MS SQL Server
+* MariaDB
+* PostgresSQL
+* MS SQL Server
+
 Alle genannten Datenbanken erfüllen die harten Kriterien. Es bestehen bei keiner Datenbank Bedenken hinsichtlich der Leistungsfähigkeit.
 PostgresSQL bietet mit PostGIS die umfangreichsten Funktionen im Bereich der Geodaten.
 Aus diesem Grund ist die Wahl auf PostgresSQL gefallen.
