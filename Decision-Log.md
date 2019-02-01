@@ -1,12 +1,18 @@
 Hier werden alle getroffenen Architekurentscheidungen festgehalten. Als zeitliche Anhaltspunkte sind die getroffenen Entscheidungen jeweils in die Zeiträume zwischen zwei Veranstaltungen von FAE eingeteilt. Die Auflistung ist zudem chronologisch rückwärts von neu zu alt sortiert.
 
+## Fr, 01.02.2019:
+
+## Fr, 25.01.2019:
+
+## Fr, 18.01.2019:
+
 ## Fr, 11.01.2019:
 
 ## Fr, 21.12.2018:
 ### Umstrukturierung
-Microservice Standortverlauf wurde wegdefiniert, da er die Persönlichkeitsrechte der DVPs verletzt ohne dabei einen Mehrwert zu bieten. Als Basis zu dieser Entscheidung diente der Austausch mit den Sozialarbeitern.
+Die Entwicklung des microservice Standortverlauf wird eingestellt und zunächst nicht weiter verfolgt, da er die Persönlichkeitsrechte der DVPs verletzt, ohne dabei einen Mehrwert zu bieten. Als Basis zu dieser Entscheidung diente der Austausch mit den Sozialarbeitern.
 
-### Einordnung von Orten & Routen
+### Kategorisierung von Orten & Routen
 Um eine eindeutige Entscheidung treffen zu können, sollen Routen & Orte nicht mehr Black- & Whitelistbar sein. Angelegte Routen und Orte sind somit automatisch als unbedenklich/normal (Whitelisted) zu verstehen. Jeder nicht gekennzeichnete Aufenthaltsort ist im Umkehrschluss als ungewöhnlich (Blacklist) definiert. Ist für eine DVP keine Route oder ein Ort angelegt, so findet auch keine Prüfung nach einem ungewöhnlichen Aufenthaltsort statt, jeder Aufenthaltsort ist somit unbedenklich/normal (Whitelisted).
 
 ## Fr, 14.12.2018:
@@ -20,7 +26,7 @@ Die Datenbank sollte graphische Entwicklungstools anbieten.
 Zur Auswahl stehen:
 * MariaDB
 * PostgresSQL
-* MS SQL Server
+* Microsoft SQL Server
 
 Alle genannten Datenbanken erfüllen die harten Kriterien. Es bestehen bei keiner Datenbank Bedenken hinsichtlich der Leistungsfähigkeit.
 PostgresSQL bietet mit PostGIS die umfangreichsten Funktionen im Bereich der Geodaten.
