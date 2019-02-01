@@ -1,15 +1,17 @@
 Hier werden alle getroffenen Architekurentscheidungen festgehalten. Als zeitliche Anhaltspunkte sind die getroffenen Entscheidungen jeweils in die Zeiträume zwischen zwei Veranstaltungen von FAE eingeteilt. Die Auflistung ist zudem chronologisch rückwärts von neu zu alt sortiert.
 
-### Fr, 11.01.2019:
+## Fr, 11.01.2019:
 
-### Fr, 21.12.2018: 
+## Fr, 21.12.2018:
+### Umstrukturierung
 Microservice Standortverlauf wurde wegdefiniert, da er die Persönlichkeitsrechte der DVPs verletzt ohne dabei einen Mehrwert zu bieten. Als Basis zu dieser Entscheidung diente der Austausch mit den Sozialarbeitern.
 
+### Einordnung von Orten & Routen
 Um eine eindeutige Entscheidung treffen zu können, sollen Routen & Orte nicht mehr Black- & Whitelistbar sein. Angelegte Routen und Orte sind somit automatisch als unbedenklich/normal (Whitelisted) zu verstehen. Jeder nicht gekennzeichnete Aufenthaltsort ist im Umkehrschluss als ungewöhnlich (Blacklist) definiert. Ist für eine DVP keine Route oder ein Ort angelegt, so findet auch keine Prüfung nach einem ungewöhnlichen Aufenthaltsort statt, jeder Aufenthaltsort ist somit unbedenklich/normal (Whitelisted).
 
-### Fr, 14.12.2018:
+## Fr, 14.12.2018:
 
-**Wahl der Datenbank**
+### Wahl der Datenbank
 Harte Anforderung ist die Verwendung, für die Teilnehmer der Veranstaltung, einer kostenlosen Datenbank.
 Die Datenbank muss containerisierbar sein.
 Die Datenbank darf kein Exot sein, damit sich jeder schnell einarbeiten kann und gute Dokumentation sowie Beispiele vorhanden sind.
@@ -24,33 +26,32 @@ Alle genannten Datenbanken erfüllen die harten Kriterien. Es bestehen bei keine
 PostgresSQL bietet mit PostGIS die umfangreichsten Funktionen im Bereich der Geodaten.
 Aus diesem Grund ist die Wahl auf PostgresSQL gefallen.
 
-### Fr, 07.12.2018:
+## Fr, 07.12.2018:
 
 
-### Fr, 30.11.2018:
+## Fr, 30.11.2018:
 
 ### 3.Iteration: Context Map ([Version 4](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-4))
 
+### Sprachliche Anpassungen
 Nach einem Austausch mit Herrn Bente, hat sich das Team dazu entschieden, bei einzelnen Bezeichnungen Änderungen vorzunehmen, da die Bezeichnungen als unpassend empfunden wurden.
 
 * Umbenennung des Microservices **Lokation Historie** in **Standortverlauf**
 * Umbenennung des Microservices **Route / Ort** in **Ungewöhnlicher Aufenthaltsort**
 * Umbenennung des Services **Notlagenerkennung** in **Ungewöhnliche Aufenthaltsorte erkennen**
 
-### Fr, 16.11.2018:
+## Fr, 16.11.2018:
 
-### Verwendung: Monorepository oder Multirepository? 
+### Monorepository oder Multirepository? 
 Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monorepository betreiben möchten. Unsere beiden Microservices sind dann in jeweils einem eigenen Verzeichnis beheimatet.
 
-### Getroffene Entscheidung + Begründung ergänzen!
+*Getroffene Entscheidung + Begründung ergänzen!*
 
-### Fr, 09.11.2018:
+## Fr, 09.11.2018:
 ### 2.Iteration: Context Map ([Version 3](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-3))
-...
 
-### Fr, 02.11.2018:
+## Fr, 02.11.2018:
 ### 1.Iteration: Context Map ([Version 2](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-2))
-...
 
-### Fr, 26.10.2018:
+## Fr, 26.10.2018:
 ### 0.Iteration: Context Map ([Version 1](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-1))
