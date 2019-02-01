@@ -3,6 +3,10 @@ Hier werden alle getroffenen Architekurentscheidungen festgehalten.
 ### Fr, 11.01.2019:
 
 ### Fr, 21.12.2018: 
+Microservice Standortverlauf wurde wegdefiniert:
+- Verletzt Persönlichkeitsrechte
+
+Routen & Orte sollen nicht mehr Black- & Whitelistbar sein. Angelegte Routen und Orte sind automatisch als unbedenklich/normal (Whitelisted) zu verstehen. Jeder nicht gekennzeichnete Aufenthaltsort ist demnach automatisch als Ungewöhnlich (Blacklist) definiert. Ist keine Route oder ein Ort für eine DVP angelegt, existieren keine Einschränkungen, jeder Aufenthaltsort ist unbedenklich/normal (Whitelisted).
 
 ### Fr, 14.12.2018:
 
@@ -27,7 +31,7 @@ Aus diesem Grund ist die Wahl auf PostgresSQL gefallen.
 
 ### 3.Iteration: Context Map ([Version 4](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-4))
 
-Nach einem Austausch mit Herrn Bente, hat sich das Team dazu entschieden, bei einzelnen Bezeichnungen Änderungen vorzunehmen, da die Bezeichnungen als unpassend empfunden wurden.  
+Nach einem Austausch mit Herrn Bente, hat sich das Team dazu entschieden, bei einzelnen Bezeichnungen Änderungen vorzunehmen, da die Bezeichnungen als unpassend empfunden wurden.
 
 * Umbenennung des Microservices **Lokation Historie** in **Standortverlauf**
 * Umbenennung des Microservices **Route / Ort** in **Ungewöhnlicher Aufenthaltsort**
@@ -36,9 +40,7 @@ Nach einem Austausch mit Herrn Bente, hat sich das Team dazu entschieden, bei ei
 ### Fr, 16.11.2018:
 
 ### Verwendung: Monorepository oder Multirepository? 
- 
-* Monorepository: Für jeden einzelnen Microservice gibt es ein Repository (z.B. Verwendung von Facebook, Google)
-* Multireposotiory: Für alle Mircoservices gibt es ein Repository (z.B. Verwendung von Netflix)
+Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monorepository betreiben möchten. Unsere beiden Microservices sind dann in jeweils einem eigenen Verzeichnis beheimatet.
 
 ### Getroffene Entscheidung + Begründung ergänzen!
 
