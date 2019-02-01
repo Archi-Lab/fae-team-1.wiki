@@ -3,10 +3,14 @@ Hier werden alle getroffenen Architekurentscheidungen festgehalten. Als zeitlich
 ## Fr, 01.02.2019:
 
 ## Fr, 25.01.2019:
+### Frontend / UI
+Wir haben entschieden, dass ein Microfrontend die meisten Vorteile bietet. Die aus unsererem Kontext benötigten UI-Fragmenten umfassen hierbei einen Karteneditor zum einsehen und verändern von Routen und Orten einer DVP. Zudem die Repräsentation eines ungewöhnlichen bzw. des derzeitigen Aufenthaltortes einer DVP im Kontext der Erkennung eines ungewöhnlichen Aufenthaltsortes.
 
 ## Fr, 18.01.2019:
 
 ## Fr, 11.01.2019:
+### Frontend / UI
+Wir benötigen im Frontend geographische Daten (Karten) und haben hierzu die Google Maps API und Open Street Map evaluiert. Entscheidung?
 
 ## Fr, 21.12.2018:
 ### Umstrukturierung
@@ -16,7 +20,6 @@ Die Entwicklung des microservice Standortverlauf wird eingestellt und zunächst 
 Um eine eindeutige Entscheidung treffen zu können, sollen Routen & Orte nicht mehr Black- & Whitelistbar sein. Angelegte Routen und Orte sind somit automatisch als unbedenklich/normal (Whitelisted) zu verstehen. Jeder nicht gekennzeichnete Aufenthaltsort ist im Umkehrschluss als ungewöhnlich (Blacklist) definiert. Ist für eine DVP keine Route oder ein Ort angelegt, so findet auch keine Prüfung nach einem ungewöhnlichen Aufenthaltsort statt, jeder Aufenthaltsort ist somit unbedenklich/normal (Whitelisted).
 
 ## Fr, 14.12.2018:
-
 ### Wahl der Datenbank
 Harte Anforderung ist die Verwendung, für die Teilnehmer der Veranstaltung, einer kostenlosen Datenbank.
 Die Datenbank muss containerisierbar sein.
@@ -33,10 +36,10 @@ PostgresSQL bietet mit PostGIS die umfangreichsten Funktionen im Bereich der Geo
 Aus diesem Grund ist die Wahl auf PostgresSQL gefallen.
 
 ## Fr, 07.12.2018:
-
+### Execution Environment / Docker
+Services nun als Docker Container deploybar, zur Orchestrierung von HTTP aufrufen zwischen mehreren Instanzen der Services wird HAProxy als Loadbalancer eingesetzt.
 
 ## Fr, 30.11.2018:
-
 ### 3.Iteration: Context Map ([Version 4](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-4))
 
 ### Sprachliche Anpassungen
@@ -47,7 +50,6 @@ Nach einem Austausch mit Herrn Bente, hat sich das Team dazu entschieden, bei ei
 * Umbenennung des Services **Notlagenerkennung** in **Ungewöhnliche Aufenthaltsorte erkennen**
 
 ## Fr, 16.11.2018:
-
 ### Monorepository oder Multirepository? 
 Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monorepository betreiben möchten. Unsere beiden Microservices sind dann in jeweils einem eigenen Verzeichnis beheimatet.
 
