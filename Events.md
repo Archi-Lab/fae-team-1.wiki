@@ -42,3 +42,13 @@ Da die gesamte subdomänen übergreifende Kommunikation mit Hilfe von Events abg
 
 ![image](https://user-images.githubusercontent.com/44501091/49876384-8eece380-fe23-11e8-89cd-0199d3b356f2.png)
 **Abbildung: Event - Gewöhnlicher Aufenthaltsort erkannt**
+
+# Ergänzen:
+* Eine neue DVP wurde im System angelegt / wieder entfernt: 
+Event-Flussrichtung: Demenziell veränderte Person -> Ungewöhnliche Route draußen
+
+* Einer DVP wurde eine neue Bezugsperson zugeordnet / wieder entfernt: 
+Event-Flussrichtung: Demenziell veränderte Person -> Ungewöhnliche Route draußen
+
+* Behebung einer Notlage fordert ein UI-Fragment an, in dem die aktuelle Person einer DVP auf einer Karte dargestellt wird:
+Event-Flussrichtung: Behebung einer Notlage -> Ungewöhnliche Route draußen
