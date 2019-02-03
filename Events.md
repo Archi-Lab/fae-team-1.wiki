@@ -52,3 +52,4 @@ Event-Flussrichtung: Demenziell veränderte Person -> Ungewöhnliche Route drau�
 
 * Behebung einer Notlage fordert ein UI-Fragment an, in dem die aktuelle Person einer DVP auf einer Karte dargestellt wird:
 Event-Flussrichtung: Behebung einer Notlage -> Ungewöhnliche Route draußen
+* Durchgängige Transaktionen beschreiben: Empfang eines Events, Bearbeitung, Senden eines Events
