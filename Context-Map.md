@@ -17,7 +17,7 @@ Die zu verwendenden fachlichen Notationselemente sind im Abschnitt Building Bloc
 **Abbildung: Übersicht Subdomänen**
 
 # Version 5
-https://github.com/Archi-Lab/fae-team-1/issues/38#issue-406475423
+![domain model](https://user-images.githubusercontent.com/44501091/52230944-ef931c80-28b8-11e9-967f-55bdeab3b265.png)
 
 # Version 4
 Fr, 30.11.2018
