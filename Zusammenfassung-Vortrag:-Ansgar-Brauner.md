@@ -2,37 +2,39 @@
 
 
 ---
+# Teamzusammensetzung 
+* Bei der Teamzusammensetzung ist es wichtig, auf die Stärken der einzelnen Teammitglieder zu achten, damit in einem Team jeder Bereich durch einen „experten“ abgedeckt werden kann
+* Jedes Teammitglied soll Grundlegende Kenntnisse in anderen Bereichen (z.B. Test, Datankanen) aufweisen, wo dieser nicht als Experte fungiert 
 
-# T-Shape Skill
-* Jede benötigte Fachkompetenz soll in einem Team durch ein experten Mitglied vertreten sein.
-* Trotzdem soll jedes experten Teammitglied in den anderen Bereichen ebenfalls grundlegende Kompetenzen besitzen.
+# Domänen
+* Es gibt wichtige und weniger wichtige Domänen
+* Die Core-Domänen bilden das Kerngeschäft ab, damit kann ein Mehrwert gegenüber den Wettbewerbern geschaffen werden.  Die Supportive Domänen sind notwendig, um die Prozesse der Core Domain zu unterstützen und die Genetic Domains stellen lediglich Basisfunktionalitäten bereit 
 
-![bild1](https://user-images.githubusercontent.com/44501091/49283091-1ab05880-f491-11e8-8f14-b23636958f4e.png)
+Die Bildung der Subdomänen findet in kleinen Teams statt. Jede Entscheidung wird nicht in großen Gruppen diskutiert, da so viel Zeit verloren ginge. Es reicht in dem Meisten Fällen nicht aus lediglich horizontale Schnitte vorzunehmen, es müssen auch vertikale Schnitte vorgenommen werden. 
 
-# Guides für Entwickler
-* Design Goal:
-  * Vertikale Grenze (Customer Journey)
-  * Dezentralisierung
-* Guidelines sind in 3 Kategorien eingeteilt:
-  * Must: z.B. Immer mindestens 2 Instanzen von jedem Micro Service starten
-  * Should
-  * Could
+# Design Goals
+* Die Design goals umfassen die Dezentralisierung und die vertikalen Grenzen als Grundprinzipien
 
-# Autonomie
-* Teams sind autonom unterwegs 
-* Sollen Dinge tun ohne beeinflusst zu werden 
-* Software sollte unabhängig deployed werden 
-* Services widerstandsfähig bauen 
+# Architektur-Prinzipien
+* Es gibt Architektur-Prinzipien, die kaum zur Diskussion zugelassen sind. 
+### Autonomy 
+* Teams sollen autonom unterwegs sein, jedoch bedeutetet Autonomie nicht gleich Anarchie. Teams sollen Dinge tun ohne beeinflusst zu werden, jedoch können Teams auch nicht das Tun was Sie wollen. 
+* Es soll möglich sein, die Software Teamunabhängig deploybar sein
+* Services sollten widerständig gebaut werden, wenn ein Service nicht mehr nicht funktioniert, dann sollen die anderen Services nicht betroffen sein und weiterhin funktionieren 
+* Jedes Team kann entscheiden welche Programmiersprache man verwendet (Man kann es von Service zu Service unterscheiden)
 
-Es gibt keine gemeinsame Datenbank, jedes Service hat seine eigene DB mit einer eigenen Datenbankstruktur. 
-Jeder Service ist dementsprechend auch nur dafür verantwortlich. 
+Es gibt keine gemeinsame Datenbank, jedes Service hat seine eigene DB mit einer eigenen Datenbankstruktur. Jeder Service ist dementsprechend auch nur dafür verantwortlich (Jedes Team kann frei wählen, welche Datenbank es nutzen möchte).
 
-# Autonomie – Vorteile 
-* Jedes Team kann entscheiden welche Programmiersprache man verwendet
-* Team A arbeitet z.B. in Scala und Team B in Java oder spring 
-  * Trotz unterschiedlicher Programmiersprachen, kann am Ende ein gemeinsames Produkt entstehen
-Kommunikation 
-Technik soll wenig/nicht miteinander sprechen 
+### Automatisierung 
+* Die einzelnen Services müssen horizontal skalierbar sein. Es sollten dabei mindestens zwei Instanzen der Services zu Testen/Deployen, da Fehler in den meisten Fällen erst dann zum Vorschein kommen
+* Es wird ein semantisches Monitoring eingesetzt, um zu sehen, ob die gesamte Plattform korrekt funktioniert
+
+### Kommunikation
+* Die einzelnen Services sollen gar nicht bzw. möglichst gering miteinander Kommunizieren
+* Die API eines Dienstes folgt dem REST-Paradigma
+
+# Guides
+Bei der Softwareentwicklung findet eine Aufteilung in MUST, SHOULD und CAN statt. Bei den MUSTs müssen die Anforderungen so umgesetzt werden, wie diese vorgeschrieben wurden. Bei den SHOULDs sollten die Anforderungen i.d.R. so umgesetzt werden wie vorgegeben, jedoch können Gegenvorschläge eingebracht werden und bei den CANs wird dem Team empfohlen es so wie vorgegeben umzusetzen, jedoch kann das Team hierbei selbst entscheiden, ob es dem folgt oder einen anderen Ansatz verfolgt. 
 
 # Apache Kafka für Events
 * Events sind nur für die interne Kommunikation zwischen Microservices gedacht
@@ -47,3 +49,10 @@ Technik soll wenig/nicht miteinander sprechen
 * Oberflächen der Clients werden dynamisch im Gateway aus den verschiedenen Microservices zusammengesetzt. 
 
 ![bild2](https://user-images.githubusercontent.com/44501091/49283200-6e22a680-f491-11e8-8ffc-198a98727df0.png)
+
+
+# Sonstiges 
+
+Jeder, der an der Entwicklung eines Produktes beteiligt ist, soll an einen Tisch gebracht werden. Dies ist wichtig, um gemeinsam darüber zu reden, was gebraucht wird und warum es gebraucht wird. Die Gemeinsame Sprache sorgt dafür, dass keine Missverständnisse der Anforderungen entstehen können.
+
+Jeder Service soll über alle Daten verfügen, die es für die Aufgabenbewältigung bzw. Aufgabenrealisierung benötigt. Andere Services sollen für die Datenabfrage nicht mit einbezogen werden. 
