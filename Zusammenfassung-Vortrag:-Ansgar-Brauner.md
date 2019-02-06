@@ -56,3 +56,6 @@ Bei der Softwareentwicklung findet eine Aufteilung in MUST, SHOULD und CAN statt
 Jeder, der an der Entwicklung eines Produktes beteiligt ist, soll an einen Tisch gebracht werden. Dies ist wichtig, um gemeinsam darüber zu reden, was gebraucht wird und warum es gebraucht wird. Die Gemeinsame Sprache sorgt dafür, dass keine Missverständnisse der Anforderungen entstehen können.
 
 Jeder Service soll über alle Daten verfügen, die es für die Aufgabenbewältigung bzw. Aufgabenrealisierung benötigt. Andere Services sollen für die Datenabfrage nicht mit einbezogen werden. 
+
+# Quelle 
+ https://speakerdeck.com/rattakresch/a-competitive-food-retail-architecture-with-microser-vices (aufgerufen am: 25.11.2019). 
