@@ -58,4 +58,4 @@ Jeder, der an der Entwicklung eines Produktes beteiligt ist, soll an einen Tisch
 Jeder Service soll über alle Daten verfügen, die es für die Aufgabenbewältigung bzw. Aufgabenrealisierung benötigt. Andere Services sollen für die Datenabfrage nicht mit einbezogen werden. 
 
 # Quelle 
- https://speakerdeck.com/rattakresch/a-competitive-food-retail-architecture-with-microser-vices (aufgerufen am: 25.11.2019). 
+ https://speakerdeck.com/rattakresch/a-competitive-food-retail-architecture-with-microser-vices 
