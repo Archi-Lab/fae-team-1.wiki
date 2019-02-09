@@ -42,7 +42,7 @@ DUC ist eine Möglichkeit um HTML-Seiten dynamisch zur Laufzeit zusammen zu baue
 * Fragments dürfen nur als einzelnes aus der Kette genommen werden und abgespeichert werden (Mann kann ein statisches Fragment haben, dass wiederum dynamische includes haben kann)
 
 
-## Vorteile
+### Vorteile
 * 100% Entkoppelte Teams im Sinne der Frontends, dadurch können mehr Mitarbeiter an der UI parallel arbeiten
 * Skalierung der Frontend-Entwicklung
 * Zentrale Einheit zur Entwicklung und Anbindung von Middleware (Session, Logging, Metriken, Sicherheit, Tracking)
