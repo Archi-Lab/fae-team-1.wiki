@@ -19,10 +19,10 @@ Die Infrastruktur hat sich im Laufe der Zeit weiterentwickelt. Dabei gibt es ver
 * Stufe 3:  IaaS (Infrastructure as a Service), PaaS (Platform as a Service), SaaS
 * Stufe 4: (virtual) private / hybrid cloud (Cloud: Sofort verfügbar)
   * Im Vergleich zu Stufe drei haben wir jetzt mehr Automatisierung und andere    Bezahlmodelle (Volumen etc.)
-* Stufe 5: Container (Virtualisierungstechnik, die wie eine Anwendung funktioniert. Kann einen Container genauso schnell starten wie eine Applikation)
+* Stufe 5: Container (Virtualisierungstechnik, die wie eine Anwendung funktioniert. Man kann einen Container genauso schnell starten wie eine Applikation)
   * Applikation schnell starten und stoppen können
   * Abgeschirmtheit einer VM (Eigene Umgebung)
-* Stufe 6: Orchestrated Cluster: Ich kann definieren aus welchem Cluster meine Anwendung besteht (Wichtig, um viel Produktionsbetrieb im Internet abfangen zu können)
+* Stufe 6: Orchestrated Cluster: Man kann definieren aus welchem Cluster die Anwendung besteht (Wichtig, um viel Produktionsbetrieb im Internet abfangen zu können)
 
 ### Containers / Docker 
 * Ein Container stellt eine Hardware für mehrere Maschinen dar, dabei hat jede VM ein eigenes Betriebssystem 
