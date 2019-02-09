@@ -1,3 +1,7 @@
+<img width="745" alt="bildschirmfoto 2019-02-09 um 16 11 16" src="https://user-images.githubusercontent.com/44506121/52522410-68152700-2c85-11e9-938b-9f0c67fcbcec.png">
+
+---
+
 ## Möglichkeiten um das Frontend zu Skalieren und sich von einem Monolithen loszulösen:
 
 ### Single Page App
@@ -41,8 +45,7 @@ DUC ist eine Möglichkeit um HTML-Seiten dynamisch zur Laufzeit zusammen zu baue
 * Parsed Fragmente werden im Cache gespeichert
 * Fragments dürfen nur als einzelnes aus der Kette genommen werden und abgespeichert werden (Mann kann ein statisches Fragment haben, dass wiederum dynamische includes haben kann)
 
-
-### Vorteile
+## Vorteile
 * 100% Entkoppelte Teams im Sinne der Frontends, dadurch können mehr Mitarbeiter an der UI parallel arbeiten
 * Skalierung der Frontend-Entwicklung
 * Zentrale Einheit zur Entwicklung und Anbindung von Middleware (Session, Logging, Metriken, Sicherheit, Tracking)
