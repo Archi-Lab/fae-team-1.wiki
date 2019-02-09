@@ -7,3 +7,6 @@ Die von uns erstellten Zusammenfassungen sind im Anschluss aufgelistet.
 * [30.11.2018: Axel Burghof - Container & Execution Environment](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Axel-Burghof)
 * [07.11.2018: Sebastian Gauder - Eventing mit Apache Kafka](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Sebastian-Gauder)
 * [21.12.2018: Wolf Schlegel und Niko Hellwig - Micro frontends over UI monoliths](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Wolf-Schlegel-und-Niko-Hellwig)
+* [11.01.2019: Christian Nockemann - Vom Big Ball of Mud zu DDD](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Nockemann)
+* [18.01.2019: Marion Bruns & Komal Ahluwalla - Resilience, monitoring, logging and disaster recovery] 
+* [25.01.2019: Christian Fröhlingsdorf - Challenges in the Field of Dynamic UI Composition for Microservices](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Fröhlingsdorf)
