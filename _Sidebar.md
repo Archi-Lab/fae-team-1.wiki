@@ -7,7 +7,7 @@
     4. [Sebastian Gauder](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Sebastian-Gauder) 
     5. [Wolf Schlegel und Niko Hellwig](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Wolf-Schlegel-und-Niko-Hellwig)
     6. [Christian Nockermann](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Nockemann)
-    7. [Marion Bruns & Komal Ahluwalia]() 
+    7. [Marion Bruns & Komal Ahluwalia] 
     8. [Christian Fröhlingsdorf](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Fröhlingsdorf)
 4. [Subdomänenspezifische Entscheidungen](https://github.com/Archi-Lab/fae-team-1/wiki/Decision-Log)
     1. [Context Map](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map)
