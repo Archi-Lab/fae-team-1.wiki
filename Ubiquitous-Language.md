@@ -2,7 +2,7 @@ Beim Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverst
 
 | Begriff  | Erklärung |
 | ------------- | ------------- |
-| Demenziell veränderte Person (DVP)  | Person, bei der Demenz diagnostiziert wurde und diese in ihrem Alltag unterstützt werden soll  |
+| Demenziell veränderte Person (DVP)  | Person, bei der Demenz diagnostiziert wurde und Unterstützung im Alltag benötigt  |
 | Bezugsperson (BP)  | Eine Bezugsperson kann ein Angehöriger oder eine Pflegekraft sein. Fachlich darf nur die Bezugsperson von der DVP Daten (z.B. Orte, Routen) anlegen, bearbeiten und löschen  |
 | Angehörige  | Personen die einem demenziell Veränderten nahestehen. In den meisten Fällen nahe Verwandte  |
 | Pflegekraft  | Person, die mit der Pflege von pflegebedürftigen Personen vertraut ist  |
