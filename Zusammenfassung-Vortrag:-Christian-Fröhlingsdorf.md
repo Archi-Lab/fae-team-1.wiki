@@ -51,3 +51,6 @@ DUC ist eine Möglichkeit um HTML-Seiten dynamisch zur Laufzeit zusammen zu baue
 * Zentrale Einheit zur Entwicklung und Anbindung von Middleware (Session, Logging, Metriken, Sicherheit, Tracking)
 * Testen von UI für eine kleine Testgruppen, um Ergebnisse zu vergleichen
 * Schnelles Deployment
+
+## Quelle
+https://www.archi-lab.io/x/LANa
