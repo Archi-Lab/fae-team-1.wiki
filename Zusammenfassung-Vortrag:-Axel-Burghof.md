@@ -3,7 +3,7 @@
 ---
 ###  Infrastruktur im allgemein 
 Die Infrastruktur stellt ein zentrales Thema dar, da ohne diese nichts läuft. 
-Die Infrastruktur ist für MS wie für Menschen die Luft zum Atmen. Der Hintergedanke bei MSs ist, dass man diese gut Skalieren kann und das man die Infrastruktur nach Bedarf einsetzen kann. Dabei ist die Infrastruktur an zwei Stellen wesentlich für die Entwicklung von MSs, und zwar im Bereich der Entwicklung und im Betrieb. 
+Die Infrastruktur ist für MSs wie für Menschen die Luft zum Atmen. Der Hintergedanke bei MSs ist, dass man diese gut Skalieren kann und das man die Infrastruktur nach Bedarf einsetzen kann. Dabei ist die Infrastruktur an zwei Stellen wesentlich für die Entwicklung von MSs, und zwar im Bereich der Entwicklung und im Betrieb. 
 
 Die Infrastruktur setzt sich aus verschiedenen Bereichen zusammen. Zu diesen zählen: die Hardware, die Software und die Operation Services
 
