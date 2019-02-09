@@ -2,32 +2,14 @@
 
 ---
 ###  Infrastruktur im allgemein 
-* Infrastruktur ist für den Microservie die Luft zum Atmen
-* Monolithen brauchen weniger Infrastruktur als der Microservice 
+Die Infrastruktur stellt ein zentrales Thema dar, da ohne diese nichts läuft. 
+Die Infrastruktur ist für MS wie für Menschen die Luft zum Atmen. Der Hintergedanke bei MSs ist, dass man diese gut Skalieren kann und das man die Infrastruktur nach Bedarf einsetzen kann. Dabei ist die Infrastruktur an zwei Stellen wesentlich für die Entwicklung von MSs, und zwar im Bereich der Entwicklung und im Betrieb. 
 
-### Infrastruktur - Hardware 
-* Rechenleistung: CPU & Memory 
-* Betriebssystem
-* Netzwerk (Bandwidth)
-* Storage: Festplattenspeicher 
-* Energie & Kühlung
-* Physisches Hosting 
+Die Infrastruktur setzt sich aus verschiedenen Bereichen zusammen. Zu diesen zählen: die Hardware, die Software und die Operation Services
 
-### Infrastrukture - Software 
-* Software-Stapel
-* Konfiguration
-* Sicherheit
-* Vernetzung
-* Überwachung & Warnungen 
 
-### Infrastructure - Operations Services 
-* Bereitstellung von Netzwerk etc.
-* Änderungsmanagement 
-* Sichern & Wiederherstellen
-* Änderungen Betriebssystem etc.
-* Support (24x7)
-
-### Infrastructure – Geschichte 
+### Infrastructure – Entwicklung
+Die Infrastruktur hat sich im Laufe der Zeit weiterentwickelt. Dabei gibt es verschiedene Stufen, die sich von 1 bis 6 erstrecken. 
 
 * Stufen 1-3: Sind on Demand (Auf Knopfdruck bekomme ich das was ich brauche und zahle auch nur dafür was ich brauche)
 * Stufen 4-6: Sind on Premises (Der Lizenznehmer (Kunde) kauft oder mietet Software und betreibt diese unter eigener Verantwortung im eigenen Rechenzentrum) 
@@ -43,48 +25,36 @@
 * Stufe 6: Orchestrated Cluster: Ich kann definieren aus welchem Cluster meine Anwendung besteht (Wichtig, um viel Produktionsbetrieb im Internet abfangen zu können)
 
 ### Containers / Docker 
-* Ein Container stellt eine Hardware für mehrere Maschinen dar dabei hat jede VM ein eigenes Betriebssystem 
+* Ein Container stellt eine Hardware für mehrere Maschinen dar, dabei hat jede VM ein eigenes Betriebssystem 
+* Es muss kein Betriebssystem hochfahren werden, um einen Container zu starten 
 * Beim Docker lassen sich Anwendungen in Containern ausführen 
+* In einem Container ist ein Prozess möglich. Ein Prozessbaum kann bei Containern beschrieben werden (Einschränkung gegenüber den VMen) 
 * Beim Docker Image können Prozesse beschrieben bzw. gebaut werden 
+* Ein Image ist eine Datei und der Container ist ein Prozess 
+* Docker ist als ein Produkt anzusehen, welches es einfach zugänglich macht Container zu nutzen 
+* Images sollten sowohl in der Testumgebung als auch in der Entwicklung laufen 
 * Jeder Container führt genau eine Applikation bzw. einen Prozess aus 
-* Z.B.: gibt es einen Container für die DB
-
-### Wann benutzt man Container / Docker?
-* Entwicklung 
-* In der Produktion
-* Für Microservices
-* Wenn die App “anrechenbar” ist 
+  * Es gibt beispielsweise einen Container für die DB
+* Es gibt auch alternativen zu Dockern wie: Rocket, LXD und Windows Container 
+* Container / Docker werden in verschiedenen Bereichen genutzt, wie z.B. in der Entwicklung, in der Produktion und für Microservices
 
 Trade off: Container sind sehr effizient, VMs sind dafür deutlich flexibler
 
 ### DevOps
-* Entwicklung und Betrieb arbeiten zusammen (Betrieb sorgt z.B. für Lizenzen) 
-* Kreislauf DevOps 
-  * Planen 
-  * Bauen
-  * Kontinuerliche Integration 
-  * Bereitstellen
-  * Arbeiten
-  * Kontunuierliches Feedback 
+Beim DevOps arbeiten der Betrieb und die Entwickler zusammen. Dabei wird anhand eines Kreislaufs, welches sich aus verschiedenen Bereichen (Planen, Erstellen, Kontinuierliche Integration, Bereitstellen, Betreiben und kontinuierliches Feedback) zusammensetzt vorangegangen bzw. dieser wird Schritt für Schritt abgearbeitet.  
 
-### Orchestration 
-* Container Orchestrierung: mehrere Services können an einem Stück betrieben werden 
-
-### Kubernetes
-* Stellt ein Tool dar, um Container zu betreiben und ist unabhängig von Technologien nutzbar 
-* Auf dem Weg zum Industriestandard
-* hohe Skalierbarkeit: wenn von einem Container mehrere Instanzen benötigt werden, dann ist eine automatisierte Skalierung möglich
-* Pro Microservice gibt es einen Pod (die unterschiedlichen Microservices einer Subdomäne gehören jeweils in einen Pod) 
-
-### Vorteile:
-* einfache Administration
-* hohe Automatisierung
-* Keine Kreditsperre 
-* Auswahl kann getroffen werden zwischen On-Premise und einem Privaten Rechenzentrum 
+### Orchestration & Service discovery
+Eine Automatische Skalierung je nach Last ist notwendig, um Services in beliebiger Zahl auf verschiedenen Maschinen laufen zu lassen. Bei der Container Orchestrierung können mehrere Services an einem Stück betrieben werden. Dabei bieten sich zur Orchestrierung beispielsweise Kubernetes, Docker Compose oder Docker Swarm an. Kubernetes ist unabhängig von Technologien und Anbietern nutzbar und dadurch kann eine schnelle Automatisierung erfolgen. Beim Docker Compose kann auf einer einzigen Maschine deployed werden. Docker Swarm hingegen, erlaubt dies für mehrere Maschinen. 
 
 ### Empfehlung zur Containerisierung
 Einen Container pro Mircroservice anlegen, um die Microservices gut skalieren zu können und für jeden Microservice eine eigene Datenbank anlegen, um Unabhängigkeit gewährleisten zu können. 
 
+### Sonstiges 
+Bei Service-Aufrufen sollte Idempotenz berücksichtigt werden.
+Service discovery ist das Problem und Serive mesh ist der aktuelle Stand der Lösung.
+
+### Quelle 
+https://www.archi-lab.io/x/BgJa  
 
 
 
