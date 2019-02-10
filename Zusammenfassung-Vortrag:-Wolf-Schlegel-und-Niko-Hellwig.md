@@ -112,6 +112,9 @@ Bei Microservices Architekturen, stellt die Durchführung von Ende zu Ende Test 
 Bei MS spielen autonome Teams eine wichtige Rolle --> können unabhängig voneinander Arbeiten. 
 
 
+### Quelle 
+https://www.archi-lab.io/x/NQJa
+
 
 
 
