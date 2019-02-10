@@ -2,7 +2,7 @@
 
 ---
 
-## Warum Micro Frontends? 
+## Warum Micro frontends? 
 * Monolithen sind nicht gut skalierbar
   * Monolithen skalieren nicht gut technisch 
   * Bei einem Monolithen arbeitet man in großen Teams (mühsam) 
