@@ -63,6 +63,11 @@ Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monoreposi
 
 ## Fr, 26.10.2018:
 ### 0.Iteration: Context Map ([Version 1](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-1))
+Folgende Elemente wurden in der ersten Version gefunden und definiert:
+* **Entity**: DVP, Ort, Route
+* **Value Object**: Geofence, Kontaktdaten, Location
+* **Repository**: Orte, Routen, Location Historie
+* **Service**: Überwachung, Notification/Alert, Ortung
 ### [Entscheidungen im Bezug auf die Ubiquitous Language:](https://github.com/Archi-Lab/fae-team-1/wiki/Ubiquitous-Language) 
 * Wir haben uns dazu entschieden, eine übergreifende Ubiquitous Language für alle relevanten Elemente unserer Sub-Domäne zu erstellen und nicht wie häufig propagiert, eine eigene Ubiquitous Language für jeden Bounded Context.
 * Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der Sphäre des Domain Driven Design und aus dem technischen Kontext in die Ubiquitous Language aufnehmen möchten.
