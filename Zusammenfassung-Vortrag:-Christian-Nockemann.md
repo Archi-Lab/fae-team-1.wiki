@@ -69,6 +69,9 @@ Aufteilung in API und IMPL (Haben häufig das Problem von zirkulären Abhängigk
 ### Sonstiges 
 Vorteil von Microservices: Mehrere Teams können unabhängig voneinander entwicklen 
 
+### Quelle 
+https://www.archi-lab.io/x/nAJa
+
 ---
 
 ### Beantwortung der Fragestellungen 
@@ -91,8 +94,7 @@ Die Serverarchitektur kann in den jeweiligen Subdomänen einzeln entschieden, de
 
 Somit ist davon auszugehen, dass in der Systemlandschaft beide Architekturen (MS-Architektur, gut strukturierter Monolith) enthalten sind. Bei den gut strukturierten Monolithen muss verstärkt berücksichtigt werden, dass die Unabhängigkeit der anderen MS weiterhin gewährleisten ist und somit keine Abhängigkeiten produziert werden. 
 
-### Quelle 
-https://www.archi-lab.io/x/nAJa
+
 
 
  
