@@ -25,16 +25,20 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 ### Begriffe aus dem DDD
 | Begriff  | Erklärung |
 | ------------- | ------------- |
-| aaa  | bbb |
-| aaa  | bbb |
-| aaa  | bbb |
+| Domäne | bbb |
+| Sub-Domäne | bbb |
+| Ubiquitous Language | bbb |
+| Domain Model | bbb |
+| Bounded Context (BC) | bbb |
+| Domain Model | bbb |
+| Strategic Map | bbb |
+
 
 ### Technisch geprägte Begriffe
 | Begriff  | Erklärung |
 | ------------- | ------------- |
 | Event  | asynchrone Nachricht die für die Kommunikation zwischen den Microservices verwendet wird |
-| aaa  | bbb |
-| aaa  | bbb |
+| Self Contained System (SCS) | bbb |
 
 
 
