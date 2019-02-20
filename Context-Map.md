@@ -12,6 +12,12 @@ Aus der bestehenden Context Map wurde für die Implementierung ein Domain Model 
 
 Die Entwicklung des Microservice Standortverlauf wird eingestellt und zunächst nicht weiter verfolgt, da er die Persönlichkeitsrechte der DVPs verletzt, ohne dabei einen Mehrwert zu bieten. Als Basis zu dieser Entscheidung diente der Austausch mit den Sozialarbeitern.
 
+Desweiteren wird die Entity Bezugsperson (BP) entfernt, da die Authentifizierung und somit die Authentisierung zum aktuellen Zeitpunkt des Projektes nicht betrachtet wird.
+
+![contextmapv5](https://user-images.githubusercontent.com/44505674/53102069-46405d80-352b-11e9-8985-661452933625.png)
+
+**Abbildung: Context Map v5**
+
 # Version 4
 ### Sprachliche Anpassungen
 Nach einem Austausch mit Prof. Dr. Bente, hat sich das Team dazu entschieden, bei einzelnen Bezeichnungen Änderungen vorzunehmen, da die Bezeichnungen als unpassend empfunden wurden.
