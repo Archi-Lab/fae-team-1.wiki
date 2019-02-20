@@ -12,9 +12,9 @@ Aus der bestehenden Context Map wurde für die Implementierung ein Domain Model 
 
 Die Entwicklung des Microservice Standortverlauf wird eingestellt und zunächst nicht weiter verfolgt, da er die Persönlichkeitsrechte der DVPs verletzt, ohne dabei einen Mehrwert zu bieten. Als Basis zu dieser Entscheidung diente der Austausch mit den Sozialarbeitern.
 
-Desweiteren wird die Entity Bezugsperson (BP) entfernt, da die Authentifizierung und somit die Authentisierung zum aktuellen Zeitpunkt des Projektes nicht betrachtet wird.
+Desweiteren wird die Entity Bezugsperson (BP) entfernt, da die Authentifizierung und somit die Authentisierung zum aktuellen Zeitpunkt des Projektes nicht betrachtet wird. Das Value Object Geofence wird aufgelöst und durch die Beziehung zwischen Ort und Lokation implementiert.
 
-![contextmapv5](https://user-images.githubusercontent.com/44505674/53102069-46405d80-352b-11e9-8985-661452933625.png)
+![contextmapv5](https://user-images.githubusercontent.com/44505674/53103150-58230000-352d-11e9-988a-91aadeb4b81f.png)
 
 **Abbildung: Context Map v5**
 
