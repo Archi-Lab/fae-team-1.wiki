@@ -16,7 +16,8 @@ Zwischen den beiden Microservices Standortverlauf und Ungewöhnlicher Aufenthalt
 
 Durch die Replikation würde eine redundante Speicherung der Daten entstehen. Das bedeutet, dass die Daten nicht sofort konsistent sind. Folglich dauert es einige Zeit, bis Änderungen überhall repliziert worden sind. Sofortige Konsistenz wäre für den gegebenen Anwendungsfall jedoch verzichtbar gewesen.
 
-Problematisch ist jedoch, dass durch die Verwendung von Datenreplikationen die Kopplung zwischen den beiden Microservices steigt. Folglich wären die beiden Services stärker aneinander gebunden und könnten nicht mehr unabhängig voneinander weiterentwickelt und Deployed werden.         
+Problematisch ist jedoch, dass durch die Verwendung von Datenreplikationen die Kopplung zwischen den beiden Microservices steigt. Folglich wären die beiden Services stärker aneinander gebunden und könnten nicht mehr unabhängig voneinander weiterentwickelt und Deployed werden. Dies gilt insbesondere für das Datenmodell des Microservice Ungewöhnlicher Aufenthaltsort.          
 
+Ausgehend von dieser Bewertungsgrundlage hat sich das Team dazu entschieden, von einer Integration auf Ebene der Datenbank durch Datenreplikationen abzusehen. Statdessen sollen beide Microservices gleichermaßen auf die Orts Event horchen.
 
 ![image](https://user-images.githubusercontent.com/44501091/53092107-25b8d900-3514-11e9-9b67-b66b67ed96df.png) 
