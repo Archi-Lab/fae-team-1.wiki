@@ -7,7 +7,7 @@ Die Microservices innerhalb eines Systems müssen integriert werden und miteinan
 Das im Rahmen des Projektes entworfene System soll eine grafische Benutzeroberfläche erhalten. Folglich ist eine Integration der Microservices auf Ebene der UI möglich. Wie die Integration auf Ebene der UI aussehen könnte, ist in [folgendem Kapitel](https://github.com/Archi-Lab/fae-team-1/wiki/UI-Konzept) beschrieben. 
 
 ### 2. Integration auf Ebene der Logik
-Eine Integration der Services ist aber auch auf Ebene der Logik möglich. Hierzu werden in der Regel Techniken und Protokolle verwendet wie [REST](https://github.com/Archi-Lab/fae-team-1/wiki/Spezifikation-von-REST-APIs), SOAP, RCP oder [Messaging bzw. Eventing](https://github.com/Archi-Lab/fae-team-1/wiki/Events) verwendet.
+Eine Integration der Services ist aber auch auf Ebene der Logik möglich. Hierzu werden in der Regel Techniken und Protokolle verwendet wie [REST](https://github.com/Archi-Lab/fae-team-1/wiki/Spezifikation-von-REST-APIs), SOAP, RCP oder [Messaging bzw. Eventing](https://github.com/Archi-Lab/fae-team-1/wiki/Events).
 
 ### 3. Integration auf Ebene der Datenbank
 Die dritte Option stellt die Integration der Microservices auf Ebene der Daten dar. Hierzu werden in der Regel direkte Datenreplikationen zwischen den Datenbanken der Microservices bzw. Self Contained Systems verwendet. Typische Anwendungsbeispiele für Datenreplikationen sind Reporting-Anwendungen oder Data-Warehouse-Systeme.
