@@ -32,7 +32,7 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 ### Technisch geprägte Begriffe
 | Begriff  | Erklärung |
 | ------------- | ------------- |
-| aaa  | bbb |
+| Event  | asynchrone Nachricht die für die Kommunikation zwischen den Microservices verwendet wird |
 | aaa  | bbb |
 | aaa  | bbb |
 
