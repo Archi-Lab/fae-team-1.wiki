@@ -17,7 +17,7 @@ Wir benötigen im Frontend geographische Daten (Karten) und haben hierzu die Goo
 ## Fr, 21.12.2018:
 ### Context Map ([Version 5](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-5))
 * Entwicklung des Microservice Standortverlauf eingestellt, somit bleibt nur noch ein Microservice Ungewöhnlicher Aufenthaltsort
-* Entity Bezugsperson wird entfernt
+* Die Entity Bezugsperson und das Value Object Geofence wird entfernt
 
 ### Kategorisierung von Orten & Routen
 Um eine eindeutige Entscheidung treffen zu können, sollen Routen & Orte nicht mehr Black- & Whitelistbar sein. Angelegte Routen und Orte sind somit automatisch als unbedenklich/normal (Whitelisted) zu verstehen. Jeder nicht gekennzeichnete Aufenthaltsort ist im Umkehrschluss als ungewöhnlich (Blacklist) definiert. Ist für eine DVP keine Route oder ein Ort angelegt, so findet auch keine Prüfung nach einem ungewöhnlichen Aufenthaltsort statt, jeder Aufenthaltsort ist somit unbedenklich/normal (Whitelisted).
