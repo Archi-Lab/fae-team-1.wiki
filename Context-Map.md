@@ -2,7 +2,7 @@ In der Context Map werden die wichtigsten Geschäftsobjekte und deren Beziehunge
 
 # Version 6
 
-Aus der bestehenden Context Map wurde für die Implementierung ein Domain Model entwickelt, um festzustellen ob für die verschiedensten Szenarien alle wichtigen Aspekte abgedeckt wurden. Desweiteren kann mit Hilfe des Models sichergestellt werden das Technische Entwickler und Fachliche Entwickler, über den selben Kenntnisstand verfügen.
+Aus der bestehenden Context Map wurde für die Implementierung ein Domain Model mit Attributen und Beziehungen entwickelt, um festzustellen ob für die verschiedensten Szenarien alle wichtigen Aspekte abgedeckt wurden. Desweiteren kann mit Hilfe des Models sichergestellt werden das Technische Entwickler und Fachliche Entwickler, über den selben Kenntnisstand verfügen.
 
 ![domain model](https://user-images.githubusercontent.com/44501091/52230944-ef931c80-28b8-11e9-967f-55bdeab3b265.png)
 
