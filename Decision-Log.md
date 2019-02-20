@@ -57,23 +57,25 @@ Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monoreposi
 
 ## Fr, 09.11.2018:
 ### Context Map ([Version 3](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-3))
+* Anlaufstellen gehören nicht mehr zu unserer Subdomäne, somit kann das Value Object Kontaktdaten entfernt werden
+* Der Microservice Route und der Microservice Ort werden zusammen geführt, somit gibt es nur noch die zwei Microservices Ort/Route und Historischen Lokation
 
 ## Fr, 02.11.2018:
 ### Context Map ([Version 2](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-2))
 * Im weiteren Verlauf werden nur noch folgende Elemente betrachtet: Entity, Value Object, Aggregates, Aggregate Root
     * **Aggregate Root** mit den Bestandteilen des Aggregates
-        * **Ort**: Geofence, Location, Kontaktdaten, DVP, Bezugsperson
-        * **Route**: Location, DVP, Bezugsperson
-        * **Historische Location**: Location, Zeitpunkt, DVP, Bezugsperson
-    * **Value Object**: Kontaktdaten, Geofence, Location, Zeitpunkt
-    *  **Entity**: Ort, Route, Historische Location, DVP, Bezugsperson
+        * **Ort**: Geofence, Lokation, Kontaktdaten, DVP, Bezugsperson
+        * **Route**: Lokation, DVP, Bezugsperson
+        * **Historische Lokation**: Lokation, Zeitpunkt, DVP, Bezugsperson
+    * **Value Object**: Kontaktdaten, Geofence, Lokation, Zeitpunkt
+    *  **Entity**: Ort, Route, Historische Lokation, DVP, Bezugsperson
 * Jedes Aggregate Root wird in einem eigenem Micro-Service implementiert, somit entstehen 3 Micro-Services
 ## Fr, 26.10.2018:
 ### Context Map ([Version 1](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-1))
 Folgende Elemente wurden in der ersten Version gefunden und definiert:
 * **Entity**: DVP, Ort, Route
-* **Value Object**: Geofence, Kontaktdaten, Location
-* **Repository**: Orte, Routen, Location Historie
+* **Value Object**: Geofence, Kontaktdaten, Lokation
+* **Repository**: Orte, Routen, LokationHistorie
 * **Service**: Überwachung, Notification/Alert, Ortung
 ### [Ubiquitous Language](https://github.com/Archi-Lab/fae-team-1/wiki/Ubiquitous-Language) 
 * Wir haben uns dazu entschieden, eine übergreifende Ubiquitous Language für alle relevanten Elemente unserer Sub-Domäne zu erstellen und nicht wie häufig propagiert, eine eigene Ubiquitous Language für jeden Bounded Context.
