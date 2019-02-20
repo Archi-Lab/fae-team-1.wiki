@@ -9,6 +9,9 @@ Das im Rahmen des Projektes entworfene System soll eine grafische Benutzeroberfl
 ### 2. Integration auf Ebene der Logik
 Eine Integration der Services ist aber auch auf Ebene der Logik möglich. Hierzu werden in der Regel Techniken und Protokolle verwendet wie [REST](https://github.com/Archi-Lab/fae-team-1/wiki/Spezifikation-von-REST-APIs), SOAP, RCP oder [Messaging bzw. Eventing](https://github.com/Archi-Lab/fae-team-1/wiki/Events).
 
+Obwohl eine REST-Api spezifiziert und implementiert wurde, hat sich das Team für die Kommunikation zwischen den Microservices und die Abbbildung Service übergreifender Transaktionen für eine Event-driven Architecture entschieden.
+Im Vergleich zu REST, beidem es sich im Kern um ein synchrones Kommunikationsprotokoll handelt, kann durch die Abbildung der Kommunikation mit Hilfe von Eventing eine geringere Kopplung zwischen den Microservices erreicht werden. Darüber hinaus kann Eventing aufgrund seiner Asynchronität besser mit den Herausforderungen verteilter Kommunikation über das Netz umgehen, wie es bei solch einer Microservice-Architektur der Fall ist.   
+
 ### 3. Integration auf Ebene der Datenbank
 Die dritte Option stellt die Integration der Microservices auf Ebene der Daten dar. Hierzu werden in der Regel direkte Datenreplikationen zwischen den Datenbanken der Microservices bzw. Self Contained Systems verwendet. Typische Anwendungsbeispiele für Datenreplikationen sind Reporting-Anwendungen oder Data-Warehouse-Systeme.
 
