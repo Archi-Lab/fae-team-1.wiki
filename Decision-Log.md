@@ -40,11 +40,7 @@ Aus diesem Grund ist die Wahl auf PostgresSQL gefallen.
 Services nun als Docker Container deploybar, zur Orchestrierung von HTTP aufrufen zwischen mehreren Instanzen der Services wird HAProxy als Loadbalancer eingesetzt.
 
 ## Fr, 30.11.2018:
-### 3.Iteration: Context Map ([Version 4](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-4))
-
-### Sprachliche Anpassungen
-Nach einem Austausch mit Herrn Bente, hat sich das Team dazu entschieden, bei einzelnen Bezeichnungen Änderungen vorzunehmen, da die Bezeichnungen als unpassend empfunden wurden.
-
+### Context Map ([Version 4](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-4))
 * Umbenennung des Microservices **Lokation Historie** in **Standortverlauf**
 * Umbenennung des Microservices **Route / Ort** in **Ungewöhnlicher Aufenthaltsort**
 * Umbenennung des Services **Notlagenerkennung** in **Ungewöhnliche Aufenthaltsorte erkennen**
