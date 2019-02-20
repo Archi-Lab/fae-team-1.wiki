@@ -7,6 +7,7 @@ Dies begründen wir dadurch, dass die Modelle der beiden Bounded Contexts inhalt
 
 Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der Sphäre des Domain Driven Design und aus dem technischen Kontext in die Ubiquitous Language aufnehmen, da diese bei einigen Stakeholdern ggf. zu Verständnisproblemen führen können.      
 
+### 
 | Begriff  | Erklärung |
 | ------------- | ------------- |
 | Demenziell veränderte Person (DVP)  | Person, bei der Demenz diagnostiziert wurde und Unterstützung im Alltag benötigt  |
