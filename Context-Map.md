@@ -1,23 +1,16 @@
-Hier wird aufgezeigt, wie wir an die Aufgabe herangegangen sind und zu welchem Ergebnis wir nach unserer Diskussion gekommen sind. 
+In der Context Map werden die wichtigsten Geschäftsobjekte und deren Beziehungen dargestellt. Da diese einem Iterativen Prozess unterliegt, werden hier alle Versionen in Chronologischer Reihenfolge und den dazu gehörigen Entscheidungen veranschaulicht.
 
-**Aufgabe für Fr, 26.10.18**
+# Version 6
 
-### Aufgabe 
-Es soll eine Context Map für die Subdomäne ,,Ungewöhnliche Route draußen“ erstellt werden. 
-Dazu sollen die wichtigsten Geschäftsobjekte und deren Beziehungen zusammengestellt werden und Überlappungen mit anderen Subdomäne ausgearbeitet werden.   
- 
-* Als Vorlage diente uns hierbei die Darstellung von Martin Fowler. An dieser galt es sich zu orientieren: 
+Aus der bestehenden Context Map wurde für die Implementierung ein Domain Model entwickelt, um festzustellen ob für die verschiedensten Szenarien alle wichtigen Aspekte abgedeckt wurden. Desweiteren kann mit Hilfe des Models sichergestellt werden das Technische Entwickler und Fachliche Entwickler, über den selben Kenntnisstand verfügen.
 
-https://martinfowler.com/bliki/BoundedContext.html
+![domain model](https://user-images.githubusercontent.com/44501091/52230944-ef931c80-28b8-11e9-967f-55bdeab3b265.png)
 
-Die zu verwendenden fachlichen Notationselemente sind im Abschnitt Building Blocks aufgeführt.
-
-<img width="459" alt="ubersicht subdomanen" src="https://user-images.githubusercontent.com/44501091/47956099-b1c3e680-df9f-11e8-9f0a-74a787d38b75.png">
-
-**Abbildung: Übersicht Subdomänen**
+**Abbildung: Domain Model v1**
 
 # Version 5
-![domain model](https://user-images.githubusercontent.com/44501091/52230944-ef931c80-28b8-11e9-967f-55bdeab3b265.png)
+
+Die Entwicklung des Microservice Standortverlauf wird eingestellt und zunächst nicht weiter verfolgt, da er die Persönlichkeitsrechte der DVPs verletzt, ohne dabei einen Mehrwert zu bieten. Als Basis zu dieser Entscheidung diente der Austausch mit den Sozialarbeitern.
 
 # Version 4
 ### Sprachliche Anpassungen
