@@ -42,11 +42,11 @@ Extrahieren, was für unsere Anwendung von Belang ist und Fragestellungen beantw
 * Seperation of concerns 
 
 ### Dokumentation: Aus der Vogelperspektive 
-Dokumentation muss man vorher anlegen 
---> Ist-Zustand Dokumentieren vor der Arbeit 
---> Mit welchen Systemen kommuniziert diese Komponente (in Doku rein schauen und gucken, wo man ist, was man braucht etc.) 
+Dokumentation muss im Voraus angelegt sein 
+--> Ist-Zustand Dokumentieren, vor der Arbeit 
+--> Nachschauen, mit welchen Systemen Komponente kommuniziert (in Doku rein schauen und gucken, wo man ist, was man braucht etc.) 
 --> Nutzung von Strangler Patterns 
---> UML (versteht die Gefahr, sich in Details zu verlieren) 
+--> UML (Hierbei entsteht die Gefahr, sich in Details zu verlieren) 
 
 ---
 
@@ -64,7 +64,7 @@ Aufteilung in API und IMPL (Haben häufig das Problem von zirkulären Abhängigk
 * Neuen Technologiestack aussuchen (z.B. um eine neue moderne Technologie nutzen zu können)
 
 ### Eine Domäne im Überblick - das Endergebnis 
-* Wörter benutzen, die die Leute schon kennen
+* Wörter benutzen, die den Teilnehmern schon bekannt sind
 
 ### Sonstiges 
 Vorteil von Microservices: Mehrere Teams können unabhängig voneinander entwicklen 
