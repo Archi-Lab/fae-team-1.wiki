@@ -30,13 +30,13 @@ Fr, 30.11.2018
 
 
 # Version 3
-Aufgabe für Fr, 09.11.18
 
-Bisher hat sich die Gruppe drauf verständigt, dass **Orte** die mit **Kontaktdaten** verknüpft sind, als **Anlaufstellen** betrachtet werden. Dieser Aspekt entfällt in Zukunft aus dem oben genannten Grund von Herrn Bente.
+Bisher hat sich die Gruppe drauf verständigt, dass **Orte** die mit **Kontaktdaten** verknüpft sind, als **Anlaufstellen** betrachtet werden. Dieser Aspekt entfällt in Zukunft aus dem gewonnen Feedback der vorherigen Version.
 
-Folglich wird das Value Objekt **Kontaktdaten** aus dem Context Map der Subdomäne **Ungewöhnliche Route draußen** entfernt.
+Folglich wird das Value Objekt **Kontaktdaten** aus der Context Map der Subdomäne **Ungewöhnliche Route draußen** entfernt.
 
-Zudem hat sich die Gruppe dazu entschieden, den Microservice Route mit dem Microservice Orte zu verbinden. Da, sonst niemals eine Entscheidung getroffen werden kann, ob eine DVP an einem Ort ist bzw. sich auf einer Route befindet, wo diese nicht sein darf. Anhand einer Liste, ob White oder Black  soll definiert werden, wo sich die DVP befinden darf oder nicht. Dadurch würde hier eine Trennung nicht sinnvoll sein. Dabei bleibt der Microservice zur Historischen Location bestehen, da es hierbei lediglich um eine Auflistung von den Orten/Routen handelt. 
+Zudem hat sich die Gruppe dazu entschieden, den Microservice **Route** mit dem Microservice **Ort** zu verbinden. Da, sonst niemals eine Entscheidung getroffen werden kann, ob eine DVP an einem Ort ist bzw. sich auf einer Route befindet, wo diese nicht sein darf/sollte. Da zum aktuellen Zeitpunkt der Microservice Ort das Gebiet, wo sich die DVP gerade aufhält, als Black markiert, aber der Microservice Route einen Pfad als White markiert. Diese beiden Informationen müssen zusammen ausgewertet werden, um nicht widersprüchliche Aussagen zu tätigen.
+Dabei bleibt der Microservice zur Historischen Location bestehen, da es hierbei lediglich um eine Auflistung von den Orten/Routen handelt. 
 
 <img width="453" alt="bildschirmfoto 2018-12-02 um 13 12 09" src="https://user-images.githubusercontent.com/44506121/49339553-0d7f9f00-f634-11e8-90e7-175f84ea947a.png">
 
