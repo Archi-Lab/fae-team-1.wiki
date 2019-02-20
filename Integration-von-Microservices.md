@@ -12,6 +12,11 @@ Die dritte Option stellt die Integration der Microservices auf Ebene der Daten d
 
 Ein gemeinsames Datenbankschema, welches sich zwei oder mehr Microservices teilen, wäre technisch möglich, würde aber ein Verstoß gegen die Paradigmen der Microservice-Architektur darstellen. Hierbei wären die Microservices zu eng aneinander gekoppelt, da sie eine gemeinsame interne Datenrepräsentation hätten.
 
+Zwischen den beiden Microservices Standortverlauf und Ungewöhnlicher Aufenthaltsort wäre eine Integration mit Hilfe einer Datenreplikationen denkbar gewesen, da es sich bei dem Microservice Standortverlauf imprinzip um eine Reporting-Anwendung handelt. Folglich würde der Microservice Standortverlauf in regelmäßigem Abständen die persistierten Daten von dem Service Ungewöhnlicher Aufenthaltsort abfragen.
+
+Durch die Replikation würde eine redundante Speicherung der Daten entstehen. Das bedeutet, dass die Daten nicht sofort konsistent sind. Folglich dauert es einige Zeit, bis Änderungen überhall repliziert worden sind. Sofortige Konsistenz wäre für den gegebenen Anwendungsfall jedoch verzichtbar gewesen.
+
+Problematisch ist jedoch, dass durch die Verwendung von Datenreplikationen die Kopplung zwischen den beiden Microservices steigt. Folglich wären die beiden Services stärker aneinander gebunden und könnten nicht mehr unabhängig voneinander weiterentwickelt und Deployed werden.         
 
 
 ![image](https://user-images.githubusercontent.com/44501091/53092107-25b8d900-3514-11e9-9b67-b66b67ed96df.png) 
