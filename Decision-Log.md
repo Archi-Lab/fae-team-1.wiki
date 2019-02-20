@@ -56,13 +56,13 @@ Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monoreposi
 *Getroffene Entscheidung + Begründung ergänzen!*
 
 ## Fr, 09.11.2018:
-### 2.Iteration: Context Map ([Version 3](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-3))
+### Context Map ([Version 3](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-3))
 
 ## Fr, 02.11.2018:
-### 1.Iteration: Context Map ([Version 2](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-2))
+### Context Map ([Version 2](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-2))
 
 ## Fr, 26.10.2018:
-### 0.Iteration: Context Map ([Version 1](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-1))
+### Context Map ([Version 1](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-1))
 Folgende Elemente wurden in der ersten Version gefunden und definiert:
 * **Entity**: DVP, Ort, Route
 * **Value Object**: Geofence, Kontaktdaten, Location
