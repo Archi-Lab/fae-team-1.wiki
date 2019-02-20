@@ -29,7 +29,12 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 | aaa  | bbb |
 | aaa  | bbb |
 
-
+### Technisch geprägte Begriffe
+| Begriff  | Erklärung |
+| ------------- | ------------- |
+| aaa  | bbb |
+| aaa  | bbb |
+| aaa  | bbb |
 
 
 
