@@ -60,7 +60,14 @@ Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monoreposi
 
 ## Fr, 02.11.2018:
 ### Context Map ([Version 2](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-2))
-
+* Im weiteren Verlauf werden nur noch folgende Elemente betrachtet: Entity, Value Object, Aggregates, Aggregate Root
+    * **Aggregate Root**: 
+        * **Ort**: Geofence, Location, Kontaktdaten, DVP, Bezugsperson
+        * **Route**: Location, DVP, Bezugsperson
+        * **Historische Location**: Location, Zeitpunkt, DVP, Bezugsperson
+    * **Value Object**: Kontaktdaten, Geofence, Location, Zeitpunkt
+    *  **Entity**: Ort, Route, Historische Location, DVP, Bezugsperson
+* Jedes Aggregate Root wird in einem eigenem Micro-Service implementiert, somit entstehen 3 Micro-Services
 ## Fr, 26.10.2018:
 ### Context Map ([Version 1](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-1))
 Folgende Elemente wurden in der ersten Version gefunden und definiert:
