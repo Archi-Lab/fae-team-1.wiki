@@ -7,8 +7,7 @@ Dies begründen wir dadurch, dass die Modelle der beiden Bounded Contexts inhalt
 
 Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der Sphäre des Domain Driven Design und aus dem technischen Kontext in die Ubiquitous Language aufnehmen, da diese bei einigen Stakeholdern ggf. zu Verständnisproblemen führen können.      
 
-### Ubiquitous Language
-
+### Fachliche Begriffe
 | Begriff  | Erklärung |
 | ------------- | ------------- |
 | Demenziell veränderte Person (DVP)  | Person, bei der Demenz diagnostiziert wurde und Unterstützung im Alltag benötigt  |
@@ -22,6 +21,10 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 | Lokation  | Die Lokation kann als GPS Koordinate aufgefasst werden, die sich aus Längen-, Breiten- und Höhengrad zusammensetzt und die Position der DVP erfasst   |
 | Zeitpunkt  | Legt fest, wann eine DVP an einer Lokation war |
 | Historische Lokation  | Hierbei wird die erste ungewöhnliche Location der DVP für einen gewissen Zeitpunkt abgespeichert  |
+
+### Begriffe aus dem DDD
+| Begriff  | Erklärung |
+| ------------- | ------------- |
 | aaa  | bbb |
 | aaa  | bbb |
 | aaa  | bbb |
