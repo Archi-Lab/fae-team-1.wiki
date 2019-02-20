@@ -23,6 +23,8 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 | Zeitpunkt  | Legt fest, wann eine DVP an einer Lokation war |
 | Historische Lokation  | Hierbei wird die erste ungewöhnliche Location der DVP für einen gewissen Zeitpunkt abgespeichert  |
 | aaa  | bbb |
+| aaa  | bbb |
+| aaa  | bbb |
 
 
 
