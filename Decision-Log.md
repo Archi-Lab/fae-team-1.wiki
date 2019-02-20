@@ -1,6 +1,8 @@
 Hier werden alle getroffenen Architekurentscheidungen festgehalten. Als zeitliche Anhaltspunkte sind die getroffenen Entscheidungen jeweils in die Zeiträume zwischen zwei Veranstaltungen von FAE eingeteilt. Die Auflistung ist zudem chronologisch rückwärts von neu zu alt sortiert.
 
 ## Fr, 01.02.2019:
+([Version 6](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-6))
+* Erstellung des Domain Models 
 
 ## Fr, 25.01.2019:
 ### Frontend / UI
