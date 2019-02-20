@@ -1,6 +1,9 @@
 ## Integration von Microservices
 Die Microservices innerhalb eines Systems müssen integriert werden und miteinander kommunizieren können. Die Integration kann dabei auf drei Ebenen stattfinden:
+
 ### 1. Integration auf Ebene der UI
+Das im Rahmen des Projektes entworfene System soll eine grafische Benutzeroberfläche erhalten. Folglich ist eine Integration der Microservices auf Ebene der UI möglich. Wie die Integration auf Ebene der UI aussehen könnte, ist in [folgendem Kapitel](https://github.com/Archi-Lab/fae-team-1/wiki/UI-Konzept) beschrieben. 
+
 ### 2. Integration auf Ebene der Logik
 ### 3. Integration auf Ebene der Datenbank
 
