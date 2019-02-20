@@ -22,7 +22,7 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 | Lokation  | Die Lokation kann als GPS Koordinate aufgefasst werden, die sich aus Längen-, Breiten- und Höhengrad zusammensetzt und die Position der DVP erfasst   |
 | Zeitpunkt  | Legt fest, wann eine DVP an einer Lokation war |
 | Historische Lokation  | Hierbei wird die erste ungewöhnliche Location der DVP für einen gewissen Zeitpunkt abgespeichert  |
-
+| aaa  | bbb |
 
 
 
