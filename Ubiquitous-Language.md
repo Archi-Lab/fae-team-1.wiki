@@ -1,5 +1,6 @@
 Im Kontext des Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. unmissverständliche Sprache (Ubiquitous Language) zu definieren. Hierdurch sollen sowohl Domänen-Experten als auch IT-Experten die gleichen Begrifflichkeiten verwenden. Dadurch können Missverständnisse in der Kommunikation umgangen werden. Ein weiterer positiver Effekt ist, dass die Kommunikation zwischen den Projektbeteiligten präziser wird, da alle die selben, passenden Begriffe verwenden. Vorteilhaft ist auch, dass eine Ubiquitous Language Außenstehenden oder neuen Projektbeteiligten die Einarbeitung in das Projekt erleichtert.
 
+### Entscheidungen im Bezug auf die Ubiquitous Language:
 Wir haben uns dazu entschieden, eine übergreifende Ubiquitous Language für alle relevanten Elemente unserer Sub-Domäne zu erstellen und nicht wie häufig propagiert, eine eigene Ubiquitous Language für jeden Bounded Context.
 Dies begründen wir dadurch, dass die Modelle der beiden Bounded Contexts inhaltlich sehr nah bei einander liegen und die gleichen Fachobjekte verwenden.
 
