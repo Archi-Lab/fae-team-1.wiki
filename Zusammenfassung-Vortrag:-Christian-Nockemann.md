@@ -51,7 +51,7 @@ Dokumentation muss man vorher anlegen
 ---
 
 ### 1. Etappenziel: Wohl-Strukturierter Monolith
---> Man möchte innerhalb des Monolithen fachliche Trennungen
+--> Fachliche Trennungen innerhalb des Monolithen schaffen
 
 ### Onion Architektur 
 --> Ringe anstatt Schichten 
@@ -90,6 +90,9 @@ Die Clientarchitektur Auswahl ist in jedem Fall eine strategische Entscheidung. 
 Die Serverarchitektur kann in den jeweiligen Subdomänen einzeln entschieden, deswegen ist hier nur eine taktische Architekturwahl notwenig. 
 
 Somit ist davon auszugehen, dass in der Systemlandschaft beide Architekturen (MS-Architektur, gut strukturierter Monolith) enthalten sind. Bei den gut strukturierten Monolithen muss verstärkt berücksichtigt werden, dass die Unabhängigkeit der anderen MS weiterhin gewährleisten ist und somit keine Abhängigkeiten produziert werden. 
+
+### Quelle 
+https://www.archi-lab.io/x/nAJa
 
 
  
