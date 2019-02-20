@@ -75,7 +75,7 @@ Folgende Elemente wurden in der ersten Version gefunden und definiert:
 * **Value Object**: Geofence, Kontaktdaten, Location
 * **Repository**: Orte, Routen, Location Historie
 * **Service**: Überwachung, Notification/Alert, Ortung
-### [Entscheidungen im Bezug auf die Ubiquitous Language:](https://github.com/Archi-Lab/fae-team-1/wiki/Ubiquitous-Language) 
+### [Ubiquitous Language](https://github.com/Archi-Lab/fae-team-1/wiki/Ubiquitous-Language) 
 * Wir haben uns dazu entschieden, eine übergreifende Ubiquitous Language für alle relevanten Elemente unserer Sub-Domäne zu erstellen und nicht wie häufig propagiert, eine eigene Ubiquitous Language für jeden Bounded Context.
 * Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der Sphäre des Domain Driven Design und aus dem technischen Kontext in die Ubiquitous Language aufnehmen möchten.
 
