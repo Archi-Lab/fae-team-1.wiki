@@ -1,10 +1,3 @@
-**Aufgabe für Fr, 11.01.19**
-
-### Aufgabe 
-
-Einen groben Entwurfs des UIs (oder der UI-Bestandteile) für unsere Subdomäne erarbeiten.
-
----
 Grundsätzlich müsste zunächst die Frage der Herangehensweise geklärt werden, SPA, Orchestrierung etc.
 Aus dieser Entscheidung geht hervor ob andere Domänenübergreifenden Absprachen wie verwendete Frameworks (Angular, React, Vue, etc.).
 
@@ -14,13 +7,23 @@ In unserer Domäne ist vor allem eine Lösung für den Umgang mit Kartenmaterial
 
 Die Technologien sollten einer genaueren Betrachtung unterzogen werden um zu einer fundierten Entscheidung kommen zu können. Auch sollte die Konversation mit anderen Sub-Teams gesucht werden, falls Karten auch in anderen Domänen benötigt werden.
 
----
-Wir würden den Microfrontend-Ansatz wählen, da wir UI-Elemente bereitstellen, die andere Subdomänen in Ihrem jeweiligen Kontext nutzen können. Ein Beispiel hierfür wäre die Aktuelle Position der DVP, diese Funktionalität könnte in der Notlage eingebunden werden. Das Anzeigen der aktuellen Position ist auch nur Verfügbar, falls eine DVP nicht im definierten Bereich sich aufhält.
+## UI-Elemente
+
+Im Fall unserer Subdomäne konnten 2 UI-Elemente identifiziert werden. 
+* Zum einen ist für die Bezugsperson die "Gebietsverwaltung" die Möglichkeit, Routen und Orte für eine DVP zu definieren. Die Gebietsverwaltung ist somit ein kleiner Bestandteil im Verwalten-Kontext einer DVP. 
+* Desweiteren wird eine Darstellung der aktuellen Position einer DVP in einer Notlage (Aufenhalt an einem ungewöhnlichem Ort) für relevant gehalten.
+### Architecktur-Entscheidung
+Da wir UI-Elemente bereitstellen, die andere Subdomänen in Ihrem jeweiligen Kontext nutzen, würden wir den Microfrontend-Ansatz (Headfull Microservices mit einer Shared UI) als bevorzugte Variante vorschlagen, um dem User eine möglichst gute User-Experience zu gewährleisten.
 
 ### Aktuelle Position
+
+ Das Anzeigen der aktuellen Position ist nur Verfügbar, falls sich die jeweilige DVP nicht im definierten Bereich sich aufhält, um die Privatsphäre der DVP weitestgehendst zu schützen.
+
 ![aktuelle position](https://user-images.githubusercontent.com/44505674/51603475-3290df80-1f0a-11e9-9d52-fad90132ec2a.PNG)
 
 ### Gebietsverwaltung
+
+Im Folgenden werden die verschiedenen Ansichten zur Gebietsverwaltung (Routen & Gebiete) dargestellt.
 
 ### Kein definierter Bereich
 ![gebietsverwaltung-leer](https://user-images.githubusercontent.com/44505674/51617044-a7284600-1f2b-11e9-9f4d-84ce4c21c9a7.png)
