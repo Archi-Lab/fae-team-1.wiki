@@ -10,7 +10,7 @@
     7. [Christian Nockermann](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Nockemann)
     8. [Marion Bruns & Komal Ahluwalia](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Marion-Bruns-&-Komal-Ahluwalia)
     9. [Christian Fröhlingsdorf](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Fröhlingsdorf)
-   10. [Wolf Schlegel, Laura Ionescu, Felix Hammerl]()
+   10. [Wolf Schlegel, Laura Ionescu, Felix Hammerl](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Wolf-Schlegel,-Laura-Ionescu,-Felix-Hammerl)
 4. [Subdomänenspezifische Entscheidungen](https://github.com/Archi-Lab/fae-team-1/wiki/Decision-Log)
     1. [Context Map](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map)
     2. [Integration von Microservices](https://github.com/Archi-Lab/fae-team-1/wiki/Integration-von-Microservices)
