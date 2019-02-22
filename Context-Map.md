@@ -108,7 +108,7 @@ Prof. Dr. Bente hat angemerkt, dass die Verwaltung von **Anlaufstellen** eigentl
 
 # Version 1
 
-### Version 1 - Vorgehensweise
+### Vorgehensweise
 1. Zuerst wurde ein gemeinsames Verständnis über die Aufgabenstellung geschaffen. Im Zuge dessen wurden unklare Begriffe gemeinsam definiert.
 2. Anschließend hat jedes Gruppenmitglied seine eigene Context Map erstellt, vorgestellt und erläutert, welche er im Laufe der Woche erstellt hat.  
 3. Zuletzt wurden die einzelnen Context Maps miteinander verglichen und auf Grundlage dessen wurde eine gemeinsame Context Map erstellt, die sich aus den schlüssigsten Aspekten der individuellen Ausarbeitungen zusammensetzt. Die Auswahl erfolgte dabei demokratisch.
