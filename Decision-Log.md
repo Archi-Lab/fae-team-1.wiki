@@ -6,7 +6,7 @@ Hier werden alle getroffenen Architekurentscheidungen festgehalten. Als zeitlich
 
 ## Fr, 25.01.2019:
 ### Frontend / UI
-Wir haben entschieden, dass ein Microfrontend die meisten Vorteile bietet. Die aus unsererem Kontext benötigten UI-Fragmente umfassen hierbei einen Karteneditor zum einsehen und verändern von Routen und Orten einer DVP. Zudem die Repräsentation eines ungewöhnlichen bzw. des derzeitigen Aufenthaltortes einer DVP im Kontext der Erkennung eines ungewöhnlichen Aufenthaltsortes.
+Wir haben entschieden, dass ein Microfrontend (Headfull Microservices mit einer Shared UI) die meisten Vorteile bietet. Die aus unsererem Kontext benötigten UI-Fragmente umfassen hierbei einen Karteneditor zum einsehen und verändern von Routen und Orten einer DVP. Zudem die Repräsentation eines ungewöhnlichen bzw. des derzeitigen Aufenthaltortes einer DVP im Kontext der Erkennung eines ungewöhnlichen Aufenthaltsortes.
 
 ## Fr, 18.01.2019:
 
