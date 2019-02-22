@@ -8,7 +8,7 @@
     5. [Fach-Workshop zur Fallstudie](https://github.com/Archi-Lab/fae-team-1/wiki/Fach-Workshop-zur-Fallstudie)
     6. [Wolf Schlegel und Niko Hellwig](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Wolf-Schlegel-und-Niko-Hellwig)
     7. [Christian Nockermann](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Nockemann)
-    8. [Marion Bruns & Komal Ahluwalia]()
+    8. [Marion Bruns & Komal Ahluwalia](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Marion-Bruns-&-Komal-Ahluwalia)
     9. [Christian Fröhlingsdorf](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Fröhlingsdorf)
    10. [Wolf Schlegel, Laura Ionescu, Felix Hammerl]()
 4. [Subdomänenspezifische Entscheidungen](https://github.com/Archi-Lab/fae-team-1/wiki/Decision-Log)
