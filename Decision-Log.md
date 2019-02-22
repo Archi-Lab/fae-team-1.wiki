@@ -16,7 +16,7 @@ Hier werden alle getroffenen Architekurentscheidungen festgehalten. Als zeitlich
 ### Frontend / UI
 * Wir benötigen im Frontend geographische Daten (Karten) und haben hierzu die Google Maps API und Open Street Map evaluiert. 
 * 2 UI-Elemente wurden erstellt:
-    * **Gebietsverwaltung **- Karteneditor zum einsehen und verändern von Routen und Orten einer DVP
+    * **Gebietsverwaltung** - Karteneditor zum einsehen und verändern von Routen und Orten einer DVP
     * **Aktuelle Position** - Repräsentation eines ungewöhnlichen bzw. des derzeitigen Aufenthaltortes einer DVP im Kontext der Erkennung eines ungewöhnlichen Aufenthaltsortes
 
 ## Fr, 21.12.2018:
