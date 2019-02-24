@@ -29,5 +29,6 @@
 * Nachteilig ist jedoch, dass bei solchen Systemen Testing und Debbuging aufwändig ist.
 * Im Gegensatz zur Orchestrierung gibt es keine zentrale Einheit, welche das Microservice-System steuert (SOA).
 
-## s
-* a            
+## Consumer driven contracts
+* Consumer driven contracts stellen ein wirkungsvolles Mittel dar, um die Schnittstellen innerhalb einer Microservice-Architektur zu testen.
+* Hierbei handelt es sich um high level Integration Tests, mit denen die Auswirkungen der Änderungen einer API auf die anderen Microservices innerhalb eines Systems überprüft werden können.            
