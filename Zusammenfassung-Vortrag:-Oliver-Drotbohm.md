@@ -41,4 +41,4 @@
 
 ---
 
-Quelle Abbildung - Richardson Maturity Model: https://restfulapi.net/richardson-maturity-model/
+Quelle: Abbildung - Richardson Maturity Model: https://restfulapi.net/richardson-maturity-model/
