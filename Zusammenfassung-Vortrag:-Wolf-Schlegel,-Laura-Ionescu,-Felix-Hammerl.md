@@ -2,4 +2,6 @@
 
 ---
 
-xxs
+## How big is a Microservice?
+* In einem Microservice sollten nur so viele Features implementiert werden, dass dieser vom zuständigen Team in ca. 2 Wochen neue entwickelt werden kann.
+* 
