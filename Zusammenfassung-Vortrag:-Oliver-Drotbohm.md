@@ -20,14 +20,20 @@
 * Kommunikation über das HTTP-Protokoll ist Synchron (zyklisch: Request -> Resource). Folglich funktioniert eine REST-API im Grunde auch Synchron (Ausnahme: REST-APIs können auch explizit asynchron implementiert werden).
 
 ### Was ist HATEOAS (Hypermedia as the Engine of Application State)?
-*
+* Bei HATEOAS werden die Beziehungen zwischen den Ressourcen durch Links modelliert.
+* So können Links auf andere Microservices verweisen, sodass eine Integration der Logik verschiedener Microservices möglich wird.
+* Im Idealfall muss der Client nur die Grundlagen von HATEOAS verstehen und kann durch die Links zu beliebigen Daten in innerhalb des Microservice-Systems navigieren, ohne dass eine komplexe Logik im Client implementiert werden muss. 
+
+### Was ist HAL?
+* HATEOAS ist ein Konzept.
+* HAL ist eine Möglichkeit zur Implementierung dieses Konzeptes
+* HAL ist eine Standard, der besagt, wie die Links auf andere Dokumente in einem JSON-Dokument enthalten sein sollen.
 
 
 
 
 
-
-
+### Der Rest
 
 * In einer Domäne gibt es eine Beziehung zwischen zwei Aggregaten 
 * Beziehung zwischen zwei Aggregaten kann nur bzw. sollte nur eine ID-Beziehung sein (Dies ist wichtig für Property-Änderung) 
