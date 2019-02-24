@@ -21,4 +21,13 @@
 * Ein großer Vorteil von Microservices ist es, dass die Release-Zyklen im Vergleich zu Monolithen erheblich reduziert werden können.
 * Diesen Vorteil gilt es nutzen. So sollten regelmäßig kleinere incrementielle Releases eingespielt werden. Dieser Prozess sollte im besten Fall automatisiert ablaufen.
 * In jedem Fall sollten „Big-Bang“ Releases vermieden werden.
-            
+
+## Choreography over Orchestration
+* Choreographieren stellt den "natürlichen" Weg dar, Microservices zu steuern. 
+* Das Choreographieren von Microservices hat den Vorteil, dass hierdurch die einzelnen Microservices unabhängig und lose gekoppelt sind.
+* Darüber hinaus ist das Verfahren besonder gut für asynchrone Kommunikationsverfahren wie Eventing geeignet.
+* Nachteilig ist jedoch, dass bei solchen Systemen Testing und Debbuging aufwändig ist.
+* Im Gegensatz zur Orchestrierung gibt es keine zentrale Einheit, welche das Microservice-System steuert (SOA).
+
+## s
+* a            
