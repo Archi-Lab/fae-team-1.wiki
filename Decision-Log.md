@@ -63,6 +63,7 @@ Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monoreposi
 ### Context Map ([Version 3](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-3))
 * Anlaufstellen gehören nicht mehr zu unserer Subdomäne, somit kann das Value Object Kontaktdaten entfernt werden
 * Der Microservice Route und der Microservice Ort werden zusammen geführt, somit gibt es nur noch die zwei Microservices Ort/Route und Historischen Lokation
+### Wir verwenden HATEOAS in Form von HAL, die eingebetteten Links erscheinen uns sinnvoll und nützlich. Dass der Client dadurch kein Domänenwissen mehr benötigt, sehen wir so nicht. Ein weiteres Gegenargument ist, dass die strikte Einhaltung einen zu unflexiblen und statischen Client hervorrufen könnte.
 
 ## Fr, 02.11.2018:
 ### Context Map ([Version 2](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-2))
