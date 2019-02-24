@@ -8,7 +8,7 @@
 * Roy Thomas Fielding: hat am HTTP-Protokoll mitgearbeitet (Deswegen gibt es sehr viele Parallelen und Überschneidungen mit dem HTTP-Protokoll) 
 * REST ist eine Möglichkeit, Kommunikation zwischen Microservices zu ermöglichen.
 
-### Wie funktioniert REST?
+## Wie funktioniert REST?
 * Es gibt eine Vielzahl von Ressourcen, die über URIs identifiziert werden. URI steht für Uniform Resource Identifier und identifiziert eine Ressource global eindeutig. Folglich sind URLs praktisch dasselbe wie URIs.
 * Die Ressourcen können über eine feste Menge von Methoden manipuliert werden. Bei HTTP sind das beispielsweise GET für die Abfrage der Ressourcen, PUT für das Ablegen, und DELETE für das löschen einer Ressource.
 * Für eine Ressource kann es unterschiedliche Repräsentationen geben beispielsweise PDF, XML, HTML, JSON.
@@ -16,21 +16,17 @@
 * REST ist zustandslos. Das heißt, dass der Server keinen Kontext über die Interaktion mit dem Aufrufer verwaltet. Daraus folgt ebenfalls, dass der Zustand einer Ressource ausschließlich auf dem Server verwaltet wird.
 * Kommunikation über das HTTP-Protokoll ist Synchron (zyklisch: Request -> Resource). Folglich funktioniert eine REST-API im Grunde auch Synchron (Ausnahme: REST-APIs können auch explizit asynchron implementiert werden).
 
-### Was ist HATEOAS (Hypermedia as the Engine of Application State)?
+## Was ist HATEOAS (Hypermedia as the Engine of Application State)?
 * Bei HATEOAS werden die Beziehungen zwischen den Ressourcen durch Links modelliert.
 * So können Links auf andere Microservices verweisen, sodass eine Integration der Logik verschiedener Microservices möglich wird.
 * Im Idealfall muss der Client nur die Grundlagen von HATEOAS verstehen und kann durch die Links zu beliebigen Daten in innerhalb des Microservice-Systems navigieren, ohne dass eine komplexe Logik im Client implementiert werden muss. 
 
-### Was ist HAL?
+## Was ist HAL?
 * HATEOAS ist ein Konzept.
 * HAL ist eine Möglichkeit zur Implementierung dieses Konzeptes
 * HAL ist eine Standard, der besagt, wie die Links auf andere Dokumente in einem JSON-Dokument enthalten sein sollen.
 
-
-
-
-
-### Der Rest
+## Der Rest
 
 * In einer Domäne gibt es eine Beziehung zwischen zwei Aggregaten 
 * Beziehung zwischen zwei Aggregaten kann nur bzw. sollte nur eine ID-Beziehung sein (Dies ist wichtig für Property-Änderung) 
