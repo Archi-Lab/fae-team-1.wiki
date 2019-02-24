@@ -49,8 +49,6 @@ Die Bezugsperson Dieter (mit der ID 251619) möchte die Route Weg zum Stadtpark 
 | GET | ReadOrt | /orte/{ortId} | Ort Abfragen | Liefert den Ort mit der spezifizierten ID | <ul><li>UpdateOrt</li><li>DeleteOrt</li><ul> |
 | PUT | UpdateOrt | /orte/{ortId} | Ort Updaten | Ändere den Ort mit der spezifizierten ID | <ul><li>ReadOrt</li><ul> |
 | DELETE | DeleteOrt | /orte/{ortId} | Ort Löschen | Lösche den Ort mit der spezifizierten ID |  |
-|  |  |  |  |  |  |
-| GET | ReadLokationHistorie | /historische-lokationen/{dvpId} | Historische Lokationen einer DVP Abfragen | Gibt eine Liste aller historischen Lokationen, die der DVP mit der ID x zugeordnet sind |  |
 
 ---
 Webkink 
