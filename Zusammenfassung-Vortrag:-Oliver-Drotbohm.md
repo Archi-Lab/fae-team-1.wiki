@@ -21,41 +21,17 @@
 * Bei HATEOAS werden die Beziehungen zwischen den Ressourcen durch Links modelliert.
 * So können Links auf andere Microservices verweisen, sodass eine Integration der Logik verschiedener Microservices möglich wird.
 * Im Idealfall muss der Client nur die Grundlagen von HATEOAS verstehen und kann durch die Links zu beliebigen Daten in innerhalb des Microservice-Systems navigieren, ohne dass eine komplexe Logik im Client implementiert werden muss. 
+* Ziel ist es, die Geschäftslogik im Server zu halten und möglichst wenig der Logik im Client. Dadurch kann die Kopplung zwischen Client und Server reduziert werden, was zum vorteil hat, dass Änderungen an der API mit geringerem Aufwand implementiert werden können. 
+* Im Bezug auf Hypermedia sollte die Komplexität von Entscheidungen in den Clients darauf reduziert werden, ob ein Link innerhalb der Ressource vorhanden ist oder nicht.
 
 ## Was ist HAL?
 * HATEOAS ist ein Konzept.
 * HAL ist eine Möglichkeit zur Implementierung dieses Konzeptes
 * HAL ist eine Standard, der besagt, wie die Links auf andere Dokumente in einem JSON-Dokument enthalten sein sollen.
 
-## Der Rest
-
-https://restfulapi.net/wp-content/uploads/Richardson-Maturity-Model.jpg
-
-
-* Es ist nicht das Ziel Geschäftslogik in den Client zu verschieben. Vielmehr geht es darum, kleine teile der Geschäftslogik aus dem Server ebenfalls clientseitig zu implementieren.
-
-* Je weniger die einzelnen Systeme und Teams miteinander reden müssen, desto unabhängiger können sie sich weiterentwickeln.
-
-* Bei der Entwicklung von Microservices ist die Weiterentwicklungsfähigkeit der APIs der Schlüssel zum Erfolg.
-
-* Es gibt vier verschiedene API-Abstraktionsebenen:
-1) Presentation
-2) Process Flow --> Auf dieser Ebene sind APIs nützlich und spezifisch.
-3) Domain Logic --> Auf dieser Ebene können APIs einfach durch Spring Data REST bereitgestellt werden. 
-                --> Diese APIs sind wiederverwendbar, aber auch unspezifisch. 
-4) Data         --> Hier handelt es sich meistens um CRUD-Operationen über HTTP bzw. JDBC.
-
-* Je generischer eine API ist, desto größer ist Kopplung.  
-
-* Dadurch, dass Geschäftslogik in die Clients verschoben wird, wird zugleich auch die Kopplung erhöht.  
-
-* Hypermedia bedeutet Daten und Navigationsinformationen zugleich zur Verfügung zu stellen.
-
-* Im Bezug auf Hypermedia sollte die Komplexität von Entscheidungen in den Clients darauf reduziert werden, ob ein Link vorhanden ist oder nicht.
-
-* Bei Hypermedia wird das Domänenwissen im Client gegen komplexere Protokolle getauscht.
-
-* Hypermedia basierende Systeme vs nicht Hypermedia basierende Systeme:
+## Hypermedia basierende Systeme vs nicht Hypermedia basierende Systeme:
 1) Bei Hypermedia ist das Domänenwissen im Client geringer. 
 2) Bei Hypermedia ist das Wissen über komplexe Protokolle im Client größer.
-3) Bei Hypermedia ist die Kopplung zwischen Client und Server geringer.        
+3) Bei Hypermedia ist die Kopplung zwischen Client und Server geringer.
+
+## Die verschiedenen REST-"Level":        
