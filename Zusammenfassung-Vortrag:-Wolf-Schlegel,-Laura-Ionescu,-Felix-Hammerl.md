@@ -16,4 +16,7 @@
 ![image](https://user-images.githubusercontent.com/44501091/53303042-01d3fb00-3866-11e9-8d5c-ed3527bf2f1a.png)
 
 **Abbildung: Pull over push**
+
+## No big bang releases
+* 
             
