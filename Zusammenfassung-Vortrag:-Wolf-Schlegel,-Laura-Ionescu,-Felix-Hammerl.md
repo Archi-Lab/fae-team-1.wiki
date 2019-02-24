@@ -13,4 +13,7 @@
 * Die Kommunikation zwischen zwei Microservices kann Push oder Pull basierend realisiert werden. Von der Wahl des Kommunikationsparadigmas hängt ab, in welcher Richtung die Abhängigkeiten verlaufen.
 * Pull sollte bevorzugt verwendet werden, da ein System das nach diesem Kommunikationsparadigma realisiert ist, besser mit dem Ausfall eines Microservices umgehen kann. Für Microservice B ist es einfach festzustellen, welches Event als letztes konsumiert wurde. Bei der Umsetzung eines Push Kommunikationsparadigmas müsste sich Microservice A im Falle eines Ausfalls von Microservice B merken, welches Event B als letztes erfolgreich konsumiert hat. Dies ist im Vergleich deutlich komplexer.
 
+![image](https://user-images.githubusercontent.com/44501091/53303042-01d3fb00-3866-11e9-8d5c-ed3527bf2f1a.png)
+
+**Abbildung: Pull over push**
             
