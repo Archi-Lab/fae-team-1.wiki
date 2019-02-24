@@ -38,3 +38,7 @@
 ![richardson-maturity-model](https://user-images.githubusercontent.com/44501091/53298424-2b713000-382e-11e9-8dfc-a1c6503e10f8.jpg)
 
 **Abbildung: Richardson Maturity Model**        
+
+---
+
+Quelle Abbildung - Richardson Maturity Model: https://restfulapi.net/richardson-maturity-model/
