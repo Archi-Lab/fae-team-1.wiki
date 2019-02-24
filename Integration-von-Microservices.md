@@ -3,6 +3,8 @@ Die Microservices innerhalb eines Systems müssen integriert werden und miteinan
 
 ![image](https://user-images.githubusercontent.com/44501091/53092107-25b8d900-3514-11e9-9b67-b66b67ed96df.png) 
 
+**Abbildung: Integration von Microservices auf unterschiedlichen Ebenen**
+
 ### 1. Integration auf Ebene der UI
 Das im Rahmen des Projektes entworfene System soll eine grafische Benutzeroberfläche erhalten. Folglich ist eine Integration der Microservices auf Ebene der UI möglich. Wie die Integration auf Ebene der UI aussehen könnte, ist in [folgendem Kapitel](https://github.com/Archi-Lab/fae-team-1/wiki/UI-Konzept) beschrieben. 
 
@@ -25,3 +27,7 @@ Durch die Replikation würde eine redundante Speicherung der Daten entstehen. Da
 Problematisch ist jedoch, dass durch die Verwendung von Datenreplikationen die Kopplung zwischen den beiden Microservices steigt. Folglich wären die beiden Services stärker aneinander gebunden und könnten nicht mehr unabhängig voneinander weiterentwickelt und Deployed werden. Dies gilt insbesondere für das Datenmodell des Microservice Ungewöhnlicher Aufenthaltsort.          
 
 Ausgehend von dieser Bewertungsgrundlage hat sich das Team dazu entschieden, von einer Integration auf Ebene der Datenbank durch Datenreplikationen abzusehen. Statdessen sollen beide Microservices gleichermaßen auf die Orts Events horchen.
+
+---
+
+Quelle Abbildung - Integration von Microservices auf unterschiedlichen Ebenen: Eberhard Wolff, Microservices: Grundlagen flexibler Softwarearchitekturen, 2. Auflage, D Punkt Verlag, Heidelberg, 2018 
