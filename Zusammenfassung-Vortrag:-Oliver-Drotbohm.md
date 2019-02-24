@@ -5,13 +5,30 @@
 
 <img width="679" alt="gastvortrag_oliver_gierke" src="https://user-images.githubusercontent.com/44501091/47963469-2c871300-e02d-11e8-86da-39dc14e45698.png">
 
----
-
-### REST Grundlagen
+### Was ist Rest?
 * REST = Representational State Transfer (läuft i.d.R. über HTTP)
 * Entwicklung von REST geht aus dem HTTP-Protokoll heraus (REST findet oft Anwendung im Internet)
 * Roy Thomas Fielding: hat am HTTP-Protokoll mitgearbeitet (Deswegen gibt es sehr viele Parallelen und Überschneidungen mit dem HTTP-Protokoll) 
----
+* REST ist eine Möglichkeit, Kommunikation zwischen Microservices zu ermöglichen.
+
+### Wie funktioniert REST?
+* Es gibt eine Vielzahl von Ressourcen, die über URIs identifiziert werden. URI steht für Uniform Resource Identifier und identifiziert eine Ressource global eindeutig. Folglich sind URLs praktisch dasselbe wie URIs.
+* Die Ressourcen können über eine feste Menge von Methoden manipuliert werden. Bei HTTP sind das beispielsweise GET für die Abfrage der Ressourcen, PUT für das Ablegen, und DELETE für das löschen einer Ressource.
+* Für eine Ressource kann es unterschiedliche Repräsentationen geben beispielsweise PDF, XML, HTML, JSON.
+* Das HTTP Protokoll unterstützt Content Negotiation. So kann der der Client festlegen, welche Datenrepräsentation er verarbeiten kann.
+* REST ist zustandslos. Das heißt, dass der Server keinen Kontext über die Interaktion mit dem Aufrufer verwaltet. Daraus folgt ebenfalls, dass der Zustand einer Ressource ausschließlich auf dem Server verwaltet wird.
+* Kommunikation über das HTTP-Protokoll ist Synchron (zyklisch: Request -> Resource). Folglich funktioniert eine REST-API im Grunde auch Synchron (Ausnahme: REST-APIs können auch explizit asynchron implementiert werden).
+
+### Was ist HATEOAS (Hypermedia as the Engine of Application State)?
+*
+
+
+
+
+
+
+
+
 * In einer Domäne gibt es eine Beziehung zwischen zwei Aggregaten 
 * Beziehung zwischen zwei Aggregaten kann nur bzw. sollte nur eine ID-Beziehung sein (Dies ist wichtig für Property-Änderung) 
 * Über Bounded Context Grenzen hinweg referenziert man keine Aggregate
