@@ -33,4 +33,9 @@
 * Consumer driven contracts stellen ein wirkungsvolles Mittel dar, um die Schnittstellen innerhalb einer Microservice-Architektur zu testen.
 * Hierbei handelt es sich um high level Integration Tests, mit denen die Auswirkungen der Änderungen einer API auf die anderen Microservices innerhalb eines Systems überprüft werden können.
 * Anders als bei klassischen Tests erstellt das Team, welches den abhänigen Microservice entwickelt (B), Tests für den Microservice, von dem der eigenen Service abhängig ist (B).
-* Diese Tests sollten Bestandteil der Continuous delivery pipeline sein.             
+* Diese Tests sollten Bestandteil der Continuous delivery pipeline sein.
+
+![image](https://user-images.githubusercontent.com/44501091/53303507-444c0680-386b-11e9-94fe-f373f0829f2b.png)
+
+**Abbildung: Consumer Driven Contracts**
+             
