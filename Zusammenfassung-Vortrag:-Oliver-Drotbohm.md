@@ -12,6 +12,7 @@
 * Es gibt eine Vielzahl von Ressourcen, die über URIs identifiziert werden. URI steht für Uniform Resource Identifier und identifiziert eine Ressource global eindeutig. Folglich sind URLs praktisch dasselbe wie URIs.
 * Die Ressourcen können über eine feste Menge von Methoden manipuliert werden. Bei HTTP sind das beispielsweise GET für die Abfrage der Ressourcen, PUT für das Ablegen, und DELETE für das löschen einer Ressource.
 * Für eine Ressource kann es unterschiedliche Repräsentationen geben beispielsweise PDF, XML, HTML, JSON.
+* Eine Ressource selbst wird niemals direkt an den Aufrufer übergeben. Es wird lediglich eine Repräsentation der Ressource übertragen. 
 * Das HTTP Protokoll unterstützt Content Negotiation. So kann der der Client festlegen, welche Datenrepräsentation er verarbeiten kann.
 * REST ist zustandslos. Das heißt, dass der Server keinen Kontext über die Interaktion mit dem Aufrufer verwaltet. Daraus folgt ebenfalls, dass der Zustand einer Ressource ausschließlich auf dem Server verwaltet wird.
 * Kommunikation über das HTTP-Protokoll ist Synchron (zyklisch: Request -> Resource). Folglich funktioniert eine REST-API im Grunde auch Synchron (Ausnahme: REST-APIs können auch explizit asynchron implementiert werden).
@@ -28,22 +29,8 @@
 
 ## Der Rest
 
-* In einer Domäne gibt es eine Beziehung zwischen zwei Aggregaten 
-* Beziehung zwischen zwei Aggregaten kann nur bzw. sollte nur eine ID-Beziehung sein (Dies ist wichtig für Property-Änderung) 
-* Über Bounded Context Grenzen hinweg referenziert man keine Aggregate
+https://restfulapi.net/wp-content/uploads/Richardson-Maturity-Model.jpg
 
-* Ressource = sämtliche Informationen. Ressourcen selbst werden niemals übertragen. Es wird immer eine Repräsentation der Ressource übertragen, entweder im JSON Format, XML-Format, HTML, etc. 
-* Als Server bekommen wir nie die Ressource selbst, sondern eine Repräsentation bzw. Beschreibung des Kunden 
-* Eine Ressource ist immer durch eine URI zu erreichen bzw. zu idenzifizieren, jede Ressource hat seine eigene URI (Uniform Resource Identifier)
-* Bei REST sind URI die IDs 
-* URIs sind komplette Blackboxen für den Client 
-* Repräsentationsdesign ist ganz entscheidend: Design der Repräsentation an die Grenzen setzen 
-* Je mehr Domänenwissen man durch Protokollwissen ersetzen kann, desto weniger hat man mit Änderungen zu tun
-
-* Architektonische Einschränkungen führen positive Eigenschaften herbei:
-1. Weiterentwicklungsfähigkeit der Software
-2. Skalierbarkeit
-3. Fehlertoleranz
 
 * Es ist nicht das Ziel Geschäftslogik in den Client zu verschieben. Vielmehr geht es darum, kleine teile der Geschäftslogik aus dem Server ebenfalls clientseitig zu implementieren.
 
@@ -72,9 +59,3 @@
 1) Bei Hypermedia ist das Domänenwissen im Client geringer. 
 2) Bei Hypermedia ist das Wissen über komplexe Protokolle im Client größer.
 3) Bei Hypermedia ist die Kopplung zwischen Client und Server geringer.        
-
-* Man sollte versuchen implizite Konzepte explizit abzubilden (z.B.: im Bezug auf Datenvalidierung).
-
-* REST ist nicht die Abbildung von CRUD-Operationen über HTTP!
-
-
