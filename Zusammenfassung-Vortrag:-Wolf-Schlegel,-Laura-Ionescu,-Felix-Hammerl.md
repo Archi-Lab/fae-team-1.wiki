@@ -4,4 +4,9 @@
 
 ## How big is a Microservice?
 * In einem Microservice sollten nur so viele Features implementiert werden, dass dieser vom zuständigen Team in ca. 2 Wochen neue entwickelt werden kann.
-* 
+* Wenn Microservices zu groß geschnitten werden, dann führt dies dazu, dass ein System bestehend aus kleinen Monolithen implementiert wird. Dies führt in der Regel zu einer hohen Kopplung, was eine verbreitete Schwäche von monolithischen-Systemen ist. Dies mündet vielfältig in einem erhöhten Aufwand für Anpassungen.
+* Microservices sind auch dann zu groß, wenn diese von einem Team nicht mehr unabhängig weiterentwickelt werden können.
+* Zu kleine Microservices führen aber ebenfalls zu Problemen. So steigt der generelle organisatorische Aufwand mit zunehmender Anzahl an Microservices. Desweiteren Steigt der Infrastrukturbedarf und die Netzwerkkommunikation nimmt stark zu.
+* Bei der Aufteilung der Domäne in Microservices sollte folgende Faustregel stets beachtet werden: **Always follow the Domain!** 
+
+##       
