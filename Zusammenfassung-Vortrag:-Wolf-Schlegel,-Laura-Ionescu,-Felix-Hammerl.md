@@ -18,5 +18,7 @@
 **Abbildung: Pull over push**
 
 ## No big bang releases
-* 
+* Ein großer Vorteil von Microservices ist es, dass die Release-Zyklen im Vergleich zu Monolithen erheblich reduziert werden können.
+* Diesen Vorteil gilt es nutzen. So sollten regelmäßig kleinere incrementielle Releases eingespielt werden. Dieser Prozess sollte im besten Fall automatisiert ablaufen.
+* In jedem Fall sollten „Big-Bang“ Releases vermieden werden.
             
