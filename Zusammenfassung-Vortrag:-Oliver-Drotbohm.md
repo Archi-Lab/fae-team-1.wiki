@@ -2,7 +2,7 @@
 
 ---
 
-### Was ist Rest?
+## Was ist Rest?
 * REST = Representational State Transfer (läuft i.d.R. über HTTP)
 * Entwicklung von REST geht aus dem HTTP-Protokoll heraus (REST findet oft Anwendung im Internet)
 * Roy Thomas Fielding: hat am HTTP-Protokoll mitgearbeitet (Deswegen gibt es sehr viele Parallelen und Überschneidungen mit dem HTTP-Protokoll) 
