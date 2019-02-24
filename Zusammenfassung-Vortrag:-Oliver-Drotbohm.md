@@ -36,4 +36,5 @@
 
 ## Die verschiedenen REST-"Level":
 ![richardson-maturity-model](https://user-images.githubusercontent.com/44501091/53298424-2b713000-382e-11e9-8dfc-a1c6503e10f8.jpg)
+
 **Abbildung: Richardson Maturity Model**        
