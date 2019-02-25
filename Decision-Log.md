@@ -12,6 +12,19 @@ Hier werden alle getroffenen Architekurentscheidungen festgehalten. Als zeitlich
 ### Frontend / UI
 * Open Street Map soll in der Zukunft aus Kostengründen verwendet werden
 
+#### Gut strukturierter Monolith oder Zusammenspiel mehrerer Microservices?
+Im aktuellen Projektzustand ist es nicht notwenig eine Entscheidung zu treffen, da in der behandelten Subdomäne momentan nur ein MS existiert. Dieser ist auch als ein strukturierter Monolith darstellbar. Sollte die Subdomäne "wachsen" würde an diesem Punkt erneut entschieden werden, welche Struktur besser geeignet ist.
+
+#### Client - Strategische oder Taktische Architektur Entscheidung?
+Die Clientarchitektur Auswahl ist in jedem Fall eine strategische Entscheidung. Im folgenden wird dies für die verschiedenen Clientarchitekturen erläutert.
+
+* Big UI: Eine UI für alle Teams
+* Little frontends: Einige Teams teilen sich eine UI
+* Decomposed UI/Shared UI: Eine gemeinsame Clienttechnologie
+
+Die Serverarchitektur kann in den jeweiligen Subdomänen einzeln entschieden, deswegen ist hier nur eine taktische Architekturwahl notwenig.
+
+Somit ist davon auszugehen, dass in der Systemlandschaft beide Architekturen (MS-Architektur, gut strukturierter Monolith) enthalten sind. Bei den gut strukturierten Monolithen muss verstärkt berücksichtigt werden, dass die Unabhängigkeit der anderen MS weiterhin gewährleisten ist und somit keine Abhängigkeiten produziert werden.
 ## Fr, 11.01.2019:
 ### Frontend / UI
 * Wir benötigen im Frontend geographische Daten (Karten) und haben hierzu die Google Maps API und Open Street Map evaluiert. 
