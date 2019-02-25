@@ -57,4 +57,4 @@ TODO: AKtivitätsdiagramm
 
 # Feedback
 * Der DDD-Service **Ortung** liegt nicht in unserer Sub-Domäne, sondern in der Sub-Domäne **Ortung-Draußen**
-* Der Mikro-Service **Standortverlauf** muss keine gesonderten Anfragen für die Domäne **Ungewöhnliches Verhalten** bereitstellen, wie z.B.: Welche DVP waren im Zeitraum Z an Position P im gewissen Umkreis U?
+* Der Microservice **Standortverlauf** muss keine gesonderten Anfragen für die Domäne **Ungewöhnliches Verhalten** bereitstellen, wie z.B.: Welche DVP waren im Zeitraum Z an Position P im gewissen Umkreis U?
