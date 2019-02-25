@@ -26,7 +26,7 @@ Nach einem Austausch mit Prof. Dr. Bente, hat sich das Team dazu entschieden, be
 * Umbenennung des Microservices **Route / Ort** in **Ungewöhnlicher Aufenthaltsort**
 * Umbenennung des Services **Überwachung** in **Ungewöhnliche Aufenthaltsorte erkennen**
 
-Dabei wird hier die der Service _ungewöhnliche Aufenthaltsorte erkennen_ (frühere Bezeichnung:  _Notlagenerkennung_) aus Gründen der Anschaulichkeit nicht in einer Modellierten-Version dargestellt. 
+Dabei wird hier die der Service _ungewöhnliche Aufenthaltsorte erkennen_ (frühere Bezeichnung:  _Überwachung_) aus Gründen der Anschaulichkeit nicht in einer Modellierten-Version dargestellt. 
 
 <img width="596" alt="bildschirmfoto 2018-12-21 um 15 03 08" src="https://user-images.githubusercontent.com/44506121/50346120-a9b10d80-0531-11e9-973a-e15bd1fa7465.png">
 
