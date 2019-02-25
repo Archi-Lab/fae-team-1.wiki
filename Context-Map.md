@@ -24,7 +24,7 @@ Nach einem Austausch mit Prof. Dr. Bente, hat sich das Team dazu entschieden, be
 
 * Umbenennung des Microservices **Lokation Historie** in **Standortverlauf**
 * Umbenennung des Microservices **Route / Ort** in **Ungewöhnlicher Aufenthaltsort**
-* Umbenennung des Services **Notlagenerkennung** in **Ungewöhnliche Aufenthaltsorte erkennen**
+* Umbenennung des Services **Überwachung** in **Ungewöhnliche Aufenthaltsorte erkennen**
 
 Dabei wird hier die der Service _ungewöhnliche Aufenthaltsorte erkennen_ (frühere Bezeichnung:  _Notlagenerkennung_) aus Gründen der Anschaulichkeit nicht in einer Modellierten-Version dargestellt. 
 
