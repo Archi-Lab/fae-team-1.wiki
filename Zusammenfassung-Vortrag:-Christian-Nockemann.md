@@ -1,9 +1,3 @@
-### Aufgabe für Fr. 18.01.2019
-
-Extrahieren, was für unsere Anwendung von Belang ist und Fragestellungen beantworten. 
-
----
-
 <img width="1386" alt="bildschirmfoto 2019-01-23 um 14 02 18" src="https://user-images.githubusercontent.com/44506121/51608379-953ca800-1f17-11e9-9c8f-316a4a3ae72e.png">
 
 ---
