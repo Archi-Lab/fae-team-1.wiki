@@ -66,6 +66,9 @@ Services nun als Docker Container deploybar, zur Orchestrierung von HTTP aufrufe
 * Umbenennung des Microservices **Route / Ort** in **Ungewöhnlicher Aufenthaltsort**
 * Umbenennung des Services **Notlagenerkennung** in **Ungewöhnliche Aufenthaltsorte erkennen**
 
+### REST
+Der Microservice **Standortverlauf** muss keine gesonderten Anfragen für die Domäne **Ungewöhnliches Verhalten** bereitstellen, wie z.B.: Welche DVP waren im Zeitraum Z an Position P im gewissen Umkreis U?
+
 ## Fr, 16.11.2018:
 ### Monorepository oder Multirepository? 
 Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monorepository betreiben möchten. Unsere beiden Microservices sind dann in jeweils einem eigenen Verzeichnis beheimatet.
