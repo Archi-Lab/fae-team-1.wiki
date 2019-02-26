@@ -5,7 +5,7 @@
 * Wie der fachlichen Vorgabe vom PO zu entnehmen ist, werden mit Hilfe des **Orts Event** die aktuellen Standortdaten der DVP übermittelt.
 * Das **Orts Event** wird von beiden Microservices innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** abonniert. 
 * Innerhalb des Microservice **Standortverlauf** werden die - durch das **Orts Event** übermittelten - aktuellen Standortdaten der DVP historisiert.  
-* Innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** werden die Standortdaten der DVP durch den den Service **Ungewöhnliche Aufenthaltsorte erkennen** überprüft (siehe: Ungewöhnlicher Aufenthaltsort erkannt).
+* Innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** werden die Standortdaten der DVP durch den Service **Ungewöhnliche Aufenthaltsorte erkennen** überprüft (siehe: Ungewöhnlicher Aufenthaltsort erkannt).
 
 ![image](https://user-images.githubusercontent.com/44501091/49876569-f145e400-fe23-11e8-87b7-472366db5f45.png)
 **Abbildung: Event - Orts Event**
@@ -13,14 +13,14 @@
 ### Event: DVP
 * Das **DVP Event** wird einem Microservice aus der Sub-Domäne **Dementiell veränderte Person** erzeugt. Es handelt sich bei diesem Event also nicht um eins, welches von unseren Microservices veröffentlicht wird.
 * Das **DVP Event** wird von beiden Microservices innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** abonniert.
-* Das **DVP Event** wird erstellt, wenn eine neue dementiell veränderte Person dem System hinzugefügt wird, wenn eine dementiell veränderte Person aus dem System gelöscht wird, oder wenn eine im System verwaltete dementiell veränderte Person bearbeit wird.  
+* Das **DVP Event** wird erstellt, wenn eine neue dementiell veränderte Person dem System hinzugefügt wird, wenn eine dementiell veränderte Person aus dem System gelöscht wird, oder wenn eine im System verwaltete dementiell veränderte Person bearbeitet wird.  
 
 ## Veröffentlichte Events:
 
 ### Event: Ungewöhnlicher Aufenthaltsort erkannt
 * Das **Ungewöhnlicher Aufenthaltsort erkannt Event** wird von dem Service **Ungewöhnliche Aufenthaltsorte erkennen** innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** erzeugt.
 * Der Service **Ungewöhnliche Aufenthaltsorte erkennen** überprüft immer die aktuellen Standortdaten der DVP. Wenn erkannt wird, dass sich die DVP an einer Position befindet, die nicht einem als gewöhnlich hinterlegten Ort bzw. Route entspricht, dann persistiert der Service die Standortdaten aus dem entsprechenden **Orts Event**. 
-* Kommende **Orts Events (Standortdaten)** werden ebenfalls abgeglichen und wenn ein definierbares Zeitfenster (Tolleranz) verstrichen ist und sich die DVP auch nach Ablauf dieses Zeitfensters immer noch in einem nicht als gewöhnlich gespeicherten Ort befindet, dann wird das **Event Ungewöhnlicher Aufenthaltsort erkannt** veröffentlicht.
+* Kommende **Orts Events (Standortdaten)** werden ebenfalls abgeglichen und wenn ein definierbares Zeitfenster (Toleranz) verstrichen ist und sich die DVP auch nach Ablauf dieses Zeitfensters immer noch in einem nicht als gewöhnlich gespeicherten Ort befindet, dann wird das **Event Ungewöhnlicher Aufenthaltsort erkannt** veröffentlicht.
 * Das Event **Ungewöhnlicher Aufenthaltsort erkannt** muss dann innerhalb der Subdomäne **Behebung einer Notlage** behandelt werden. Dieser Subdomäne obliegt es letztendlich zu entscheiden, ob es sich um eine Notlage handelt.    
 
 ![image](https://user-images.githubusercontent.com/44501091/49876486-ccea0780-fe23-11e8-941f-2c35dbaded5a.png)
