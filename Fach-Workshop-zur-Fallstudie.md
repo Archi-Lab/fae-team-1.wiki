@@ -12,9 +12,9 @@
 ## Funktionale Anforderungen der Studierenden der sozialen Arbeit an das System:
 * Entwarnung bei falschem Alarm: Wenn das System eine Notlage erkennt, dann soll die DVP eine Möglichkeit haben, Entwarnung zu geben. Das würde auf der einen Seite die Anzahl von Fehlalarmen mindern und auf der anderen Seite den betroffen das Gefühl geben, nicht die Kontrolle abzugeben. Als technische Konsequenz müsste eine Schnittstelle für die DVP mit dem System geschaffen werden. Hierbei wäre zu berücksichtige, dass diese entsprechend altersgerecht ausgelegt ist, beispielsweise durch eine Hotline.  
 
-* Keine direkte Standortüberwachung:
+* Keine direkte Standortüberwachung: Die Gespräche mit den Studierenden der sozialen Arbeit haben ergeben, dass es im Hinblick auf den Schutz der Persönlichkeitsrechte der DVP erforderlich ist, die direkte Standortüberwachung der DVP zu unterbinden. Als Folge dessen sollte das Feature gestrichen werden, mit dem man zu jedem Zeitpunkt den aktuellen Standort der DVP auf einer Karte anzeigen lassen kann.
 
-* Keine Bewegungsprofile:  
+* Keine Bewegungsprofile: Neben der Unterbindung der direkten Standortüberwachung ist es den Studierenden der sozialen Arbeit wichtig, dass auch keine Bewegungsprofile von den DVPs angefertigt werden. Hierfür war ursprünglich ein eigener Microservice Standortverlauf geplant. Dieser würde die historischen Standortdaten der DVPs persitieren und sollte diverse Funktionen bereitstellen, mit der sich die historischen Standortdaten der DVP auswerten lassen. So war es geplant, dass das System selbständig auswertet, in welchen bereichen es häufig fälschlicherweise Alarm ausgelöst wird. Auf Grundlage dieser Informationen sollte dann der Bereich der gewöhnlichen Aufenthaltsorte systematisch erweitert oder reduziert werden können. Als Konsequenz des Workshops wurde entschiden, dass der Microservice Standortverlauf und die entsprechenden Features nicht weiterentwickelt werden.    
 
 ## Fragen an die AOK:
 * Wie ist das System im Hinblick auf den Schutz personenbezogener Daten zu bewerten?
