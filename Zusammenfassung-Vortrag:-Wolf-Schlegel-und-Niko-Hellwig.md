@@ -72,8 +72,8 @@ Man muss sich die Frage bei der Auswahl der Abhängigkeiten stellen, ob man eine
   * Nachteil: Man kommt später mit den neun Features auf den Markt  
 * Beim Micro Frontend gilt der Gegensatz (Man kommt schnell auf den Markt mit den neuen Features aber hat nicht eine perfekte User Experience) 
 
-## Auswahl treffen, ob man MS mit oder ohne Köpfen machen wollen
-* Für Entscheidung wichtig = Drei Schichten der Architektur Prinzipien 
+## Auswahl treffen, ob man MS mit oder ohne Köpfen haben möchte
+* Für die Entscheidung ist es wichtig, sich auf das Interesse des Unternehmens zu beziehen 
 --> Man muss sich die Frage stellen, was für das Unternehmen wichtig ist und nicht für einen selbst (z.B. man möchte das Ganze in Java machen, weil man es Klasse findet und Unternehmen möchte es in Javascript haben) 
 
 ## APIs über Backends for frontends (BFFs)
