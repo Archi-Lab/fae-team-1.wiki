@@ -10,13 +10,11 @@
 * Netzabdeckung: Die studierenden der sozialen Arbeit haben Bedenken geäußert, dass die teils mangelnde Netzabdeckung problematisch beim produktiven Einsatz des Systems sein könnte. Aus unserer Sicht ist auch das mancherorts teils ungenaue GPS-Signale im Hinblick auf die draußen Ortung problematisch.
 
 ## Funktionale Anforderungen der Studierenden der sozialen Arbeit an das System:
-* Entwarnung bei falschem Alarm: 
+* Entwarnung bei falschem Alarm: Wenn das System eine Notlage erkennt, dann soll die DVP eine Möglichkeit haben, Entwarnung zu geben. Das würde auf der einen Seite die Anzahl von Fehlalarmen mindern und auf der anderen Seite den betroffen das Gefühl geben, nicht die Kontrolle abzugeben. Als technische Konsequenz müsste eine Schnittstelle für die DVP mit dem System geschaffen werden. Hierbei wäre zu berücksichtige, dass diese entsprechend altersgerecht ausgelegt ist, beispielsweise durch eine Hotline.  
 
 * Keine direkte Standortüberwachung:
 
 * Keine Bewegungsprofile:  
-
-
 
 ## Fragen an die AOK:
 * Wie ist das System im Hinblick auf den Schutz personenbezogener Daten zu bewerten?
