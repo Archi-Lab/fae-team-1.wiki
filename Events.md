@@ -19,8 +19,8 @@
 
 ### Event: Ungewöhnlicher Aufenthaltsort erkannt
 * Das **Ungewöhnlicher Aufenthaltsort erkannt Event** wird von dem Service **Ungewöhnliche Aufenthaltsorte erkennen** innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** erzeugt.
-* Der Service **Ungewöhnliche Aufenthaltsorte erkennen** überprüft immer die aktuellen Standortdaten der DVP. Wenn erkannt wird, dass sich die DVP an einer Position befindet, die nicht einem als gewöhnlich hinterlegten Ort bzw. Route entspricht, dann persistiert der Service, die Standortdaten aus dem entsprechenden **Orts Event**. 
-* Kommende **Orts Events (Standortdaten)** werden ebenfalls abgeglichen und wenn ein definierbares Zeitfenster (Tolleranz) verstrichen ist und sich die DVP auch nach Ablauf dieses Zeitfensters immer noch in einem nicht als gewöhnlich gespeicherten Ort befindet, dann wird das Event Ungewöhnlicher Aufenthaltsort erkannt veröffentlicht.
+* Der Service **Ungewöhnliche Aufenthaltsorte erkennen** überprüft immer die aktuellen Standortdaten der DVP. Wenn erkannt wird, dass sich die DVP an einer Position befindet, die nicht einem als gewöhnlich hinterlegten Ort bzw. Route entspricht, dann persistiert der Service die Standortdaten aus dem entsprechenden **Orts Event**. 
+* Kommende **Orts Events (Standortdaten)** werden ebenfalls abgeglichen und wenn ein definierbares Zeitfenster (Tolleranz) verstrichen ist und sich die DVP auch nach Ablauf dieses Zeitfensters immer noch in einem nicht als gewöhnlich gespeicherten Ort befindet, dann wird das **Event Ungewöhnlicher Aufenthaltsort erkannt** veröffentlicht.
 * Das Event **Ungewöhnlicher Aufenthaltsort erkannt** muss dann innerhalb der Subdomäne **Behebung einer Notlage** behandelt werden. Dieser Subdomäne obliegt es letztendlich zu entscheiden, ob es sich um eine Notlage handelt.    
 
 ![image](https://user-images.githubusercontent.com/44501091/49876486-ccea0780-fe23-11e8-941f-2c35dbaded5a.png)
