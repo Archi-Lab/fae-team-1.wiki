@@ -46,9 +46,8 @@ Bei der Softwareentwicklung findet eine Aufteilung in MUST, SHOULD und CAN statt
   * Terminalgateway (Interne Kommunikation zwischen Servern)
   * UI-Gateway
   * Mobile/API-Gateway
-* Oberflächen der Clients werden dynamisch im Gateway aus den verschiedenen Microservices zusammengesetzt. 
+* Oberflächen der Clients werden dynamisch im Gateway aus den verschiedenen Microservices zusammengesetzt 
 
-![bild2](https://user-images.githubusercontent.com/44501091/49283200-6e22a680-f491-11e8-8ffc-198a98727df0.png)
 
 
 ## Sonstiges 
