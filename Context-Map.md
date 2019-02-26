@@ -6,7 +6,7 @@ Aus der bestehenden Context Map wurde für die Implementierung ein Domain Model 
 
 ![domain model](https://user-images.githubusercontent.com/44501091/52230944-ef931c80-28b8-11e9-967f-55bdeab3b265.png)
 
-**Abbildung: Domain Model v1**
+**Abbildung: Domain Model v6**
 
 # Version 5
 
