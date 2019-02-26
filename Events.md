@@ -15,7 +15,7 @@
 * Das **DVP Event** wird von beiden Microservices innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** abonniert.
 * Das DVP Event wird erstellt, wenn eine neue dementiell veränderte Person dem System hinzugefügt wird, wenn eine dementiell veränderte Person aus dem System gelöscht wird, oder wenn eine im System verwaltete dementiell veränderte Person bearbeit wird.  
 
-## Events die von Microservices unserer Subdomänen erstellt werden:
+## Veröffentlichte Events:
 
 ### Event: Ungewöhnlicher Aufenthaltsort erkannt
 * Das **Ungewöhnlicher Aufenthaltsort erkannt Event** wird von dem Service **Ungewöhnliche Aufenthaltsorte erkennen** innerhalb des Microservice **Ungewöhnlicher Aufenthaltsort** erzeugt.
