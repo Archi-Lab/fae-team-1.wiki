@@ -14,7 +14,7 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 | Bezugsperson (BP)  | Eine Bezugsperson kann ein Angehöriger oder eine Pflegekraft sein. Fachlich darf nur die Bezugsperson von der DVP Daten (z.B. Orte, Routen) anlegen, bearbeiten und löschen  |
 | Angehörige  | Personen die einem demenziell Veränderten nahestehen. In den meisten Fällen nahe Verwandte  |
 | Pflegekraft  | Person, die mit der Pflege von pflegebedürftigen Personen vertraut ist  |
-| Whitelist  | Es werden Orte, Routen und Lokationen als ungefährlich definiert  |
+| Whitelist  | Es werden Orte, Routen und Lokationen als ungefährlich definiert. Es werden Bereiche definiert, die als ungewöhnlich zu betrachten sind |
 | Ort  | Ein Ort stellt einen Bereich dar, dieser sich aus mindestens drei Punkten zusammensetzt  |
 | Ungewöhnlicher Aufenthaltsort | Wenn sich die DVP nicht mehr in dem definierten Bereich befindet, dann befindet diese sich an einen ungewöhnlichen Aufenthaltsort  |
 | Route  | Bei einer Route handelt es sich um eine Aneinanderreihung von Wegpunkten, die aus mindestens zwei Lokationen besteht  |
