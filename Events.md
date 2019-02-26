@@ -10,13 +10,10 @@
 ![image](https://user-images.githubusercontent.com/44501091/49876569-f145e400-fe23-11e8-87b7-472366db5f45.png)
 **Abbildung: Event - Orts Event**
 
-### Weitere benötigt Events
-Da die gesamte subdomänen übergreifende Kommunikation mit Hilfe von Events abgebildet werden soll, werden eine Vielzahl von weiteren Events aus der Sphäre von anderen Subdomänen benötigt.   
-* Event: DVP angelegt
-* Event: DVP bearbeitet (deckt auch die Zuordnung von Bezugspersonen ab)
-
-**!Ergänzen!**
-
+### Event: DVP
+* Das **DVP Event** wird einem Microservice aus der Sub-Domäne Dementiell veränderte Person erzeugt. Es handelt sich bei diesem Event also nicht um eins, welches von unseren Microservices veröffentlicht wird.
+* Das **DVP** wird von beiden Microservices innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** abonniert.
+* Das Event DVP wird erstellt, wenn eine neue dementiell veränderte Person dem System hinzugefügt wird, wenn eine dementiell veränderte Person aus dem System gelöscht wird, oder wenn eine im System verwaltete dementiell veränderte Person bearbeit wird.  
 
 ## Events die von Microservices unserer Subdomänen erstellt werden:
 
