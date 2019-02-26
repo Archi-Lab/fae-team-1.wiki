@@ -25,7 +25,7 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 ### Service
 | Begriff  | Erklärung |
 | ------------- | ------------- |
-| Ungewöhnlichen Aufenthaltsort erkennen  | Sobald sich die DVP nicht mehr in dem definierten Bereich befindet, wird dies als ein ungewöhnlicher Aufenthaltsort erkannt |
+| Ungewöhnliche Aufenthaltsorte erkennen  | Sobald sich die DVP nicht mehr in dem definierten Bereich befindet, wird dies als ein ungewöhnlicher Aufenthaltsort erkannt |
 
 ### Begriffe aus dem DDD
 | Begriff  | Erklärung |
