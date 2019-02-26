@@ -5,8 +5,6 @@ Im Kontext des Domain Driven Design (DDD) ist es wichtig, eine gemeinsame bzw. u
 Wir haben uns dazu entschieden, eine übergreifende Ubiquitous Language für alle relevanten Elemente unserer Sub-Domäne zu erstellen und nicht wie häufig propagiert, eine eigene Ubiquitous Language für jeden Bounded Context.
 Dies begründen wir dadurch, dass die Modelle der beiden Bounded Contexts inhaltlich sehr nah bei einander liegen und die gleichen Fachobjekte verwenden.
 
-Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der Sphäre des Domain Driven Design und aus dem technischen Kontext in die Ubiquitous Language aufnehmen, da diese bei einigen Stakeholdern ggf. zu Verständnisproblemen führen können.      
-
 ### Fachliche Begriffe
 | Begriff  | Erklärung |
 | ------------- | ------------- |
@@ -21,28 +19,6 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 | Lokation  | Die Lokation kann als GPS Koordinate aufgefasst werden, die sich aus Längen-, Breiten- und Höhengrad zusammensetzt und die Position der DVP erfasst   |
 | Zeitpunkt  | Legt fest, wann eine DVP an einer Lokation war |
 | Historische Lokation  | Hierbei wird die erste ungewöhnliche Location der DVP für einen gewissen Zeitpunkt abgespeichert  |
-
-### Begriffe aus dem DDD
-| Begriff  | Erklärung |
-| ------------- | ------------- |
-| Domäne | bbb |
-| Sub-Domäne | bbb |
-| Ubiquitous Language | bbb |
-| Domain Model | bbb |
-| Bounded Context (BC) | bbb |
-| Domain Model | bbb |
-| Strategic Map | bbb |
-
-
-### Technisch geprägte Begriffe
-| Begriff  | Erklärung |
-| ------------- | ------------- |
-| Event  | asynchrone Nachricht die für die Kommunikation zwischen den Microservices verwendet wird |
-| Self Contained System (SCS) | bbb |
-
-
-
-
 
 ----
 ### Weblink
