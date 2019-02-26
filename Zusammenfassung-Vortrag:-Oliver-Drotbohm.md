@@ -39,6 +39,8 @@
 
 **Abbildung: Richardson Maturity Model**        
 
----
+## Quellen
+Abbildung - Richardson Maturity Model: https://restfulapi.net/richardson-maturity-model/
 
-Quelle: Abbildung - Richardson Maturity Model: https://restfulapi.net/richardson-maturity-model/
+https://speakerdeck.com/olivergierke/rest-beyond-the-obvious-api-design-for-ever-evolving-systems
+https://speakerdeck.com/olivergierke/ddd-and-rest-domain-driven-apis-for-the-web-5 https://speakerdeck.com/olivergierke/refactoring-to-a-system-of-systems https://speakerdeck.com/olivergierke/fundamental-domain-driven-design-for-microservices-2
