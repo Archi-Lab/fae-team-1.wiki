@@ -7,6 +7,8 @@
 
 * Schutz vor Diskriminierung:  
 
+* Netzabdeckung:
+
 ## Funktionale Anforderungen der Studierenden der sozialen Arbeit an das System:
 * Entwarnung bei falschem Alarm: 
 
@@ -16,3 +18,5 @@
 
 ## Fragen an die AOK:
 * Wie ist das System im Hinblick auf den Schutz personenbezogener Daten zu bewerten?
+
+* Zeitfenster
