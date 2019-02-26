@@ -10,7 +10,7 @@
     8. [UI Konzept](https://github.com/Archi-Lab/fae-team-1/wiki/UI-Konzept)
     9. [Integration von Microservices](https://github.com/Archi-Lab/fae-team-1/wiki/Integration-von-Microservices)
     10. [Features](https://github.com/Archi-Lab/fae-team-1/wiki/Features)
-4. [Gastvorträge & Workshop](https://github.com/Archi-Lab/fae-team-1/wiki/Gastvorträge)  
+4. [Gastvorträge](https://github.com/Archi-Lab/fae-team-1/wiki/Gastvorträge)  
     1. [Oliver Drotbohm](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Oliver-Drotbohm)
     2. [Ansgar Brauner](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Ansgar-Brauner)
     3. [Axel Burghof](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Axel-Burghof)
