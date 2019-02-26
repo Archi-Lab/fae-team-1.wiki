@@ -23,8 +23,7 @@ Desweiteren müssen Anforderungen im Bezug auf die Sicherheit evaluiert werden, 
 Darüber hinaus muss auch evaluiert werden, wie mit Fällen umzugehen ist, bei denen eine DVP einen juristischen Vormund hat. Hier vorrau sichtlich eine Einverständniserklärungen vom Vormund notwendig.
 
 * Wie ist die Frage nach der juristischen Haftung zu bewerten?
-     
+Hier steht die Frage im Vordergrund, ob es durch den Einsatz den Systems zur materiellen oder immateriellen Schäden kommen kann? Wenn dies der Fall ist, dann muss geklärt werden, wer in solchen Fällen haftet. Aus Sicht der Studierenden der sozialen Arbeit war an dieser Stelle die Frage entscheidend, ob für Sie ggf. ein Haftungsrisiko besteht?       
 
-* Zeitfenster:
-
-* Heat-Map
+* Wie groß soll das Zeitfenster sein, bis das System ein ungewöhnlichen Aufenthaltsort erkennt?
+Im Microservice 
