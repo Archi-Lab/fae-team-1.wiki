@@ -22,6 +22,11 @@ Darüber hinaus haben wir ebenfalls festgelegt, dass wir auch Begriffe aus der S
 | Zeitpunkt  | Legt fest, wann eine DVP an einer Lokation war |
 | Historische Lokation  | Hierbei wird die erste ungewöhnliche Location der DVP für einen gewissen Zeitpunkt abgespeichert  |
 
+### Service
+| Begriff  | Erklärung |
+| ------------- | ------------- |
+| Ungewöhnlichen Aufenthaltsort erkennen  | Sobald sich die DVP nicht mehr in dem definierten Bereich befindet, wird dies als ein ungewöhnlicher Aufenthaltsort erkannt |
+
 ### Begriffe aus dem DDD
 | Begriff  | Erklärung |
 | ------------- | ------------- |
