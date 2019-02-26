@@ -1,3 +1,8 @@
+<img width="1098" alt="bildschirmfoto 2019-02-26 um 18 43 37" src="https://user-images.githubusercontent.com/44506121/53434286-89507400-39f6-11e9-8c3c-be0e3c7fa3ae.png">
+
+---
+
+
 ## Resilience
 
 Software wird stets verändert. Dadurch entstehen unweigerlich Fehler. Auch sonst können beim Betrieb Fehler auftreten, durch Ausfälle o.ä.
@@ -83,3 +88,6 @@ Man muss das Disaster möglichst schnell mitbekommen. Dann können entsprechende
   * Zeit bis in Produktion möglichst gering
 * Escalate
   * Wer muss wann worüber informiert werden. Vorher festlegen.
+
+## Quelle 
+https://www.archi-lab.io/x/8gJa
