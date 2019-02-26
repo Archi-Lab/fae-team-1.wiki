@@ -6,12 +6,12 @@
 * In einem Microservice sollten nur so viele Features implementiert werden, dass dieser vom zuständigen Team in ca. 2 Wochen neue entwickelt werden kann.
 * Wenn Microservices zu groß geschnitten werden, dann führt dies dazu, dass ein System bestehend aus kleinen Monolithen implementiert wird. Dies führt in der Regel zu einer hohen Kopplung, was eine verbreitete Schwäche von monolithischen-Systemen ist. Dies mündet vielfältig in einem erhöhten Aufwand für Anpassungen.
 * Microservices sind auch dann zu groß, wenn diese von einem Team nicht mehr unabhängig weiterentwickelt werden können.
-* Zu kleine Microservices führen aber ebenfalls zu Problemen. So steigt der generelle organisatorische Aufwand mit zunehmender Anzahl an Microservices. Desweiteren Steigt der Infrastrukturbedarf und die Netzwerkkommunikation nimmt stark zu.
+* Zu kleine Microservices führen aber ebenfalls zu Problemen. So steigt der generelle organisatorische Aufwand mit zunehmender Anzahl an Microservices. Des Weiteren steigt der Infrastrukturbedarf und die Netzwerkkommunikation nimmt stark zu.
 * Bei der Aufteilung der Domäne in Microservices sollte folgende Faustregel stets beachtet werden: **Always follow the Domain!** 
 
 ## Pull over push
 * Die Kommunikation zwischen zwei Microservices kann Push oder Pull basierend realisiert werden. Von der Wahl des Kommunikationsparadigmas hängt ab, in welcher Richtung die Abhängigkeiten verlaufen.
-* Pull sollte bevorzugt verwendet werden, da ein System das nach diesem Kommunikationsparadigma realisiert ist, besser mit dem Ausfall eines Microservices umgehen kann. Für Microservice B ist es einfach festzustellen, welches Event als letztes konsumiert wurde. Bei der Umsetzung eines Push Kommunikationsparadigmas müsste sich Microservice A im Falle eines Ausfalls von Microservice B merken, welches Event B als letztes erfolgreich konsumiert hat. Dies ist im Vergleich deutlich komplexer.
+* Pull sollte bevorzugt verwendet werden, da ein System, das nach diesem Kommunikationsparadigma realisiert ist, besser mit dem Ausfall eines Microservices umgehen kann. Für Microservice B ist es einfach festzustellen, welches Event als letztes konsumiert wurde. Bei der Umsetzung eines Push Kommunikationsparadigmas müsste sich Microservice A im Falle eines Ausfalls von Microservice B merken, welches Event B als letztes erfolgreich konsumiert hat. Dies ist im Vergleich deutlich komplexer.
 
 ![image](https://user-images.githubusercontent.com/44501091/53303042-01d3fb00-3866-11e9-8d5c-ed3527bf2f1a.png)
 
@@ -25,8 +25,8 @@
 ## Choreography over Orchestration
 * Choreographieren stellt den "natürlichen" Weg dar, Microservices zu steuern. 
 * Das Choreographieren von Microservices hat den Vorteil, dass hierdurch die einzelnen Microservices unabhängig und lose gekoppelt sind.
-* Darüber hinaus ist das Verfahren besonder gut für asynchrone Kommunikationsverfahren wie Eventing geeignet.
-* Nachteilig ist jedoch, dass bei solchen Systemen Testing und Debbuging aufwändig ist.
+* Darüber hinaus ist das Verfahren besonders gut für asynchrone Kommunikationsverfahren wie Eventing geeignet.
+* Nachteilig ist jedoch, dass bei solchen Systemen Testing und Debugging aufwändig ist.
 * Im Gegensatz zur Orchestrierung gibt es keine zentrale Einheit, welche das Microservice-System steuert (SOA).
 
 ## Consumer driven contracts
