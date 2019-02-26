@@ -1,4 +1,4 @@
-## Events die von Microservices anderer Subdomänen benötigt werden:
+## Events die von Microservices anderer Subdomänen abonniert werden:
 
 ### Event: Orts Event
 * Das **Orts Event** wird von dem Service **Ortung** innerhalb des gemockten Microservices **Draußen-Ortung** erzeugt. Es handelt sich bei diesem Event also nicht um eins, welches von unseren Microservices veröffentlicht wird.
