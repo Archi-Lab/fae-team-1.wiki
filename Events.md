@@ -12,8 +12,8 @@
 
 ### Event: DVP
 * Das **DVP Event** wird einem Microservice aus der Sub-Domäne Dementiell veränderte Person erzeugt. Es handelt sich bei diesem Event also nicht um eins, welches von unseren Microservices veröffentlicht wird.
-* Das **DVP** wird von beiden Microservices innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** abonniert.
-* Das Event DVP wird erstellt, wenn eine neue dementiell veränderte Person dem System hinzugefügt wird, wenn eine dementiell veränderte Person aus dem System gelöscht wird, oder wenn eine im System verwaltete dementiell veränderte Person bearbeit wird.  
+* Das **DVP Event** wird von beiden Microservices innerhalb der Sub-Domäne **Ungewöhnliche Route draußen** abonniert.
+* Das DVP Event wird erstellt, wenn eine neue dementiell veränderte Person dem System hinzugefügt wird, wenn eine dementiell veränderte Person aus dem System gelöscht wird, oder wenn eine im System verwaltete dementiell veränderte Person bearbeit wird.  
 
 ## Events die von Microservices unserer Subdomänen erstellt werden:
 
