@@ -18,6 +18,12 @@
 
 ## Fragen an die AOK:
 * Wie ist das System im Hinblick auf den Schutz personenbezogener Daten zu bewerten?
+Im Falle des Echtbetriebs würden besonders sensibele personenbezogene Daten durch das System gespeichert und verarbeitet werden. Hier müssen im Vorfeld auf jeden Fall entsprechende Einverständniserklärungen eingeholt werden. Es stellt sich aber die Frage, ob diese Maßnahme weitreichend genug ist? 
+Desweiteren müssen Anforderungen im Bezug auf die Sicherheit evaluiert werden, durch dessen Umsetzung der Schutz der personenbezogenen Daten gewährleistet werden kann. Diese technischen Maßnahmen müssen im Betrieb jedoch auch durch operative Maßnahmen ergänzt werden.
+Darüber hinaus muss auch evaluiert werden, wie mit Fällen umzugehen ist, bei denen eine DVP einen juristischen Vormund hat. Hier vorrau sichtlich eine Einverständniserklärungen vom Vormund notwendig.
+
+* Wie ist die Frage nach der juristischen Haftung zu bewerten?
+     
 
 * Zeitfenster:
 
