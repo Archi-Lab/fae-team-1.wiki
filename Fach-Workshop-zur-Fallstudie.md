@@ -18,7 +18,7 @@ Die studierenden der sozialen Arbeit haben Bedenken geäußert, dass die teils m
 ## Funktionale Anforderungen der Studierenden der sozialen Arbeit an das System:
 
 ### Entwarnung bei falschem Alarm: 
-Wenn das System eine Notlage erkennt, dann soll die DVP eine Möglichkeit haben, Entwarnung zu geben. Das würde auf der einen Seite die Anzahl von Fehlalarmen mindern und auf der anderen Seite den betroffen das Gefühl geben, nicht die Kontrolle abzugeben.
+Wenn das System eine Notlage erkennt, dann soll die DVP eine Möglichkeit haben, Entwarnung zu geben. Das würde auf der einen Seite die Anzahl von Fehlalarmen mindern und auf der anderen Seite den Betroffen das Gefühl geben, nicht die Kontrolle abzugeben.
 
 Als technische Konsequenz müsste eine Schnittstelle für die DVP mit dem System geschaffen werden. Hierbei wäre zu berücksichtige, dass diese entsprechend altersgerecht ausgelegt ist, beispielsweise durch eine Hotline.  
 
@@ -26,18 +26,18 @@ Als technische Konsequenz müsste eine Schnittstelle für die DVP mit dem System
 Die Gespräche mit den Studierenden der sozialen Arbeit haben ergeben, dass es im Hinblick auf den Schutz der Persönlichkeitsrechte der DVP erforderlich ist, die direkte Standortüberwachung der DVP zu unterbinden. Als Folge dessen sollte das Feature gestrichen werden, mit dem man zu jedem Zeitpunkt den aktuellen Standort der DVP auf einer Karte anzeigen lassen kann.
 
 ### Keine Bewegungsprofile: 
-Neben der Unterbindung der direkten Standortüberwachung ist es den Studierenden der sozialen Arbeit wichtig, dass auch keine Bewegungsprofile von den DVPs angefertigt werden. Hierfür war ursprünglich ein eigener Microservice Standortverlauf geplant. Dieser würde die historischen Standortdaten der DVPs persitieren und sollte diverse Funktionen bereitstellen, mit der sich die historischen Standortdaten der DVP auswerten lassen. 
+Neben der Unterbindung der direkten Standortüberwachung ist es den Studierenden der sozialen Arbeit wichtig, dass auch keine Bewegungsprofile von den DVPs angefertigt werden. Hierfür war ursprünglich ein eigener Microservice Standortverlauf geplant. Dieser würde die historischen Standortdaten der DVPs persistieren und sollte diverse Funktionen bereitstellen, mit der sich die historischen Standortdaten der DVP auswerten lassen. 
 
-So war es geplant, dass das System selbständig auswertet, in welchen bereichen es häufig fälschlicherweise Alarm ausgelöst wird. Auf Grundlage dieser Informationen sollte dann der Bereich der gewöhnlichen Aufenthaltsorte systematisch erweitert oder reduziert werden können. Als Konsequenz des Workshops wurde entschiden, dass der Microservice Standortverlauf und die entsprechenden Features nicht weiterentwickelt werden.    
+So war es geplant, dass das System selbständig auswertet, in welchen Bereichen es häufig fälschlicherweise Alarm ausgelöst wird. Auf Grundlage dieser Informationen sollte dann der Bereich der gewöhnlichen Aufenthaltsorte systematisch erweitert oder reduziert werden können. Als Konsequenz des Workshops wurde entschieden, dass der Microservice Standortverlauf und die entsprechenden Features nicht weiterentwickelt werden.    
 
 ## Fragen an die AOK:
 
 ### Wie ist das System im Hinblick auf den Schutz personenbezogener Daten zu bewerten?
-Im Falle des Echtbetriebs würden besonders sensibele personenbezogene Daten durch das System gespeichert und verarbeitet werden. Hier müssen im Vorfeld auf jeden Fall entsprechende Einverständniserklärungen eingeholt werden. Es stellt sich aber die Frage, ob diese Maßnahme weitreichend genug ist?
+Im Falle des Echtbetriebs würden besonders sensible personenbezogene Daten durch das System gespeichert und verarbeitet werden. Hier müssen im Vorfeld auf jeden Fall entsprechende Einverständniserklärungen eingeholt werden. Es stellt sich aber die Frage, ob diese Maßnahme weitreichend genug ist?
  
-Desweiteren müssen Anforderungen im Bezug auf die Sicherheit evaluiert werden, durch dessen Umsetzung der Schutz der personenbezogenen Daten gewährleistet werden kann. Diese technischen Maßnahmen müssen im Betrieb jedoch auch durch operative Maßnahmen ergänzt werden.
+Des Weiteren müssen Anforderungen in Bezug auf die Sicherheit evaluiert werden, durch dessen Umsetzung der Schutz der personenbezogenen Daten gewährleistet werden kann. Diese technischen Maßnahmen müssen im Betrieb jedoch auch durch operative Maßnahmen ergänzt werden.
 
-Darüber hinaus muss auch evaluiert werden, wie mit Fällen umzugehen ist, bei denen eine DVP einen juristischen Vormund hat. Hier vorrau sichtlich eine Einverständniserklärungen vom Vormund notwendig.
+Darüber hinaus muss auch evaluiert werden, wie mit Fällen umzugehen ist, bei denen eine DVP einen juristischen Vormund hat. Hier voraussichtlich eine Einverständniserklärung vom Vormund notwendig.
 
 ### Wie ist die Frage nach der juristischen Haftung zu bewerten?
 Hier steht die Frage im Vordergrund, ob es durch den Einsatz den Systems zur materiellen oder immateriellen Schäden kommen kann? Wenn dies der Fall ist, dann muss geklärt werden, wer in solchen Fällen haftet. Aus Sicht der Studierenden der sozialen Arbeit war an dieser Stelle die Frage entscheidend, ob für Sie ggf. ein Haftungsrisiko besteht?       
