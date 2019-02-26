@@ -3,20 +3,24 @@
 
 * Kosten-Nutzen-Verhältnis: Für eine Entscheidung über den kommerziellen Einsatz eines solchen Systems in einer Pflegeeinrichtung wäre für die Studierenden der sozialen Arbeit das Kosten-Nutzen-Verhältnis von zentraler Bedeutung.
 
-* Die DVP sollte in ihrer persönlichen Freiheit nicht zu sehr eingeschränkt werden: Trotz der Verwendung des Systems soll das Grundrecht der DVP auf informationelle Selbstbestimmung nicht eingeschränkt.
+* Die DVP sollte in ihrer persönlichen Freiheit nicht zu sehr eingeschränkt werden: Trotz der Verwendung des Systems soll das Grundrecht der DVP auf informationelle Selbstbestimmung nicht eingeschränkt werden.
 
-* Schutz vor Diskriminierung:  
+* Schutz vor Diskriminierung: Für die studierenden der sozialen Arbeit ist es wichtig, dass man den Personen nicht ansehen kann, dass diese demenziell verändert sind. Die Verwendung eines GPS-Senders innerhalb der Schuhsohle ist unauffällig und würde der Anforderung daher gerecht werden.   
 
-* Netzabdeckung:
+* Netzabdeckung: Die studierenden der sozialen Arbeit haben Bedenken geäußert, dass die teils mangelnde Netzabdeckung problematisch beim produktiven Einsatz des Systems sein könnte. Aus unserer Sicht ist auch das mancherorts teils ungenaue GPS-Signale im Hinblick auf die draußen Ortung problematisch.
 
 ## Funktionale Anforderungen der Studierenden der sozialen Arbeit an das System:
 * Entwarnung bei falschem Alarm: 
 
-* Keine direkte Standortüberwachung:  
+* Keine direkte Standortüberwachung:
+
+* Keine Bewegungsprofile:  
 
 
 
 ## Fragen an die AOK:
 * Wie ist das System im Hinblick auf den Schutz personenbezogener Daten zu bewerten?
 
-* Zeitfenster
+* Zeitfenster:
+
+* Heat-Map
