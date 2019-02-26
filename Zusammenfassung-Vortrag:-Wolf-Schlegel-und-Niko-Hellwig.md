@@ -17,6 +17,9 @@
 * Das UI geht über alle Services hinweg
   * Es gibt eine UI für alle Services (UI wird von einem Team gebaut)
 
+#### Big UI monolith
+* Alle Microservices teilen sich eine UI
+
 <img width="350" alt="headless ms" src="https://user-images.githubusercontent.com/44506121/51122713-bcf68680-181a-11e9-8171-e4b057a5ebaf.png">
 
 #### Little frontends 
@@ -114,7 +117,6 @@ Bei MS spielen autonome Teams eine wichtige Rolle --> können unabhängig vonein
 
 ## Quelle 
 https://www.archi-lab.io/x/NQJa
-
 
 
 
