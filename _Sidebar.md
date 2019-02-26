@@ -20,4 +20,4 @@
     7. [Marion Bruns & Komal Ahluwalia](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Marion-Bruns-&-Komal-Ahluwalia)
     8. [Christian Fröhlingsdorf](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Fröhlingsdorf)
    9. [Wolf Schlegel, Laura Ionescu, Felix Hammerl](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Wolf-Schlegel,-Laura-Ionescu,-Felix-Hammerl)
-5. [Workshop & Fragen an die AOK](https://github.com/Archi-Lab/fae-team-1/wiki/Fach-Workshop-zur-Fallstudie)
+5. [Workshop & Fragen an die AOK](https://github.com/Archi-Lab/fae-team-1/wiki/Workshop-&-Fragen-an-die-AOK)
