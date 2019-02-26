@@ -15,7 +15,7 @@ Die Bildung der Subdomänen findet in kleinen Teams statt. Jede Entscheidung wir
 ## Design Goals
 * Die Design goals umfassen die Dezentralisierung und die vertikalen Grenzen als Grundprinzipien
 
-# Architektur-Prinzipien
+## Architektur-Prinzipien
 * Es gibt Architektur-Prinzipien, die kaum zur Diskussion zugelassen sind. 
 ### Autonomy 
 * Teams sollen autonom unterwegs sein, jedoch bedeutetet Autonomie nicht gleich Anarchie. Teams sollen Dinge tun ohne beeinflusst zu werden, jedoch können Teams auch nicht das Tun was Sie wollen. 
