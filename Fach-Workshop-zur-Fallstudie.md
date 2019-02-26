@@ -25,5 +25,5 @@ Darüber hinaus muss auch evaluiert werden, wie mit Fällen umzugehen ist, bei d
 * Wie ist die Frage nach der juristischen Haftung zu bewerten?
 Hier steht die Frage im Vordergrund, ob es durch den Einsatz den Systems zur materiellen oder immateriellen Schäden kommen kann? Wenn dies der Fall ist, dann muss geklärt werden, wer in solchen Fällen haftet. Aus Sicht der Studierenden der sozialen Arbeit war an dieser Stelle die Frage entscheidend, ob für Sie ggf. ein Haftungsrisiko besteht?       
 
-* Wie groß soll das Zeitfenster sein, bis das System ein ungewöhnlichen Aufenthaltsort erkennt?
-Im Microservice 
+* Wie groß soll das Zeitfenster sein, bis das System einen ungewöhnlichen Aufenthaltsort erkennt?
+Der Microservice Ungewöhnlicher Aufenthaltsort erstellt ein entsprechendes Event, wenn die DVP einen als gewöhnlich hinterlegten Ort bzw. Route verlässt. Bevor das Event erstellt wird, gibt es jedoch eine gewisse Toleranz. Innerhalb dieses Zeitfensters kann die DVP wieder einen als gewöhnlich hinterlegten Ort betreten, ohne dass das Event veröffentlicht wird. Wenn sich die DVP nach Ablauf dieses Zeitfensters immer noch in einem nicht als gewöhnlich gespeicherten Ort befindet, dann wird das Event veröffentlicht. Vor diesem Hintergrund stellt sich die Frage, wie groß dieses Zeitfenster sein soll?    
