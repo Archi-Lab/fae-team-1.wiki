@@ -30,7 +30,7 @@ Ausgehend von dieser Bewertungsgrundlage hat sich das Team dazu entschieden, von
 
 ---
 
-##Quellen 
+## Quellen 
 Abbildung - Integration von Microservices auf unterschiedlichen Ebenen: Eberhard Wolff, Microservices: Grundlagen flexibler Softwarearchitekturen, 2. Auflage, D Punkt Verlag, Heidelberg, 2018 
 
 Inhalt vergleichend: Eberhard Wolff, Microservices: Grundlagen flexibler Softwarearchitekturen, 2. Auflage, D Punkt Verlag, Heidelberg, 2018
