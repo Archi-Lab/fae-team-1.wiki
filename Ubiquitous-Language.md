@@ -20,6 +20,4 @@ Dies begründen wir dadurch, dass die Modelle der beiden Bounded Contexts inhalt
 | Zeitpunkt  | Legt fest, wann eine DVP an einer Lokation war |
 | Historische Lokation  | Hierbei wird die erste ungewöhnliche Location der DVP für einen gewissen Zeitpunkt abgespeichert  |
 
-----
-### Weblink
-https://martinfowler.com/bliki/UbiquitousLanguage.html (aufgerufen am 31.10.2018).
+
