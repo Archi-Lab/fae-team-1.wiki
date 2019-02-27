@@ -205,7 +205,3 @@ Ist es zu diesem Zeitpunkt bereits sinnvoll Services zu definieren?
 * Antwort: Wir Sprechen noch nicht von Services, sondern einfach nur von Überlappungen mit den anderen BCs. 
 Wenn es um Kommunikation zwischen BCs geht, heißt dies nicht unbedingt, dass eine Überlappung vorliegen muss.
 
-
-----
-### Weblink 
-https://martinfowler.com/bliki/BoundedContext.html (aufgerufen am: 31.10.2018). 
