@@ -38,6 +38,8 @@ Das [fachliches Szenario](https://github.com/Archi-Lab/fae-team-1/wiki#szenario)
 
 <p align="center"><img src="https://user-images.githubusercontent.com/44505674/53339060-7f027d00-3905-11e9-9804-c3675e38b258.png"> </p>
 
+**Abbildung: Prozessablauf**
+
 # Sonstige Entscheidungen
 * Zur Vereinfachung des Sachverhaltes hat der PO entschieden, dass wenn das GPS-Signal bzw. die Position verloren geht, keine systemseitige Reaktion erfolgt. Dies wäre beispielsweise der Fall bei einem Ausfall der GPS-Schuhsohle oder wenn die DVP ein Gebäude betreten würde.
 
