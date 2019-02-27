@@ -77,7 +77,7 @@ Man muss sich die Frage bei der Auswahl der Abhängigkeiten stellen, ob man eine
 
 ## Auswahl treffen, ob man MS mit oder ohne Köpfen haben möchte
 * Für die Entscheidung ist es wichtig, sich auf das Interesse des Unternehmens zu beziehen 
---> Man muss sich die Frage stellen, was für das Unternehmen wichtig ist und nicht für einen selbst (z.B. man möchte das Ganze in Java machen, weil man es Klasse findet und Unternehmen möchte es in Javascript haben) 
+--> Man muss sich die Frage stellen, was für das Unternehmen wichtig ist und nicht für einen selbst
 
 ## APIs über Backends for frontends (BFFs)
 * Backend for frontends 
