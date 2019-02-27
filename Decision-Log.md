@@ -71,7 +71,7 @@ Der Microservice **Standortverlauf** muss keine gesonderten Anfragen für die Do
 
 ## Fr, 16.11.2018:
 ### Monorepository oder Multirepository? 
-Wir haben uns dazu entschieden, dass wir innerhalb unserers Teams ein Monorepository betreiben möchten. Unsere beiden Microservices sind dann in jeweils einem eigenen Verzeichnis beheimatet.
+Wir haben uns dazu entschieden, dass wir innerhalb unseres Teams ein Monorepository betreiben möchten, da ein Repository unserer Meinung nach völlig ausreichend ist (Code wird am Ende nicht so groß werden, dass ein Repository nicht ausreichen würde). Unsere beiden Microservices sind dann in jeweils einem eigenen Verzeichnis beheimatet.
 
 *Getroffene Entscheidung + Begründung ergänzen!*
 
