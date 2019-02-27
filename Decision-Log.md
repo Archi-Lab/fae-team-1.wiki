@@ -102,5 +102,3 @@ Folgende Elemente wurden in der ersten Version gefunden und definiert:
 ### [Ubiquitous Language](https://github.com/Archi-Lab/fae-team-1/wiki/Ubiquitous-Language) 
 * Wir haben uns dazu entschieden, eine übergreifende Ubiquitous Language für alle relevanten Elemente unserer Sub-Domäne zu erstellen und nicht wie häufig propagiert, eine eigene Ubiquitous Language für jeden Bounded Context.
 
-
-## Fr, 19.10.2018:
