@@ -73,7 +73,6 @@ Der Microservice **Standortverlauf** muss keine gesonderten Anfragen für die Do
 ### Monorepository oder Multirepository? 
 Wir haben uns dazu entschieden, dass wir innerhalb unseres Teams ein Monorepository betreiben möchten, da ein Repository unserer Meinung nach völlig ausreichend ist (Code wird am Ende nicht so groß werden, dass ein Repository nicht ausreichen würde). Unsere beiden Microservices sind dann in jeweils einem eigenen Verzeichnis beheimatet.
 
-*Getroffene Entscheidung + Begründung ergänzen!*
 
 ## Fr, 09.11.2018:
 ### Context Map ([Version 3](https://github.com/Archi-Lab/fae-team-1/wiki/Context-Map#Version-3))
