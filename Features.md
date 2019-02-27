@@ -1,2 +1,4 @@
-* Aktuelle Position soll auch...
-* 
+Im folgenden werden mögliche Erweiterungen konsolidiert, da Aufgrund des noch sehr frühen Zustandes des Projektes keine Entscheidung getroffen werden konnte.
+* Aktuell wird die Position einer DVP nur angezeigt, falls diese sich außerhalb des erlaubten Erreiches befindet und somit in einer möglichen Notlage. Um aber die DVP auch nach einer solchen Notlage finden zu können und die Situation klären zu können, sollte die Position auch noch eine Zeit X(initial sind hier 30min angedacht) lang weiterhin sichtbar sein.
+* Falls eine Bezugsperson mit einer DVP einen Ausflug macht, sollte man das System dahingeghend Benachrichtigen oder den Tracking-Chip deaktivieren können um zu vermeiden, dass das System fälschlicherweise eine Notlage meldet.
+* Die Sub-Domäne DVP implementiert derzeitig einen Kalender für Termine der DVP z.B. einen Artztermin. Im Zuge dessen wäre es Sinvoll Routen und Orte auch für einen bestimmten Zeitraum zuerstellen. Evtl. wäre es sogar möglich diese an den Termin des Kalenders zukoppeln.
