@@ -1,16 +1,7 @@
-**Aufgabe für Fr, 09.11.18**
-
-### Aufgabe
-* Spezifikation von REST-APIs für mindestens einen fachlichen Vorgang 
-* Im Team überlegen, welche fachlichen Vorgänge (Geschäftsprozesse) unsere Subdomäne abbildet 
-* Wichtig ist die Ende-zu-Ende-Sicht: Wie beginnt der Vorgang, welche Schritte beinhaltet er, wie wird er abgeschlossen? 
-* Lastenheft zum Nachschlagen nutzen (dort sind Personas und Szenarien definiert)
-* An dem RESTBucks-Beispiel aus dem Drotbohm-Workshop orientieren, um die REST-APIs für die fachlichen Vorgänge zu entwerfen 
-* APIs erst einmal informell entwerfen, d.h. ohne Coding 
-* Wenn es zu viel wird: Dann Diskussion und Entwurf eines fachlichen Vorgangs in aller Tiefe --> besser, als alles breit und oberflächlich abzuhandeln
-
+## RESTBucks Beispiel
 <img width="1197" alt="restbucks" src="https://user-images.githubusercontent.com/44506121/48059933-c5976480-e1ba-11e8-8184-e663e156a2c1.png">
-Abbildung: Beispiel RESTBucks
+
+**Abbildung: Beispiel RESTBucks**
 
 ### Vorgehensweise 
 Initial haben wir im Plenum das Beispiel Restbucks aus dem Vortrag REST Beyond the Obvious von Oliver Gerke analysiert und die vorgestellte "URI-Tabelle" betrachtet.
