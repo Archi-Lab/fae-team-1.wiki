@@ -5,3 +5,5 @@ Der Ungewöhnlicher-Aufenthaltsort-Microservice wird als Docker Container bereit
 Die Abbildung zeigt die zuvor beschriebenen Einzelheiten schematisch. Der Vollständigkeit halber, ist auch der Kafka Message Broker mit abgebildet. Zusätzlich illustrieren die Boxen um die Container, wie diese mittels Netzwerken miteinander verbunden sind.
 
 ![container](https://user-images.githubusercontent.com/44511324/53539243-112aa100-3b11-11e9-8e05-b9105b25df9d.jpg)
+
+**Abbildung: Container**
