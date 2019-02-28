@@ -14,7 +14,7 @@
     2. [Ansgar Brauner](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Ansgar-Brauner)
     3. [Axel Burghof](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Axel-Burghof)
     4. [Sebastian Gauder](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Sebastian-Gauder) 
-    5. [Wolf Schlegel & Niko Hellwig](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Wolf-Schlegel-und-Niko-Hellwig)
+    5. [Wolf Schlegel & Niko Hellwig](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Wolf-Schlegel-&-Niko-Hellwig)
     6. [Christian Nockermann](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Nockemann)
     7. [Marion Bruns & Komal Ahluwalia](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Marion-Bruns-&-Komal-Ahluwalia)
     8. [Christian Fröhlingsdorf](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Fröhlingsdorf)
