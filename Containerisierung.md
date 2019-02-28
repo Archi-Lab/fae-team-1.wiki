@@ -1,8 +1,7 @@
 ## Übersicht Container
 
-Für jeden der beiden Microservices innerhalb der Subdomäne **Ungewöhnliche Route draußen** wurde ein Container angelegt. Darüber hinaus muss für jeden Microservice auch eine Datenbank betrieben werden. Welches konkrete Datenbankprodukt aus dem Docker Hub zum Einsatz kommen soll, steht zu diesem Zeitpunkt noch nicht fest. 
+Der **Ungewöhnlicher Aufenthaltsort** Microservice wird als Docker Container bereitgestellt. Neben dem Microservice betreiben wir auch die benötigte Datenbank und zudem einen Loadbalancer als Docker Container. Die Anzahl der Instanzen des **Ungewöhnlicher Aufenthaltsort** Microservice ist hierbei variabel, während von Datenbank und Loadbalancer jeweils nur eine Instanz vorhanden ist. Die Aufgabe des Loadbalancers ist es, eingehende REST Aufrufe in Richtung der **Ungewöhnlicher Aufenthaltsort** Instanzen zu orchestrieren. 
 
-Durch den Einsatz von Containertechnik können die Microservices **Ungewöhnlicher Aufenthaltsort** und **Standortverlauf** abhängig von der Belastung, beliebig viele Container-Instanzen erstellen und somit skalieren. Da die Datenbanken jeweils in eigenen Containern untergebracht sind, können die Microservic-Container (JARs) weitestgehend unabhängig von den Datenbank-Containern skalieren. Das hat den Vorteil, dass nicht für jede Instanz eines Microservic-Containers auch ein Instanz eines Datenbank-Containers angelegt werden muss.   
+Die Abbildung zeigt die zuvor beschriebenen Einzelheiten schematisch. Der Vollständigkeit halber, ist auch der Kafka Message Broker mit abgebildet. Zusätzlich illustrieren die Boxen um die Container, wie diese mittels Netzwerken miteinander verbunden sind.
 
-![image](https://user-images.githubusercontent.com/44501091/49889413-b81c6c80-fe41-11e8-924f-64dffc696bbc.png)
-**Abbildung: Übersicht Container**
+![container](https://user-images.githubusercontent.com/44511324/53539243-112aa100-3b11-11e9-8e05-b9105b25df9d.jpg)
