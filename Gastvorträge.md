@@ -10,4 +10,4 @@ Die von uns erstellten Zusammenfassungen sind im Anschluss aufgelistet.
 * [11.01.2019: Christian Nockemann - Vom Big Ball of Mud zu DDD](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Nockemann)
 * [18.01.2019: Marion Bruns & Komal Ahluwalla - Resilience, monitoring, logging and disaster recovery](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Marion-Bruns-&-Komal-Ahluwalia)
 * [25.01.2019: Christian Fröhlingsdorf - Challenges in the Field of Dynamic UI Composition for Microservices](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Christian-Fröhlingsdorf)
-* [1.02.2019: Wolf Schlegel, Laura Ionescu & Felix Hammerl - 8 things a developer should know about microservices](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Wolf-Schlegel,-Laura-Ionescu,-Felix-Hammerl)
+* [1.02.2019: Wolf Schlegel, Laura Ionescu & Felix Hammerl - 8 things a developer should know about microservices](https://github.com/Archi-Lab/fae-team-1/wiki/Zusammenfassung-Vortrag:-Wolf-Schlegel,-Laura-Ionescu-&-Felix-Hammerl)
